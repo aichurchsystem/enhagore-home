@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>동역자 게시판 — 엔학고레 목회지원센터</title>
+<meta name="description" content="엔학고레 동역자·후원자 게시판. 동역자 회원은 동역자 게시판, 후원자 회원은 후원자 게시판 공지를 봅니다.">
+<link rel="icon" href="assets/favicon.svg">
+<link rel="stylesheet" href="assets/css/members.css?v=20261231a">
+<script src="fit.js" defer></script>
+<script src="assets/js/member.js?v=20261231a" defer></script>
+<script src="assets/js/board.js?v=20261231a" defer></script>
+</head>
+<body>
+<div class="bgc"><img src="assets/hero-church.png" alt=""></div>
+<div class="wrap">
+  <header class="hd">
+    <a class="brand" href="index.html"><img src="assets/enhagore-logo-white.svg" alt="엔학고레 목회지원센터"></a>
+    <nav><a href="about.html">엔학고레 소개</a><a href="share.html">무료 지원</a><a href="ministry.html">목회 지원</a><a href="news.html">소식</a><a href="gathering.html">정기 모임</a><a href="lecture.html">AI 강의</a><a href="#">동역 신청</a><a class="on" href="board.html">동역자 게시판</a><a class="acct" href="account.html">회원가입 · 로그인</a></nav>
+  </header>
+
+  <div class="top">
+    <em>BOARD · 동역자 · 후원자</em>
+    <h1>동역자 게시판</h1>
+    <p>동역자 회원은 <b>동역자 게시판</b>, 후원자 회원은 <b>후원자 게시판</b>의 공지를 봅니다.</p>
+    <a class="backlink" href="index.html">← 처음으로</a>
+  </div>
+
+  <div class="tabs" id="boardTabs" role="tablist">
+    <button type="button" data-board="partner" role="tab">동역자 게시판</button>
+    <button type="button" data-board="sponsor" role="tab">후원자 게시판</button>
+  </div>
+
+  <div class="boardwrap">
+    <div id="boardBody"></div>
+
+    <div class="compose" id="compose" hidden>
+      <h3 id="composeTitle">공지 글 쓰기 (관리자)</h3>
+      <div class="grid2">
+        <div class="fld full">
+          <label for="cpTitle">제목</label>
+          <input id="cpTitle" type="text" maxlength="120" placeholder="공지 제목">
+        </div>
+        <div class="fld full">
+          <label for="cpBody">내용</label>
+          <textarea id="cpBody" maxlength="8000" placeholder="공지 내용을 적어 주세요"></textarea>
+        </div>
+      </div>
+      <div class="formmsg" id="cpMsg" role="status" aria-live="polite"></div>
+      <div class="acts">
+        <button class="btn btn-line btn-sm" type="button" id="cpCancel" hidden>고치기 취소</button>
+        <button class="btn btn-gold btn-sm" type="button" id="cpSave">올리기</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="footline">
+    <span>엔학고레 목회지원센터 · 사업자등록번호 842-05-03541 · 02-429-1318 · 서울특별시 광진구 구의강변로3가길 33, 2층</span>
+    <span><a href="terms.html">이용약관</a> · <a href="privacy.html">개인정보 처리방침</a> · <a href="share.html">무료 나눔</a></span>
+  </div>
+</div>
+</body>
+</html>

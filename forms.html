@@ -89,6 +89,12 @@ body:after{content:'';position:absolute;right:-60px;top:-80px;width:900px;height
 .zip.all:hover{filter:brightness(1.05);}
 
 /* list */
+.dlgate{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:14px;padding:13px 18px;border-radius:16px;background:rgba(244,212,134,.12);border:1.5px solid rgba(244,212,134,.5);font-size:14.5px;font-weight:700;color:#fff;line-height:1.5;}
+.dlgate b{color:#f6e3b4;}
+.dlgate a{display:inline-flex;align-items:center;font-size:13px;font-weight:800;color:#12377e;background:#f4d486;padding:7px 14px;border-radius:999px;text-decoration:none;}
+.dlgate a.ghost{background:rgba(255,255,255,.14);color:#eaf2ff;border:1.5px solid rgba(255,255,255,.4);}
+.dlgate.is-member{display:none;}
+@media (max-width:760px){.dlgate{margin-top:12px;padding:11px 12px;font-size:12.5px;gap:7px;}.dlgate a{font-size:11.5px;padding:6px 11px;}}
 .sourceline{margin-top:14px;font-size:12.5px;color:rgba(213,228,255,.68);font-weight:500;line-height:1.5;}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:14px;}
 .card{position:relative;display:flex;align-items:center;gap:13px;text-decoration:none;color:#fff;min-height:78px;padding:12px 14px 12px 13px;border-radius:18px;
@@ -170,13 +176,14 @@ body:after{content:'';position:absolute;right:-60px;top:-80px;width:900px;height
   .footline{flex-direction:column;align-items:flex-start;gap:5px;font-size:11.5px;margin-top:20px;padding-top:14px;}
 }
 </style><script src="fit.js" defer></script>
+<script src="assets/js/member.js?v=20261231a" defer></script>
 </head>
 <body>
 <div class="bgc"><img src="assets/hero-church.png" alt=""></div>
 <div class="wrap">
   <header class="hd">
     <a class="brand" href="index.html"><img src="assets/enhagore-logo-white.svg" alt="엔학고레 목회지원센터"></a>
-    <nav><a href="about.html">엔학고레 소개</a><a class="on" href="share.html">무료 지원</a><a href="ministry.html">목회 지원</a><a href="news.html">소식</a><a href="gathering.html">정기 모임</a><a href="lecture.html">AI 강의</a><a href="#">동역 신청</a><a class="acct" href="#">회원가입 · 로그인</a></nav>
+    <nav><a href="about.html">엔학고레 소개</a><a class="on" href="share.html">무료 지원</a><a href="ministry.html">목회 지원</a><a href="news.html">소식</a><a href="gathering.html">정기 모임</a><a href="lecture.html">AI 강의</a><a href="#">동역 신청</a><a href="board.html">동역자 게시판</a><a class="acct" href="account.html">회원가입 · 로그인</a></nav>
   </header>
 
   <div class="top">
@@ -222,6 +229,7 @@ body:after{content:'';position:absolute;right:-60px;top:-80px;width:900px;height
     <a class="zip" href="downloads/forms/zip/%EA%B8%B0%EB%B6%80%EA%B8%88%EC%98%81%EC%88%98%EC%A6%9D.zip" download><span>기부금 영수증</span><b>2종</b><i>ZIP</i></a>
     <a class="zip all" href="downloads/forms/zip/%EB%AA%A9%ED%9A%8C%EC%82%AC%EB%AC%B4%EC%84%9C%EC%8B%9D-%EC%A0%84%EC%B2%B4-108%EC%A2%85.zip" download><span>전체</span><b>108종</b><i>ZIP</i></a>
   </div>
+  <p class="dlgate" id="dlgate"><span><b>내려받기는 회원가입한 회원만</b> 받을 수 있습니다. 목록·미리보기는 누구나 볼 수 있습니다.</span><a href="account.html?mode=signup&next=forms">회원가입</a><a class="ghost" href="account.html?mode=login&next=forms">로그인</a></p>
   <p class="sourceline">출처 · 대한예수교장로회 백석 총회 행정서식(교회 관련 서식) 108종. 원본의 머리말·로고·워터마크를 걷어내고 군청색으로 다듬어, 어느 한글에서나 바로 편집해 쓰도록 다시 올렸습니다.</p>
 
   <section class="grid" id="grid" aria-label="서식 목록">

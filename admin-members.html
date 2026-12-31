@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#12263C">
+<meta name="robots" content="noindex, nofollow">
+<title>회원 관리 — 엔학고레 관리자</title>
+<meta name="description" content="0515.kr 회원 목록 · 등급 · 교회·사역 등록 승인 · 할인율 · 동역자·후원자 게시판 관리.">
+<link rel="icon" href="assets/favicon.svg">
+<link rel="stylesheet" href="assets/css/store.css">
+<link rel="stylesheet" href="assets/css/admin.css">
+<link rel="stylesheet" href="assets/css/enhagore-store.css">
+<link rel="stylesheet" href="assets/css/enhagore-admin.css">
+<style>
+.adm-in { max-width: 1220px; }
+.adm-lead, .card-head span, .ct-note { color: rgba(220,234,255,.82) !important; }
+.card-head .right .fld select { min-height: 38px; padding: 6px 12px; font-size: 13px; }
+.card-head .right .search { height: 38px; padding: 0 12px; border-radius: 9px; border: 1.5px solid rgba(255,255,255,.3); background: rgba(8,28,64,.55); color: #fff; font-size: 13px; }
+.card-head .right .search::placeholder { color: rgba(220,234,255,.5); }
+.gate-row { display: flex; gap: 10px; margin-top: 11px; flex-wrap: wrap; align-items: end; }
+.gate-row .fld input { min-height: 46px; }
+.note { margin-top: 10px; font-size: 12px; line-height: 1.7; color: #fbeecb; background: rgba(246,214,130,.1); border: 1px solid rgba(246,214,130,.38); border-radius: 10px; padding: 10px 12px; }
+.note b { color: #f6e3b4; }
+.errbox { margin-top: 8px; font-size: 12.5px; font-weight: 700; color: #ffc4b4; display: none; }
+.errbox.is-on { display: block; }
+
+.stats { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
+.stat { display: inline-flex; align-items: baseline; gap: 6px; padding: 8px 13px; border-radius: 99px; background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.3); font-size: 12.5px; font-weight: 700; color: #dbe9ff; }
+.stat b { font-size: 17px; font-weight: 800; color: #fff; font-variant-numeric: tabular-nums; }
+
+.tbl-wrap { margin-top: 12px; overflow-x: auto; border-radius: 13px; border: 1.5px solid rgba(255,255,255,.28); background: rgba(8,28,64,.42); }
+table.mt { width: 100%; border-collapse: collapse; font-size: 12.5px; min-width: 1040px; }
+.mt thead th { background: rgba(255,255,255,.09); color: #f6e3b4; font-size: 11.5px; font-weight: 800; letter-spacing: .03em; text-align: left; padding: 9px 9px; white-space: nowrap; border-bottom: 1px solid rgba(255,255,255,.22); }
+.mt tbody td { padding: 10px 9px; border-bottom: 1px solid rgba(255,255,255,.12); vertical-align: top; color: #EAF2FF; line-height: 1.45; }
+.mt tbody tr:hover td { background: rgba(255,255,255,.05); }
+.mt tbody tr.det td { background: rgba(246,214,130,.1); border-bottom: 1px solid rgba(255,255,255,.2); padding: 14px 12px 14px; }
+.mt .nm { font-weight: 800; color: #fff; font-size: 13.5px; }
+.mt .em { color: #cfe4ff; word-break: break-all; }
+.mt .tel { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.mt .ok { color: #9ff0c8; font-weight: 800; }
+.mt .no { color: #ffb9a8; font-weight: 800; }
+.mt select.grade { font: inherit; font-size: 12.5px; font-weight: 700; color: #fff; background: rgba(8,28,64,.6); border: 1px solid rgba(255,255,255,.32); border-radius: 8px; padding: 5px 6px; min-height: 32px; }
+.mt select.grade option { color: #12377e; background: #fff; }
+.mt .badge { display: inline-block; font-size: 11px; font-weight: 800; border-radius: 99px; padding: 2px 8px; white-space: nowrap; }
+.b-pending { color: #6B5427; background: #FAF1DA; border: 1px solid rgba(201, 169, 109, .5); }
+.b-approved { color: #1F6B4A; background: #EAF4EE; border: 1px solid rgba(47, 122, 91, .4); }
+.b-rejected { color: #A8422F; background: #FBECE8; border: 1px solid rgba(168, 66, 47, .35); }
+.b-none { color: #dbe9ff; background: rgba(255,255,255,.14); border: 1px solid rgba(255,255,255,.25); }
+.mt .sub { display: block; font-size: 11.5px; color: rgba(220,234,255,.7); margin-top: 2px; }
+.mt .acts { display: flex; gap: 5px; flex-wrap: wrap; }
+.mt button.mini { font: inherit; font-size: 11.5px; font-weight: 700; color: #eaf2ff; background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.34); border-radius: 8px; padding: 5px 9px; min-height: 30px; cursor: pointer; white-space: nowrap; }
+.mt button.mini:hover { background: rgba(255,255,255,.2); }
+.mt button.mini.danger { color: #ffc4b4; border-color: rgba(255,170,150,.5); }
+.mt button.mini.danger:hover { background: rgba(168,66,47,.3); }
+.mt button.mini.gold { color: #14233f; background: linear-gradient(172deg,#F6E6C0,#D3B075 46%,#C19A4B); border-color: rgba(246,214,130,.7); font-weight: 800; }
+.detail-grid { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 10px; align-items: end; }
+.detail-grid .fld label { font-size: 11.5px; color: rgba(232,241,255,.92); }
+.detail-grid .fld input, .detail-grid .fld select { min-height: 38px; font-size: 13px; padding: 7px 9px; }
+.detail-acts { display: flex; gap: 6px; margin-top: 10px; flex-wrap: wrap; align-items: center; }
+.detail-acts .hint { font-size: 12px; color: rgba(220,234,255,.82); }
+.toast { position: fixed; left: 50%; bottom: 26px; transform: translate(-50%, 12px); opacity: 0; pointer-events: none; background: #F4D486; color: #14233f; font-size: 13.5px; font-weight: 800; padding: 11px 18px; border-radius: 10px; transition: .22s; z-index: 9500; box-shadow: 0 12px 30px rgba(0,0,0,.4); }
+.toast.is-on { opacity: 1; transform: translate(-50%, 0); }
+.rate-grid { display: grid; grid-template-columns: minmax(0, .7fr) minmax(0, .7fr) minmax(0, 1.4fr) auto; gap: 12px; align-items: end; }
+.rate-grid .fld input { max-width: 140px; }
+.rate-grid .note { margin: 0; }
+.board-two { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: 18px; margin-top: 12px; }
+.postlist { display: flex; flex-direction: column; gap: 9px; }
+.pitem { padding: 12px 14px; border: 1px solid rgba(255,255,255,.26); border-radius: 12px; background: rgba(8,28,64,.45); }
+.pitem b { display: block; font-size: 13.5px; color: #fff; }
+.pitem .pb { margin-top: 4px; font-size: 12.5px; color: #dbe9ff; line-height: 1.6; white-space: pre-wrap; }
+.pitem .pm { margin-top: 5px; font-size: 11.5px; color: rgba(220,234,255,.66); }
+.pitem .pacts { display: flex; gap: 5px; margin-top: 7px; }
+.pitem .mini { font: inherit; font-size: 11.5px; font-weight: 700; color: #eaf2ff; background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.34); border-radius: 8px; padding: 5px 10px; min-height: 30px; cursor: pointer; }
+.pitem .mini:hover { background: rgba(255,255,255,.2); }
+.pitem .mini.danger { color: #ffc4b4; border-color: rgba(255,170,150,.5); }
+[hidden] { display: none !important; }
+@media (max-width: 900px) {
+  .detail-grid { grid-template-columns: 1fr 1fr; }
+  .rate-grid { grid-template-columns: 1fr 1fr; }
+  .board-two { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body class="adm-body">
+<header class="eg-hd" id="egHd"><a class="eg-brand" href="index.html"><img src="assets/enhagore-logo-white.svg" alt="엔학고레 목회지원센터"></a><nav><a href="about.html">엔학고레 소개</a><a href="share.html">무료 지원</a><a class="on" href="ministry.html">목회 지원</a><a href="news.html">소식</a><a href="gathering.html">정기 모임</a><a href="lecture.html">AI 강의</a><a href="#">동역 신청</a><a href="board.html">동역자 게시판</a><a class="acct" href="account.html">회원가입 · 로그인</a></nav><a class="eg-store" href="store.html">목회 스토어 →</a></header>
+
+<main class="adm-in" id="main">
+  <p class="crumb"><a href="index.html">처음</a> <span aria-hidden="true">·</span> 관리자 · 회원 관리</p>
+  <div class="adm-head">
+    <h1>회원 관리</h1>
+    <p class="adm-lead">0515.kr 회원 목록·등급·교회·사역 등록 승인·할인율·동역자·후원자 게시판을 관리합니다. <b>등급은 회원에게 보이지 않고 여기서만 바꿉니다.</b></p>
+  </div>
+
+  <section class="card" id="gateCard">
+    <div class="card-head"><h2>관리자 확인</h2><span>이 기기에서 한 번만 하면 됩니다 (30일)</span></div>
+    <form class="gate-row" id="gateForm" autocomplete="off" onsubmit="return false;">
+      <div class="fld" style="flex:1 1 200px"><label for="admId">아이디</label><input id="admId" type="text" placeholder="Church" autocomplete="username"></div>
+      <div class="fld" style="flex:1 1 240px"><label for="admPw">비밀번호 · 마스터키</label><input id="admPw" type="password" placeholder="관리자 비밀번호" autocomplete="current-password"></div>
+      <div class="fld" style="flex:0 0 auto"><label>&nbsp;</label><button class="btn btn-gold" id="gateBtn" type="button" style="min-height:44px">들어가기</button></div>
+    </form>
+    <div class="errbox" id="gateErr"></div>
+    <p class="note">기본 관리자 계정 <b>Church / 0000</b> · 마스터키 <b>Church0515</b>(아이디 없이, 대소문자 무관)로도 들어옵니다. 비밀번호는 서버가 확인합니다.</p>
+  </section>
+
+  <div id="app" hidden>
+    <section class="card">
+      <div class="card-head"><h2>할인율</h2><span>교회·사역 등록 승인 회원에게 스토어 가격에 적용</span></div>
+      <div class="rate-grid" style="margin-top:12px">
+        <div class="fld"><label for="dcChurch">교회 등록 승인 할인율 (%)</label><input id="dcChurch" type="number" min="0" max="90" step="1" value="30"></div>
+        <div class="fld"><label for="dcWorker">사역자 등록 승인 할인율 (%)</label><input id="dcWorker" type="number" min="0" max="90" step="1" value="10"></div>
+        <p class="note" style="margin:0">기본값 교회 <b>30%</b> · 사역자 <b>10%</b>. 바꾸면 승인 회원의 스토어 가격 표시와 주문 계산에 바로 반영됩니다.</p>
+        <button class="btn btn-gold" id="rateSave" type="button" style="min-height:44px">저장</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="card-head">
+        <h2>회원 목록</h2><span id="memCount">0명</span>
+        <div class="right">
+          <input class="search" id="qInput" type="search" placeholder="이름·교회·이메일·교단·직분 검색" style="height:36px;padding:0 11px;border-radius:9px;border:1px solid rgba(27,53,85,.22);font-size:13px">
+          <button class="btn btn-line btn-sm" id="reloadBtn" type="button">새로 고침</button>
+        </div>
+      </div>
+      <div class="stats" id="stats"></div>
+      <div class="tbl-wrap">
+        <table class="mt">
+          <thead><tr><th>이름</th><th>교회·사역 / 교단 / 직분</th><th>이메일</th><th>휴대폰</th><th>인증</th><th>등급</th><th>교회·사역 등록</th><th>할인</th><th>가입일</th><th>관리</th></tr></thead>
+          <tbody id="memberRows"></tbody>
+        </table>
+      </div>
+      <p class="ct-note" style="padding:10px 4px 0;border:0;background:transparent">증명서 보기는 서버에서만 열립니다(관리자 세션). 회원을 지우면 그 회원의 로그인 세션과 내려받기 기록도 함께 지워집니다.</p>
+    </section>
+
+    <section class="card" style="margin-bottom:34px">
+      <div class="card-head">
+        <h2>게시판 관리</h2><span>동역자 게시판 · 후원자 게시판 공지</span>
+        <div class="right">
+          <div class="fld"><select id="boardSel" style="min-height:36px;padding:6px 10px;font-size:13px"><option value="partner">동역자 게시판</option><option value="sponsor">후원자 게시판</option></select></div>
+          <button class="btn btn-line btn-sm" id="boardReload" type="button">새로 고침</button>
+        </div>
+      </div>
+      <div class="board-two">
+        <div>
+          <div class="fld"><label for="pTitle">새 공지 제목</label><input id="pTitle" type="text" maxlength="120" placeholder="공지 제목"></div>
+          <div class="fld" style="margin-top:8px"><label for="pBody">내용</label><textarea id="pBody" maxlength="8000" placeholder="공지 내용"></textarea></div>
+          <div class="detail-acts"><button class="btn btn-gold btn-sm" id="pSave" type="button" style="min-height:40px">공지 올리기</button><span id="pEditNote" style="font-size:12px;color:#8A5C1C"></span></div>
+        </div>
+        <div>
+          <div class="postlist" id="postList"></div>
+        </div>
+      </div>
+    </section>
+  </div>
+</main>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="assets/js/admin-members.js?v=20261231a"></script>
+</body>
+</html>

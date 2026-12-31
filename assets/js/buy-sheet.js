@@ -69,6 +69,9 @@
   var ICON = attrs.icon || '';
   var SUBTITLE = attrs.subtitle || '';
   var PRICE = { base: attrs.base || 0, ai: attrs.ai || 0, self: attrs.self || 0, both: attrs.both || 0 };
+  /* 2026-12-31 — 교회·사역 등록 승인 회원 할인 (store-discount.js 가 window.MJ_MEMBER_DC 를 채웁니다) */
+  var MDC = window.MJ_MEMBER_DC || null;
+  var DC_AMT = (MDC && MDC.rate > 0 && PRICE.base > 0) ? Math.round(PRICE.base * (100 - MDC.rate) / 100 / 10) * 10 : 0;
   var HOSTING = !!attrs.hosting;
   var PHYSICAL = !!attrs.physical;
   var EYELET_PRICE = Number(attrs.eyelet) || 0;   /* 4면 타공(아일렛) 추가금 — 2026-12-24 무료(0) */
@@ -156,6 +159,10 @@
           '<div class="pl-choice" id="choiceStep">' +
             '<p class="pl-sec-k">① 구매 유형 — 어떻게 구매하시겠어요?</p>' +
             '<div class="pl-deliv-grid pl-choice-grid" role="radiogroup" aria-label="구매 유형">' +
+              (MDC && DC_AMT ? '<label class="pl-deliv-card pl-choice-card eg-choice">' +
+                '<input type="radio" name="buyType" value="member" checked>' +
+                '<span class="tx"><b>' + esc(MDC.label || '승인 회원 할인') + '</b><span>' + won(DC_AMT) + ' · 교회·사역 등록 승인 회원</span></span>' +
+              '</label>' : '') +
               '<label class="pl-deliv-card pl-choice-card">' +
                 '<input type="radio" name="buyType" value="base">' +
                 '<span class="tx"><b>정가 구매</b><span>' + won(PRICE.base) + ' · 할인 없이 바로</span></span>' +
@@ -484,9 +491,11 @@
 
   /* ── 금액 계산 — 확인된 할인만 뺀다 ── */
   function compute() {
+    var t = selectedType();
+    if (t === 'member' && MDC && DC_AMT) return { amt: DC_AMT, ai: false, self: false, member: true };
     var ai = !!disc.ai, self = !!disc.self;
     var amt = (ai && self) ? PRICE.both : ai ? PRICE.ai : self ? PRICE.self : PRICE.base;
-    return { amt: amt, ai: ai, self: self };
+    return { amt: amt, ai: ai, self: self, member: false };
   }
 
   /* 고른 구매 유형 (라디오) */
@@ -558,7 +567,8 @@
       var note = '';
       if (pend) {
         note = pend.label + '을 고르셨습니다. ' + pend.need + '을 마치면 ' + won(pend.amt) + '으로 내려갑니다. 확인 전에는 결제하지 마세요(아직 입금하지 마세요).';
-      } else if (c.ai && c.self) note = 'AI 목회 도구 구독자 할인과 미자립·개척 교회 할인을 함께 적용했습니다. 정가 ' + won(PRICE.base) + '.';
+      } else if (c.member) note = (MDC.label || '승인 회원 할인') + ' −' + won(PRICE.base - DC_AMT) + ' 적용. 정가 ' + won(PRICE.base) + ' → ' + won(DC_AMT) + '.';
+      else if (c.ai && c.self) note = 'AI 목회 도구 구독자 할인과 미자립·개척 교회 할인을 함께 적용했습니다. 정가 ' + won(PRICE.base) + '.';
       else if (c.ai) note = 'AI 목회 도구 구독자 할인 −' + won(PRICE.base - PRICE.ai) + ' 적용. 정가 ' + won(PRICE.base) + '.';
       else if (c.self) note = '미자립·개척 교회 할인 −' + won(PRICE.base - PRICE.self) + ' 적용' + (disc.church ? ' · ' + disc.church : '') + '. 정가 ' + won(PRICE.base) + '.';
       totalNote.textContent = note;
@@ -576,7 +586,8 @@
     var t = selectedType();
     var el = document.getElementById('typeChipTxt');
     if (!el) return;
-    if (t === 'base') el.textContent = '정가 구매 · ' + won(PRICE.base);
+    if (t === 'member' && MDC && DC_AMT) el.textContent = (MDC.label || '승인 회원 할인') + ' · ' + won(DC_AMT);
+    else if (t === 'base') el.textContent = '정가 구매 · ' + won(PRICE.base);
     else if (t === 'ai') el.textContent = 'AI 구독자 할인 · ' + (disc.ai ? won(PRICE.ai) : '확인 후 ' + won(PRICE.ai));
     else if (t === 'self') el.textContent = '미자립·개척 교회 할인 · ' + (disc.self ? won(PRICE.self) : '확인 후 ' + won(PRICE.self));
     else el.textContent = '';
@@ -619,7 +630,7 @@
     for (var i = 0; i < typeRadios.length; i++) if (typeRadios[i].checked) t = typeRadios[i].value;
     if (choiceStep) choiceStep.hidden = !!t;
     if (payStep) payStep.hidden = !t;
-    if (discBoxEl) { discBoxEl.hidden = !t || t === 'base'; discBoxEl.style.display = (!t || t === 'base') ? 'none' : ''; }
+    if (discBoxEl) { discBoxEl.hidden = !t || t === 'base' || t === 'member'; discBoxEl.style.display = (!t || t === 'base' || t === 'member') ? 'none' : ''; }
     if (discYtFld) { discYtFld.hidden = t !== 'ai'; discYtFld.style.display = (t === 'ai') ? '' : 'none'; }
     if (discCodeFld) { discCodeFld.hidden = t !== 'self'; discCodeFld.style.display = (t === 'self') ? '' : 'none'; }
     if (discTitle) discTitle.textContent = t === 'ai' ? 'AI 구독자 할인 확인' : '미자립·개척 교회 할인 확인';
@@ -642,7 +653,7 @@
   typeRadios.forEach(function (r) {
     r.addEventListener('change', function () {
       if (!r.checked) return;
-      if (r.value === 'base') { disc.ai = false; disc.yt = ''; disc.self = false; disc.code = ''; disc.church = ''; }
+      if (r.value === 'base' || r.value === 'member') { disc.ai = false; disc.yt = ''; disc.self = false; disc.code = ''; disc.church = ''; }
       if (r.value === 'ai') { disc.self = false; disc.code = ''; disc.church = ''; }
       if (r.value === 'self') { disc.ai = false; disc.yt = ''; }
       paintType();
@@ -933,6 +944,11 @@
       hostingTerm: hostingTerm,
       ai: c.ai, youtube: c.ai ? disc.yt : '',
       self: c.self, coupon: c.self ? disc.code : '',
+      /* 2026-12-31 — 교회·사역 등록 승인 회원 할인 (주문 서버가 이 값을 알면 그대로 반영) */
+      member: !!c.member,
+      memberRate: c.member ? MDC.rate : 0,
+      memberKind: c.member ? (MDC.kind || '') : '',
+      memberEmail: c.member ? ((window.EGMembers && window.EGMembers.state.member && window.EGMembers.state.member.email) || '') : '',
       agree: true
     };
 
@@ -958,6 +974,10 @@
           pay: payVal, at: Date.now(), delivery: delivery, hostingTerm: hostingTerm
         });
         showPay(ctxTexts(payVal, delivery, hostingTerm));
+        if (c.member && Math.round(Number(CURRENT.amount)) !== Math.round(c.amt)) {
+          /* 주문 서버(Apps Script)가 승인 회원 할인을 아직 모르면 정가로 접수됩니다 — 그대로 알려 드립니다 */
+          sayBuy('교회·사역 승인 회원 할인(' + won(c.amt) + ')은 주문 서버 연결 전이라 지금은 정가 ' + won(CURRENT.amount) + '으로 접수되었습니다. 입금 전에 010-5328-3683으로 알려 주세요.');
+        }
       } else {
         sayBuy((res && res.message) ? res.message : '지금은 주문을 받지 못했습니다. 잠시 뒤 다시 해 주세요.');
       }
@@ -1317,10 +1337,19 @@
 
   /* ── 창 하나만 살려 둔다 ── */
   var current = null;
+  var lastAttrs = null;
   function rebuild(attrs) {
     if (current) { current.destroy(); current = null; }
+    lastAttrs = attrs;
     current = buildSheet(attrs);
     return current;
+  }
+  /* 회원 할인 정보가 늦게(로그인 확인 뒤) 들어왔을 때 구매 창을 다시 만듭니다 */
+  function refreshMember() {
+    if (!lastAttrs) return;
+    var wasOpen = !!(current && current.el && current.el.classList.contains('is-open'));
+    rebuild(lastAttrs);
+    if (wasOpen && current) current.open();
   }
   function openFrom(el) {
     if (!el) return;
@@ -1350,8 +1379,9 @@
 
   var mountEl = document.getElementById('buySheet');
   if (mountEl && mountEl.getAttribute('data-multi') !== '1') {
-    current = buildSheet(readAttrs(mountEl));
+    lastAttrs = readAttrs(mountEl);
+    current = buildSheet(lastAttrs);
   }
 
-  window.MJ_BUY = { openFrom: openFrom, rebuild: rebuild };
+  window.MJ_BUY = { openFrom: openFrom, rebuild: rebuild, refresh: refreshMember };
 })();

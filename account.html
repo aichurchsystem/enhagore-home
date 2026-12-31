@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>회원가입 · 로그인 — 엔학고레 목회지원센터</title>
+<meta name="description" content="엔학고레 목회지원센터 0515.kr 회원가입과 로그인. 교회·사역 등록을 신청하고 승인되면 스토어 상품을 할인받습니다.">
+<link rel="icon" href="assets/favicon.svg">
+<link rel="stylesheet" href="assets/css/members.css?v=20261231a">
+<script src="fit.js" defer></script>
+<script src="assets/js/member.js?v=20261231a" defer></script>
+<script src="assets/js/account.js?v=20261231a" defer></script>
+</head>
+<body>
+<div class="bgc"><img src="assets/hero-church.png" alt=""></div>
+<div class="wrap">
+  <header class="hd">
+    <a class="brand" href="index.html"><img src="assets/enhagore-logo-white.svg" alt="엔학고레 목회지원센터"></a>
+    <nav><a href="about.html">엔학고레 소개</a><a href="share.html">무료 지원</a><a href="ministry.html">목회 지원</a><a href="news.html">소식</a><a href="gathering.html">정기 모임</a><a href="lecture.html">AI 강의</a><a href="#">동역 신청</a><a href="board.html">동역자 게시판</a><a class="acct" href="account.html">회원가입 · 로그인</a></nav>
+  </header>
+
+  <div class="top">
+    <em>MEMBER · 엔학고레 회원</em>
+    <h1>회원가입 · 로그인</h1>
+    <p>회원가입하면 <b>무료 서식 108종</b>을 내려받을 수 있고, <b>교회·사역 등록</b>을 승인받으면 스토어 상품을 할인된 금액으로 살 수 있습니다.</p>
+    <a class="backlink" href="index.html">← 처음으로</a>
+  </div>
+
+  <div class="tabs" id="acctTabs" role="tablist">
+    <button type="button" data-tab="signup" role="tab">회원가입</button>
+    <button type="button" data-tab="login" role="tab">로그인</button>
+  </div>
+
+  <!-- ── 회원가입 ─────────────────────────────────────────── -->
+  <section class="glass" id="panelSignup" hidden>
+    <div class="ghead"><h2>회원가입</h2><span>아래 다섯 가지만 적으면 됩니다</span></div>
+    <form id="signupForm" novalidate autocomplete="off">
+      <div class="grid2">
+        <div class="fld">
+          <label for="suName">이름<span class="req">*</span></label>
+          <input id="suName" type="text" maxlength="30" placeholder="예: 홍길동" autocomplete="name">
+        </div>
+        <div class="fld">
+          <label for="suEmail">이메일<span class="req">*</span></label>
+          <input id="suEmail" type="email" maxlength="120" placeholder="예: pastor@example.com" autocomplete="email">
+        </div>
+        <div class="fld full">
+          <label for="suPhone">휴대폰 번호<span class="req">*</span><span class="opt">문자 인증번호로 확인합니다</span></label>
+          <div class="inline">
+            <input id="suPhone" type="tel" maxlength="13" placeholder="010-1234-5678" autocomplete="tel" inputmode="numeric">
+            <button class="btn btn-line" type="button" id="otpBtn">인증번호 받기</button>
+          </div>
+          <div class="inline" id="otpRow" hidden style="margin-top:8px">
+            <input id="otpCode" type="text" maxlength="6" placeholder="문자로 받은 인증번호 6자리" inputmode="numeric">
+            <button class="btn btn-gold" type="button" id="otpVerifyBtn">확인</button>
+          </div>
+          <p class="hint" id="otpMsg" role="status" aria-live="polite"></p>
+        </div>
+        <div class="fld">
+          <label for="suPw">비밀번호<span class="req">*</span><span class="opt">8자 이상</span></label>
+          <input id="suPw" type="password" maxlength="100" placeholder="비밀번호" autocomplete="new-password">
+        </div>
+        <div class="fld">
+          <label for="suPw2">비밀번호 확인<span class="req">*</span></label>
+          <input id="suPw2" type="password" maxlength="100" placeholder="비밀번호 다시" autocomplete="new-password">
+        </div>
+      </div>
+
+      <div class="regbox" id="regBox">
+        <h3>교회 등록 · 사역자 등록 <em>선택 · 승인 시 할인</em></h3>
+        <p class="lead">건전교단에 속한 <b>교회</b>와 <b>사역자</b>만 신청하실 수 있습니다. 교회·사역 정보와 소속 증명서를 올려 신청하면, 관리자가 교단을 확인한 뒤 승인합니다. 승인되면 스토어 상품을 <b>교회 등록 <span data-dc-church>30%</span> · 사역자 등록 <span data-dc-worker>10%</span> 할인</b>된 금액으로 살 수 있습니다.</p>
+        <div class="kindrow" role="radiogroup" aria-label="교회·사역 등록">
+          <label class="kind"><input type="radio" name="churchKind" value="none" checked><span><b>신청 안 함</b><i>일반 회원으로 가입</i></span></label>
+          <label class="kind"><input type="radio" name="churchKind" value="church"><span><b>교회 등록</b><i>교회 소속 증명서 제출</i></span></label>
+          <label class="kind"><input type="radio" name="churchKind" value="worker"><span><b>사역자 등록</b><i>사역자 소속 · 재직 증명서</i></span></label>
+        </div>
+        <div class="regfields" id="regFields" hidden>
+          <div class="grid2">
+            <div class="fld">
+              <label for="suPlace" id="suPlaceLabel">교회 이름<span class="req">*</span></label>
+              <input id="suPlace" type="text" maxlength="60" placeholder="예: 글로벌비전교회">
+            </div>
+            <div class="fld">
+              <label for="suDenom">교단 이름<span class="req">*</span><span class="opt">건전교단 확인용</span></label>
+              <input id="suDenom" type="text" maxlength="40" placeholder="예: 대한예수교장로회 백석">
+            </div>
+            <div class="fld">
+              <label for="suRole" id="suRoleLabel">직분<span class="req">*</span></label>
+              <input id="suRole" type="text" maxlength="40" placeholder="예: 담임목사">
+            </div>
+          </div>
+          <div class="filebox">
+            <input id="docFile" type="file" accept="image/*,application/pdf">
+            <label class="fbtn" for="docFile">소속 증명서 올리기</label>
+            <span class="fname" id="docName">아직 올린 파일이 없습니다</span>
+            <span class="fnote">교단·노회 소속 증명서 또는 재직 증명서 — 사진(JPG·PNG)이나 PDF, 1MB 이하. 사진은 자동으로 줄여서 올립니다.</span>
+          </div>
+        </div>
+      </div>
+
+      <label class="check"><input type="checkbox" id="suAgree"><span><a href="terms.html" target="_blank">이용약관</a>과 <a href="privacy.html" target="_blank">개인정보 처리방침</a>에 동의합니다. (필수)</span></label>
+
+      <div class="formmsg" id="suMsg" role="status" aria-live="polite"></div>
+      <button class="btn btn-gold btn-block" type="submit" id="suSubmit">가입하기</button>
+    </form>
+  </section>
+
+  <!-- ── 로그인 ───────────────────────────────────────────── -->
+  <section class="glass" id="panelLogin" hidden>
+    <div class="ghead"><h2>로그인</h2><span>가입한 이메일과 비밀번호</span></div>
+    <form id="loginForm" novalidate autocomplete="off">
+      <div class="grid2">
+        <div class="fld full">
+          <label for="liEmail">이메일</label>
+          <input id="liEmail" type="email" maxlength="120" placeholder="가입한 이메일" autocomplete="username">
+        </div>
+        <div class="fld full">
+          <label for="liPw">비밀번호</label>
+          <input id="liPw" type="password" maxlength="100" placeholder="비밀번호" autocomplete="current-password">
+        </div>
+      </div>
+      <div class="formmsg" id="liMsg" role="status" aria-live="polite"></div>
+      <button class="btn btn-gold btn-block" type="submit" id="liSubmit">로그인</button>
+    </form>
+  </section>
+
+  <!-- ── 내 정보 ─────────────────────────────────────────── -->
+  <section class="glass" id="panelMe" hidden>
+    <div class="ghead"><h2 id="meHello">내 정보</h2><span id="meEmail"></span></div>
+    <div class="mycard">
+      <div class="mycell"><span>회원</span><b id="meName">—</b></div>
+      <div class="mycell"><span>휴대폰</span><b id="mePhone">—</b></div>
+      <div class="mycell"><span>회원 유형</span><b id="meGrade">—</b></div>
+      <div class="mycell"><span>교회·사역</span><b id="mePlace">—</b></div>
+    </div>
+    <div class="notice" id="meChurch"></div>
+    <div class="notice dc" id="meDc" hidden></div>
+    <div class="acts">
+      <a class="btn btn-gold" href="forms.html" style="display:inline-flex;align-items:center;text-decoration:none">무료 서식 받으러 가기</a>
+      <a class="btn btn-line" href="board.html" style="display:inline-flex;align-items:center;text-decoration:none">동역자 게시판</a>
+      <button class="btn btn-line" type="button" id="meLogout">로그아웃</button>
+    </div>
+  </section>
+
+  <div class="footline">
+    <span>엔학고레 목회지원센터 · 사업자등록번호 842-05-03541 · 02-429-1318 · 서울특별시 광진구 구의강변로3가길 33, 2층</span>
+    <span><a href="terms.html">이용약관</a> · <a href="privacy.html">개인정보 처리방침</a> · <a href="share.html">무료 나눔</a></span>
+  </div>
+</div>
+</body>
+</html>
