@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>목회지원센터 엔학고레</title>
+<link rel="icon" href="assets/favicon.svg">
+<style>
+@font-face{font-family:P;src:url('assets/fonts/Pretendard.woff2') format('woff2');font-weight:100 900;}
+*{box-sizing:border-box;margin:0;padding:0;font-family:P,'Noto Sans KR',sans-serif;}
+html,body{background:#123258;}
+body{color:#fff;position:relative;}
+.hero{position:relative;width:1440px;margin:0 auto;line-height:0;}
+.hero img{width:100%;height:auto;display:block;}
+.hot{position:absolute;display:block;}
+.hot:hover{background:rgba(255,255,255,.14);border-radius:999px;}
+
+.hero{overflow:hidden;}
+.hero img{transform-origin:50% 60%;animation:citydrift 26s ease-in-out infinite alternate;}
+@keyframes citydrift{0%{transform:scale(1.00) translate3d(0,0,0);}100%{transform:scale(1.035) translate3d(-6px,-4px,0);}}
+.news{position:relative;width:1440px;margin:0 auto;overflow:hidden;background:#1b4a7a url('assets/city-day.jpg') center 30%/cover no-repeat;animation:newspan 34s ease-in-out infinite alternate;background-blend-mode:multiply;padding:84px 56px 76px;}
+.news:before{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(16,52,96,.62) 0%,rgba(14,44,88,.72) 45%,rgba(9,28,62,.9) 100%);}
+.news:after{content:'';position:absolute;left:0;right:0;top:0;height:70px;background:linear-gradient(180deg,rgba(56,96,132,.85),rgba(56,96,132,0));}
+.nwrap{position:relative;z-index:2;}
+@keyframes newsp{0%{background-position:50% 22%;}100%{background-position:50% 58%;}}
+.nhd{display:flex;align-items:center;gap:14px;}
+.nhd em{font-style:normal;font-size:11px;font-weight:800;letter-spacing:.16em;color:#dbe9ff;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.34);padding:6px 13px;border-radius:999px;}
+.nhd b{font-size:24px;font-weight:800;letter-spacing:-.03em;color:#fff;}
+.nhd span{font-size:15px;color:rgba(226,238,255,.8);font-weight:500;}
+.nhd a{margin-left:auto;font-size:14px;font-weight:800;color:#0f2a63;text-decoration:none;background:#fff;padding:8px 17px;border-radius:999px;box-shadow:0 8px 22px rgba(0,0,0,.22);}
+
+.hgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;margin-top:28px;}
+.yt{display:flex;align-items:center;gap:16px;margin-top:20px;text-decoration:none;color:#fff;padding:15px 26px;border-radius:999px;background:rgba(255,255,255,.14);border:1.5px solid rgba(255,255,255,.5);backdrop-filter:blur(20px) saturate(1.3);-webkit-backdrop-filter:blur(20px) saturate(1.3);box-shadow:0 16px 36px rgba(4,18,44,.34), inset 0 1px 0 rgba(255,255,255,.55);transition:transform .25s ease,background .25s ease;}
+.yt:hover{transform:translateY(-3px);background:rgba(255,255,255,.22);}
+.yt .pl{width:54px;height:38px;border-radius:10px;background:#ff2b2b;display:flex;align-items:center;justify-content:center;flex:none;box-shadow:0 6px 16px rgba(255,0,0,.35);}
+.yt .pl:after{content:'';border-left:14px solid #fff;border-top:8px solid transparent;border-bottom:8px solid transparent;margin-left:4px;}
+.yt b{font-size:19.5px;font-weight:800;letter-spacing:-.02em;}
+.yt span{font-size:15.5px;color:rgba(226,238,255,.88);font-weight:600;}
+.yt i{margin-left:auto;font-style:normal;font-size:15.5px;font-weight:800;color:#dbe9ff;}
+.nc{position:relative;display:flex;flex-direction:column;border-radius:20px;overflow:hidden;text-decoration:none;color:#fff;background:rgba(255,255,255,.13);border:1.5px solid rgba(255,255,255,.5);backdrop-filter:blur(20px) saturate(1.3);-webkit-backdrop-filter:blur(20px) saturate(1.3);box-shadow:0 22px 48px rgba(4,18,44,.4), inset 0 1px 0 rgba(255,255,255,.55);transition:transform .25s ease, box-shadow .25s ease, background .25s ease;}
+.nc:hover{transform:translateY(-5px);background:rgba(255,255,255,.2);box-shadow:0 30px 60px rgba(4,18,44,.5), inset 0 1px 0 rgba(255,255,255,.7);}
+.nc .ph{position:relative;height:300px;overflow:hidden;flex:none;}
+.nc .ph img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s ease;}
+.nc:hover .ph img{transform:scale(1.05);}
+.nc .ph:after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,30,70,0) 50%,rgba(8,24,58,.55));}
+.nc .tag{position:absolute;left:20px;top:18px;z-index:2;font-size:15px;font-weight:800;letter-spacing:-.01em;color:#12377e;background:#fff;padding:7px 18px;border-radius:999px;box-shadow:0 6px 16px rgba(4,18,44,.3);}
+.nc .tx{display:flex;flex-direction:column;flex:1;padding:26px 30px 24px;}
+.nc h3{font-size:27px;line-height:1.38;font-weight:800;letter-spacing:-.035em;color:#fff;text-shadow:0 2px 12px rgba(4,18,44,.35);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;}
+.nc .sum{margin-top:13px;font-size:17px;line-height:1.6;color:rgba(232,241,255,.86);font-weight:500;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;}
+.nc .foot{margin-top:auto;padding-top:18px;display:flex;align-items:center;justify-content:space-between;border-top:1px solid rgba(255,255,255,.22);}
+.nc .src{font-size:15.5px;color:rgba(226,238,255,.8);font-weight:600;}
+.nc .src b{color:#fff;}
+.nc .go{font-size:15.5px;font-weight:800;color:#dbe9ff;}
+.books{position:relative;width:1440px;margin:0 auto;padding:52px 0 58px;background:linear-gradient(180deg,#0c2a5e 0%,#0a204b 100%);overflow:hidden;}
+.books .bhd{display:flex;align-items:center;gap:14px;padding:0 56px;margin-bottom:26px;}
+.books .bhd em{font-style:normal;font-size:11px;font-weight:800;letter-spacing:.16em;color:#cfe0ff;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);padding:6px 13px;border-radius:999px;}
+.books .bhd b{font-size:24px;font-weight:800;letter-spacing:-.03em;color:#fff;}
+.books .bhd span{font-size:15px;color:rgba(226,238,255,.78);font-weight:500;}
+.brail{position:relative;display:flex;gap:34px;width:max-content;animation:bslide 42s linear infinite;}
+.books:hover .brail{animation-play-state:paused;}
+@keyframes bslide{0%{transform:translateX(0);}100%{transform:translateX(-50%);}}
+.bk{flex:0 0 auto;width:230px;text-align:center;}
+.bk img{width:230px;height:328px;object-fit:cover;border-radius:6px;display:block;box-shadow:0 18px 34px rgba(0,0,0,.5),0 0 0 1px rgba(255,255,255,.12);}
+.bk span{display:block;margin-top:14px;font-size:15px;font-weight:600;color:#dbe8ff;letter-spacing:-.02em;}
+
+.books.top{padding:30px 0 34px;background:linear-gradient(180deg,#0c2a5e 0%,#082049 100%);}
+.books.top .brail{gap:30px;}
+.books.top .bk{width:168px;}
+.books.top .bk img{width:168px;height:240px;border-radius:5px;box-shadow:0 14px 28px rgba(0,0,0,.5),0 0 0 1px rgba(255,255,255,.12);}
+.books.top .bk span{display:none;}
+.books.bot .bk{width:200px;}
+.books.bot .bk img{width:200px;height:286px;}
+
+
+/* floating white tab header */
+.hd{position:absolute;top:0;left:0;right:0;z-index:6;line-height:1.2;height:0;}
+.hd .brand{position:absolute;left:54px;top:18px;display:flex;align-items:center;gap:10px;text-decoration:none;line-height:1;}
+.hd .brand img{height:44px;width:auto;display:block;}
+.hd .brand b{font-size:20px;font-weight:700;letter-spacing:-.04em;color:#12326e;padding-top:6px;}
+.hd nav{position:absolute;top:0;left:56%;transform:translateX(-50%);display:flex;align-items:center;gap:20px;height:82px;padding:0 46px;background:#fff;border-radius:0 0 46px 46px;box-shadow:0 18px 40px rgba(12,44,102,.18);white-space:nowrap;}
+.hd nav:before,.hd nav:after{content:'';position:absolute;top:0;width:46px;height:46px;pointer-events:none;}
+.hd nav:before{left:-46px;background:radial-gradient(circle at 0 100%,rgba(255,255,255,0) 45px,#fff 45.6px);}
+.hd nav:after{right:-46px;background:radial-gradient(circle at 100% 100%,rgba(255,255,255,0) 45px,#fff 45.6px);}
+.hd nav a{font-size:16.5px;font-weight:700;letter-spacing:-.035em;color:#16346c;color:#16346c;text-decoration:none;transition:color .2s;}
+.hd nav a:hover{color:#1557c4;}
+.hd nav a.on{background:#1557c4;color:#fff;padding:12px 26px;border-radius:999px;box-shadow:0 10px 22px rgba(21,87,196,.34);}
+.hd nav a.acct{font-size:15.5px;font-weight:600;color:#2c58a6;padding-left:22px;border-left:1.5px solid #dbe6f8;letter-spacing:-.02em;}
+
+.hd.stuck nav{position:fixed;top:14px;left:50%;transform:translateX(-50%);z-index:60;height:70px;border-radius:999px;background:rgba(255,255,255,.58);backdrop-filter:blur(22px) saturate(1.7);-webkit-backdrop-filter:blur(22px) saturate(1.7);border:1.5px solid rgba(255,255,255,.65);box-shadow:0 18px 40px rgba(6,24,60,.3),inset 0 1px 0 rgba(255,255,255,.8);animation:hdrop .28s ease;}
+.hd.stuck nav:before,.hd.stuck nav:after{display:none;}
+.hd.stuck .brand{opacity:0;pointer-events:none;}
+.hd .brand{transition:opacity .2s ease;}
+@keyframes hdrop{0%{transform:translate(-50%,-100%);}100%{transform:translate(-50%,0);}}
+</style><script src="fit.js" defer></script>
+</head>
+<body>
+<div class="hero">
+  <img src="assets/top-d10.png" alt="목회지원센터 엔학고레">
+  <header class="hd">
+    <a class="brand" href="about.html"><img src="assets/enhagore-logo-navy.svg" alt="엔학고레"><b>목회지원센터</b></a>
+    <nav><a href="about.html">엔학고레 소개</a><a href="share.html">무료 지원</a><a href="ministry.html">목회 지원</a><a href="news.html">소식</a><a href="gathering.html">정기 모임</a><a href="lecture.html">AI 강의</a><a href="#">동역 신청</a><a class="acct" href="#">회원가입 · 로그인</a></nav>
+  </header>
+</div>
+
+<section class="news">
+  <div class="nwrap">
+    <div class="nhd"><em>HEADLINE NEWS</em><b>헤드라인 뉴스</b><span>청소년·백석총회·기독교계·행사 소식을 전합니다</span><a href="news.html">전체 보기 →</a></div>
+    <div class="hgrid">
+      <a class="nc" href="news.html#youth">
+        <div class="ph"><img src="assets/news/n1.png" alt=""><span class="tag">청소년</span></div>
+        <div class="tx"><h3>GV청소년선교회, 제46차 청소년 바이블컨퍼런스 연다</h3><div class="sum">10대들의 질문에 성경으로 답하는 자리. 1월 12일 전국 청소년과 지도자가 모입니다.</div>
+          <div class="foot"><div class="src"><b>기독일보</b> · 12.05</div><span class="go">자세히 →</span></div></div>
+      </a>
+      <a class="nc" href="news.html#baekseok">
+        <div class="ph"><img src="assets/news/b1.png" alt=""><span class="tag">백석총회</span></div>
+        <div class="tx"><h3>예장백석, 2028년 설립 50주년 준비위 출범</h3><div class="sum">설립 50주년을 앞두고 준비위원회가 출범했습니다. 이승수 총회장에게 위촉장이 전달됐습니다.</div>
+          <div class="foot"><div class="src"><b>기독일보</b> · 12.02</div><span class="go">자세히 →</span></div></div>
+      </a>
+      <a class="nc" href="news.html#christian">
+        <div class="ph"><img src="assets/news/c1.png" alt=""><span class="tag">기독교계</span></div>
+        <div class="tx"><h3>AI·연합·이단 과제 마주하다⋯ 한국교회는 재정비 중</h3><div class="sum">국민일보가 꼽은 2026 한국교회 다섯 장면. 개신교인은 10년 새 123만 명 넘게 줄었습니다.</div>
+          <div class="foot"><div class="src"><b>국민일보</b> · 12.30</div><span class="go">자세히 →</span></div></div>
+      </a>
+      <a class="nc" href="news.html#event">
+        <div class="ph"><img src="assets/news/m1.png" alt=""><span class="tag">행사</span></div>
+        <div class="tx"><h3>2026 청소년 겨울수련회, ‘말씀 안에서 나를 만나다’</h3><div class="sum">대한성공회 서울교구가 12월 25일부터 27일까지 서울유스호스텔에서 2박 3일로 열었습니다.</div>
+          <div class="foot"><div class="src"><b>대한성공회 서울교구</b> · 12.07</div><span class="go">자세히 →</span></div></div>
+      </a>
+    </div>
+    <a class="yt" href="https://www.youtube.com/@cheongsonyeonnara" target="_blank" rel="noopener">
+      <span class="pl"></span><b>청소년 나라 유튜브</b><span>청소년 소식을 영상으로 · youtube.com/@cheongsonyeonnara</span><i>채널 보기 →</i>
+    </a>
+  </div>
+</section>
+
+<section class="books">
+  <div class="bhd"><em>BOOKS</em><b>박재용 목사의 저서</b><span>엔학고레 목회지원센터와 함께한 책들</span></div>
+  <div class="brail"><div class="bk"><img src="assets/books/ai-preacher-앞표지.png" alt=""><span>AI 시대의 설교자</span></div><div class="bk"><img src="assets/books/wisdom-380-앞표지.png" alt=""><span>웨스트민스터 소요리문답</span></div><div class="bk"><img src="assets/books/big-picture-앞표지.jpg" alt=""><span>하나님의 빅 픽처</span></div><div class="bk"><img src="assets/books/window-of-god-앞표지.png" alt=""><span>하나님의 창</span></div><div class="bk"><img src="assets/books/boy-who-swallowed-light-앞표지.png" alt=""><span>빛을 삼킨 소년</span></div><div class="bk"><img src="assets/books/ugly-duckling-앞표지.png" alt=""><span>21세기 미운 오리 새끼</span></div><div class="bk"><img src="assets/books/ai-preacher-앞표지.png" alt=""><span>AI 시대의 설교자</span></div><div class="bk"><img src="assets/books/wisdom-380-앞표지.png" alt=""><span>웨스트민스터 소요리문답</span></div><div class="bk"><img src="assets/books/big-picture-앞표지.jpg" alt=""><span>하나님의 빅 픽처</span></div><div class="bk"><img src="assets/books/window-of-god-앞표지.png" alt=""><span>하나님의 창</span></div><div class="bk"><img src="assets/books/boy-who-swallowed-light-앞표지.png" alt=""><span>빛을 삼킨 소년</span></div><div class="bk"><img src="assets/books/ugly-duckling-앞표지.png" alt=""><span>21세기 미운 오리 새끼</span></div><div class="bk"><img src="assets/books/ai-preacher-앞표지.png" alt=""><span>AI 시대의 설교자</span></div><div class="bk"><img src="assets/books/wisdom-380-앞표지.png" alt=""><span>웨스트민스터 소요리문답</span></div><div class="bk"><img src="assets/books/big-picture-앞표지.jpg" alt=""><span>하나님의 빅 픽처</span></div><div class="bk"><img src="assets/books/window-of-god-앞표지.png" alt=""><span>하나님의 창</span></div><div class="bk"><img src="assets/books/boy-who-swallowed-light-앞표지.png" alt=""><span>빛을 삼킨 소년</span></div><div class="bk"><img src="assets/books/ugly-duckling-앞표지.png" alt=""><span>21세기 미운 오리 새끼</span></div><div class="bk"><img src="assets/books/ai-preacher-앞표지.png" alt=""><span>AI 시대의 설교자</span></div><div class="bk"><img src="assets/books/wisdom-380-앞표지.png" alt=""><span>웨스트민스터 소요리문답</span></div><div class="bk"><img src="assets/books/big-picture-앞표지.jpg" alt=""><span>하나님의 빅 픽처</span></div><div class="bk"><img src="assets/books/window-of-god-앞표지.png" alt=""><span>하나님의 창</span></div><div class="bk"><img src="assets/books/boy-who-swallowed-light-앞표지.png" alt=""><span>빛을 삼킨 소년</span></div><div class="bk"><img src="assets/books/ugly-duckling-앞표지.png" alt=""><span>21세기 미운 오리 새끼</span></div></div>
+</section>
+
+<script>
+(function(){var hd=document.querySelector('.hd');function on(){hd.classList.toggle('stuck', window.scrollY>60);}window.addEventListener('scroll',on,{passive:true});on();})();
+</script>
+</body></html>
