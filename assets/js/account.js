@@ -286,6 +286,7 @@
       return E.refresh().then(function () {
         if (paintMe()) {
           if (next === 'forms') { location.href = 'forms.html'; return; }
+          if (next === 'cards') { location.href = 'cards.html#order'; return; }
           var m = E.state.member;
           $('#meHello').textContent = m.name + '님, 가입이 끝났습니다';
         }
@@ -306,6 +307,7 @@
       if (!res.ok) return msg(liMsg, (res.data && res.data.message) || '로그인하지 못했습니다.', 'bad');
       return E.refresh().then(function () {
         if (next === 'forms') { location.href = 'forms.html'; return; }
+        if (next === 'cards') { location.href = 'cards.html#order'; return; }
         paintMe();
       });
     });

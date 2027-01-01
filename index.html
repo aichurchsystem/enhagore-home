@@ -107,6 +107,16 @@ body{color:#fff;position:relative;}
 .dcbanner .go{position:relative;z-index:2;display:inline-flex;align-items:center;gap:6px;font-size:15.5px;font-weight:800;color:#12377e;background:#fff;padding:11px 20px;border-radius:999px;box-shadow:0 10px 24px rgba(2,12,40,.4);transition:transform .2s,background .2s;}
 .dcbanner:hover .go{transform:translateX(4px);background:#fff8e3;}
 .dcbanner:hover .txt{color:#fffbe8;}
+
+/* ── 공지 막대 (2027-01-01) — notice.html 로 ── */
+.noticebar{position:relative;display:flex;align-items:center;gap:14px;width:1440px;height:62px;margin:0 auto;padding:0 56px;text-decoration:none;color:#fff;
+  background:linear-gradient(90deg,#0b2350 0%,#12356f 50%,#0b2350 100%);border-bottom:1px solid rgba(255,255,255,.14);}
+.noticebar .tg{flex:none;font-size:11.5px;font-weight:800;letter-spacing:.14em;color:#12377e;background:linear-gradient(172deg,#fff3cf,#f4d486);padding:5px 12px;border-radius:999px;}
+.noticebar b{flex:none;font-size:16.5px;font-weight:800;letter-spacing:-.02em;color:#fff;}
+.noticebar span{font-size:13.5px;color:rgba(226,238,255,.8);font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.noticebar i{margin-left:auto;flex:none;font-style:normal;font-size:13.5px;font-weight:800;color:#f6e3b4;}
+.noticebar:hover b{color:#fffbe8;}
+.noticebar:hover span{color:#fff;}
 </style><script src="fit.js" defer></script>
 <script src="assets/js/member.js?v=20261231a" defer></script>
 </head>
@@ -132,7 +142,9 @@ body{color:#fff;position:relative;}
   </header>
 </div>
 
-
+<a class="noticebar" href="notice.html" aria-label="공지사항 — 주보·명함 인쇄 배송비 안내">
+  <span class="tg">공지</span><b>주보·명함 인쇄 배송비 안내</b><span>5만 원 이상 주문은 기본 배송비 무료 · 리플렛(주보)은 무게에 따라 추가 배송비가 붙을 수 있어 확정 후 안내</span><i>공지사항 →</i>
+</a>
 
 <section class="news">
   <div class="nwrap">

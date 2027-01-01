@@ -1,0 +1,1459 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>무료 명함 템플릿 50종 — 엔학고레 목회지원센터</title>
+<meta name="description" content="목회자가 자기 정보로 바꿔 쓰는 무료 명함 템플릿 50종(가로 25·세로 25)과 고급지 목업 10종. 앞·뒷면 미리보기와 도련 3mm를 포함한 인쇄용 PDF(96×56mm), 그리고 레드프린팅 기준 명함·주보 단가표와 주문 신청.">
+<link rel="icon" href="assets/favicon.svg">
+<style>
+@font-face{font-family:P;src:url('assets/fonts/Pretendard.woff2') format('woff2');font-weight:100 900;}
+*{box-sizing:border-box;margin:0;padding:0;font-family:P,'Noto Sans KR',sans-serif;}
+[hidden]{display:none !important;}
+html{background:#0c2a5e;overflow-x:hidden;}
+body{width:1440px;margin:0 auto;min-height:1080px;color:#fff;position:relative;overflow-x:hidden;overflow-x:clip;
+  background:#164a86 url('assets/city-day.jpg') center 38%/cover no-repeat;}
+body:before{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(24,78,146,.16) 0%,rgba(14,52,108,.30) 30%,rgba(12,44,96,.62) 48%,rgba(7,24,56,.90) 100%);}
+body:after{content:'';position:absolute;right:-60px;top:-80px;width:900px;height:700px;background:radial-gradient(closest-side,rgba(70,140,255,.34),rgba(70,140,255,0) 72%);pointer-events:none;}
+.bgc{position:absolute;left:0;top:0;width:1440px;z-index:0;-webkit-mask-image:linear-gradient(180deg,#000 55%,rgba(0,0,0,0) 96%);mask-image:linear-gradient(180deg,#000 55%,rgba(0,0,0,0) 96%);}
+.bgc img{width:100%;display:block;}
+.bgc:after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,38,86,.34) 0%,rgba(10,38,86,.55) 55%,rgba(9,32,72,.9) 100%);}
+.wrap{position:relative;z-index:2;min-height:1080px;display:flex;flex-direction:column;padding:0 56px 46px;}
+
+/* floating glass header — 다른 쪽과 같은 모양 */
+.hd{position:relative;height:0;z-index:40;}
+.hd .brand{position:absolute;left:0;top:20px;display:flex;align-items:center;gap:10px;text-decoration:none;}
+.hd .brand img{height:44px;width:auto;display:block;}
+.hd nav{position:absolute;top:14px;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:20px;height:70px;padding:0 26px 0 34px;border-radius:999px;white-space:nowrap;
+  background:rgba(255,255,255,.16);backdrop-filter:blur(22px) saturate(1.6);-webkit-backdrop-filter:blur(22px) saturate(1.6);
+  border:1.5px solid rgba(255,255,255,.5);box-shadow:0 18px 40px rgba(4,20,52,.38),inset 0 1px 0 rgba(255,255,255,.55);}
+.hd nav a{font-size:16.5px;font-weight:700;letter-spacing:-.035em;color:#eaf2ff;text-decoration:none;transition:color .2s,background .2s;}
+.hd nav a:hover{color:#fff;}
+.hd nav a.on{background:#fff;color:#12377e;padding:11px 24px;border-radius:999px;box-shadow:0 10px 22px rgba(4,20,54,.34);}
+.hd nav a.acct{font-size:15px;font-weight:600;color:#cfe0ff;padding-left:22px;border-left:1.5px solid rgba(255,255,255,.35);}
+
+/* title */
+.top{margin-top:116px;text-align:center;}
+.top em{display:inline-block;font-style:normal;font-size:12.5px;font-weight:800;letter-spacing:.18em;color:#f6e3b4;background:rgba(244,212,134,.12);border:1px solid rgba(244,212,134,.45);padding:6px 15px;border-radius:999px;}
+.top h1{font-size:60px;font-weight:800;letter-spacing:-.05em;line-height:1.08;margin-top:14px;text-shadow:0 10px 34px rgba(3,18,48,.55);}
+.top p{font-size:17px;color:rgba(224,236,255,.9);font-weight:500;margin-top:12px;}
+.top p b{color:#f6e3b4;font-weight:800;}
+.backlink{display:inline-flex;align-items:center;gap:6px;margin-top:14px;font-size:13.5px;font-weight:700;color:#dbe9ff;text-decoration:none;background:rgba(255,255,255,.10);border:1.5px solid rgba(255,255,255,.32);padding:7px 14px;border-radius:999px;transition:background .2s,color .2s,border-color .2s;}
+.backlink:hover{background:#fff;color:#12377e;border-color:#fff;}
+
+/* tools — 검색·갈래 */
+.tools{position:sticky;top:12px;z-index:30;margin-top:26px;padding:16px 18px 14px;border-radius:24px;
+  background:rgba(11,34,78,.72);backdrop-filter:blur(22px) saturate(1.35);-webkit-backdrop-filter:blur(22px) saturate(1.35);
+  border:1.5px solid rgba(255,255,255,.34);box-shadow:0 22px 50px rgba(3,16,42,.45),inset 0 1px 0 rgba(255,255,255,.35);}
+.trow{display:flex;align-items:center;gap:14px;}
+.search{flex:1;position:relative;display:flex;align-items:center;}
+.search svg{position:absolute;left:20px;width:22px;height:22px;stroke:#cfe0ff;stroke-width:2.2;fill:none;stroke-linecap:round;pointer-events:none;opacity:.85;}
+.search input{width:100%;height:56px;border-radius:999px;border:1.5px solid rgba(255,255,255,.42);background:rgba(8,26,60,.55);color:#fff;
+  font-size:17.5px;font-weight:600;letter-spacing:-.01em;padding:0 22px 0 56px;outline:none;transition:border-color .2s,box-shadow .2s,background .2s;}
+.search input::placeholder{color:rgba(207,224,255,.6);font-weight:500;}
+.search input:focus{border-color:#f4d486;box-shadow:0 0 0 4px rgba(244,212,134,.18);background:rgba(8,26,60,.7);}
+.search input::-webkit-search-cancel-button{filter:invert(1);opacity:.7;}
+.count{flex:none;font-size:14.5px;font-weight:700;color:rgba(219,233,255,.82);padding-right:6px;white-space:nowrap;}
+.count b{font-size:22px;font-weight:800;color:#f6e3b4;margin:0 2px;font-variant-numeric:tabular-nums;}
+
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;}
+.chip{appearance:none;cursor:pointer;display:inline-flex;align-items:center;gap:7px;font-family:P;font-size:15px;font-weight:800;letter-spacing:-.02em;
+  color:#dbe9ff;background:rgba(255,255,255,.10);border:1.5px solid rgba(255,255,255,.30);padding:8px 16px;border-radius:999px;transition:all .2s ease;}
+.chip i.cd{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--c);box-shadow:0 0 0 1.5px rgba(19,42,86,.25);}
+.chip b{font-weight:800;opacity:.62;font-size:13px;margin-left:1px;font-variant-numeric:tabular-nums;}
+.chip:hover{background:rgba(255,255,255,.2);}
+.chip.on{background:#fff;color:#12377e;border-color:#fff;box-shadow:0 8px 22px rgba(4,18,44,.35);}
+.chip.on b{opacity:.7;}
+
+/* 한눈에 보기 바 */
+.zipbar{display:flex;align-items:center;gap:10px;margin-top:14px;flex-wrap:wrap;}
+.zl{display:inline-flex;align-items:center;gap:8px;font-size:13.5px;font-weight:800;color:rgba(219,233,255,.84);letter-spacing:-.01em;margin-right:4px;}
+.zl svg{width:19px;height:19px;stroke:#f4d486;stroke-width:2.1;fill:none;stroke-linecap:round;stroke-linejoin:round;}
+.zip{display:inline-flex;align-items:center;gap:7px;text-decoration:none;font-size:13.5px;font-weight:800;letter-spacing:-.02em;color:#f6e3b4;
+  background:rgba(246,214,130,.10);border:1.5px solid rgba(246,214,130,.42);padding:8px 14px;border-radius:999px;transition:all .2s ease;}
+.zip b{font-weight:800;color:#fff;font-variant-numeric:tabular-nums;}
+.zip i{font-style:normal;font-size:10px;font-weight:800;letter-spacing:.08em;color:#f4d486;background:rgba(244,212,134,.14);border-radius:6px;padding:2px 6px;}
+.zip:hover{background:#f4d486;color:#132a56;border-color:#f4d486;}
+.zip:hover b,.zip:hover i{color:#132a56;}
+.zip:hover i{background:rgba(19,42,86,.12);}
+
+/* 규격 안내 */
+.spec{margin-top:14px;padding:16px 20px;border-radius:20px;background:rgba(255,255,255,.075);border:1.5px solid rgba(255,255,255,.22);
+  display:flex;flex-direction:column;gap:8px;font-size:13.5px;font-weight:600;color:rgba(224,236,255,.86);line-height:1.55;letter-spacing:-.01em;}
+.specrow{display:flex;gap:14px;}
+.specrow b{flex:none;width:108px;color:#f6e3b4;font-weight:800;}
+
+/* gallery */
+.sec{margin-top:30px;}
+.sechead{display:flex;align-items:center;gap:12px;flex-wrap:wrap;}
+.sechead em{font-style:normal;font-size:11.5px;font-weight:800;letter-spacing:.16em;color:#f6e3b4;background:rgba(244,212,134,.12);border:1px solid rgba(244,212,134,.45);padding:5px 12px;border-radius:999px;}
+.sechead h2{font-size:27px;font-weight:800;letter-spacing:-.045em;text-shadow:0 6px 20px rgba(3,18,48,.5);}
+.sechead h3{font-size:22px;font-weight:800;letter-spacing:-.04em;}
+.sechead span{font-size:13.5px;font-weight:600;color:rgba(219,233,255,.75);}
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:14px;}
+.gal.vert{grid-template-columns:repeat(4,1fr);}
+.tpl{display:flex;flex-direction:column;border-radius:20px;overflow:hidden;
+  background:rgba(255,255,255,.105);border:1.5px solid rgba(255,255,255,.28);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  box-shadow:0 14px 30px rgba(4,18,44,.26),inset 0 1px 0 rgba(255,255,255,.28);
+  transition:background .2s ease,transform .2s ease,border-color .2s ease,box-shadow .2s ease;}
+.tpl:hover{background:rgba(255,255,255,.17);transform:translateY(-3px);border-color:rgba(244,212,134,.7);box-shadow:0 22px 44px rgba(3,16,42,.45),inset 0 1px 0 rgba(255,255,255,.35);}
+.tpl .shot{position:relative;display:block;background:rgba(8,24,56,.35);overflow:hidden;flex:none;}
+.tpl .shot img{display:block;width:100%;height:auto;}
+.zoom{position:absolute;right:10px;bottom:10px;display:inline-flex;align-items:center;gap:5px;font-size:11.5px;font-weight:800;letter-spacing:-.01em;
+  color:#eaf2ff;background:rgba(6,20,48,.62);border:1px solid rgba(255,255,255,.4);padding:5px 10px;border-radius:999px;
+  backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);opacity:0;transition:opacity .2s ease;}
+.zoom svg{width:12px;height:12px;stroke:currentColor;stroke-width:2.4;fill:none;stroke-linecap:round;}
+.tpl:hover .zoom,.shot:focus-visible .zoom,.bshot:hover .zoom{opacity:1;}
+.bshot .zoom{opacity:1;}
+.tpl .body{display:flex;flex-direction:column;gap:7px;padding:13px 15px 15px;flex:1;}
+.tpl .row1{display:flex;align-items:center;gap:8px;}
+.tpl .code{flex:none;font-size:13px;font-weight:800;letter-spacing:.03em;color:#f6e3b4;background:rgba(244,212,134,.12);border:1px solid rgba(244,212,134,.42);padding:3px 9px;border-radius:8px;font-variant-numeric:tabular-nums;}
+.tpl .kind{font-size:11.5px;font-weight:700;letter-spacing:-.01em;color:rgba(219,233,255,.62);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.tpl h3{font-size:18.5px;font-weight:800;letter-spacing:-.035em;line-height:1.25;color:#fff;text-shadow:0 2px 10px rgba(2,10,28,.45);}
+.tpl p{font-size:12.5px;font-weight:500;color:rgba(220,234,255,.76);line-height:1.5;letter-spacing:-.005em;}
+.tpl .acts{display:flex;gap:7px;margin-top:auto;padding-top:6px;flex-wrap:wrap;}
+.btn{display:inline-flex;align-items:center;gap:5px;text-decoration:none;font-family:P;cursor:pointer;font-size:12.5px;font-weight:800;letter-spacing:-.015em;padding:8px 13px;border-radius:999px;transition:all .2s ease;white-space:nowrap;}
+.btn svg{width:14px;height:14px;stroke:currentColor;stroke-width:2.4;fill:none;stroke-linecap:round;stroke-linejoin:round;}
+.btn.pdf{background:linear-gradient(172deg,#F6E6C0,#E3C683 55%,#D3B075);color:#132a56;border:1.5px solid #f6e6c0;box-shadow:0 8px 20px rgba(193,154,75,.25);}
+.btn.pdf:hover{filter:brightness(1.06);}
+.btn.ghost{color:#eaf2ff;background:rgba(255,255,255,.10);border:1.5px solid rgba(255,255,255,.34);}
+.btn.ghost:hover{background:#fff;color:#12377e;border-color:#fff;}
+.btn:disabled{opacity:.55;cursor:default;}
+
+/* 묶음 시트 */
+.gal.sheets{grid-template-columns:repeat(3,1fr);}
+.sheet{display:flex;flex-direction:column;text-decoration:none;color:#fff;border-radius:20px;overflow:hidden;
+  background:rgba(255,255,255,.105);border:1.5px solid rgba(255,255,255,.28);box-shadow:0 14px 30px rgba(4,18,44,.26);transition:background .2s,transform .2s,border-color .2s;}
+.sheet:hover{background:rgba(255,255,255,.17);transform:translateY(-3px);border-color:rgba(244,212,134,.7);}
+.sheet img{display:block;width:100%;height:auto;}
+.sheet span{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:12px 16px;}
+.sheet b{font-size:15px;font-weight:800;letter-spacing:-.03em;}
+.sheet i{display:inline-flex;align-items:center;gap:5px;font-style:normal;font-size:12px;font-weight:800;color:#dbe9ff;}
+.sheet i svg{width:13px;height:13px;stroke:currentColor;stroke-width:2.4;fill:none;stroke-linecap:round;}
+
+.empty{grid-column:1/-1;display:flex;flex-direction:column;align-items:center;gap:12px;padding:56px 20px;border-radius:22px;border:1.5px dashed rgba(255,255,255,.32);background:rgba(255,255,255,.06);text-align:center;}
+.empty[hidden]{display:none;}
+.empty b{font-size:20px;font-weight:800;letter-spacing:-.03em;}
+.empty span{font-size:14.5px;color:rgba(224,236,255,.78);font-weight:500;}
+.empty button{appearance:none;cursor:pointer;font-family:P;font-size:14px;font-weight:800;color:#12377e;background:#fff;border:0;border-radius:999px;padding:10px 22px;box-shadow:0 10px 22px rgba(4,18,44,.35);}
+
+/* ── 단가표 ──────────────────────────────────────────────── */
+.price{margin-top:34px;padding:22px 22px 20px;border-radius:26px;background:rgba(9,30,68,.55);border:1.5px solid rgba(255,255,255,.26);
+  box-shadow:0 22px 50px rgba(3,16,42,.4),inset 0 1px 0 rgba(255,255,255,.24);}
+.pnotice{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px;font-size:13.5px;font-weight:700;color:#eaf2ff;line-height:1.5;}
+.pnotice span{background:rgba(244,212,134,.12);border:1px solid rgba(244,212,134,.42);border-radius:12px;padding:9px 13px;}
+.pnotice b{color:#f6e3b4;font-weight:800;}
+.ptitle{display:flex;align-items:baseline;gap:10px;margin-top:20px;font-size:19px;font-weight:800;letter-spacing:-.03em;color:#fff;}
+.ptitle span{font-size:12.5px;font-weight:600;color:rgba(219,233,255,.7);letter-spacing:-.01em;}
+.pgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:10px;}
+.pgroup{border-radius:16px;background:rgba(255,255,255,.07);border:1.5px solid rgba(255,255,255,.22);overflow:hidden;}
+.pghd{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:11px 14px;background:rgba(255,255,255,.08);border-bottom:1px solid rgba(255,255,255,.16);}
+.pghd b{font-size:14px;font-weight:800;letter-spacing:-.02em;color:#fff;}
+.pghd span{font-size:11.5px;font-weight:600;color:rgba(219,233,255,.65);white-space:nowrap;}
+table.pt{width:100%;border-collapse:collapse;font-size:12.5px;}
+table.pt th{text-align:right;font-size:11.5px;font-weight:800;color:rgba(219,233,255,.62);padding:8px 10px 6px;letter-spacing:-.01em;white-space:nowrap;}
+table.pt th:first-child,table.pt td:first-child{text-align:left;padding-left:14px;}
+table.pt th:last-child,table.pt td:last-child{padding-right:14px;}
+table.pt td{text-align:right;padding:8px 10px;border-top:1px solid rgba(255,255,255,.1);color:rgba(224,236,255,.88);font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap;}
+table.pt td b{color:#fff;font-weight:800;}
+table.pt td.q{font-weight:800;color:#f6e3b4;}
+table.pt td.per{color:rgba(207,224,255,.6);}
+.pfine{margin-top:12px;font-size:12px;color:rgba(213,228,255,.62);font-weight:500;line-height:1.55;}
+.bwrap{display:grid;grid-template-columns:420px 1fr;gap:16px;margin-top:10px;}
+.bshot{position:relative;display:block;border-radius:16px;overflow:hidden;border:1.5px solid rgba(255,255,255,.24);background:rgba(8,24,56,.35);align-self:start;}
+.bshot img{display:block;width:100%;height:auto;}
+.binfo{border-radius:16px;background:rgba(255,255,255,.07);border:1.5px solid rgba(255,255,255,.22);padding:14px 16px;}
+.blead{font-size:14px;font-weight:600;color:#eaf2ff;}
+.blead b{color:#f6e3b4;font-weight:800;}
+.bsub{margin-top:6px;font-size:12px;font-weight:500;color:rgba(213,228,255,.7);line-height:1.55;}
+.binfo table.pt{margin-top:8px;background:rgba(8,26,60,.35);border-radius:10px;overflow:hidden;}
+.bship{margin-top:10px;font-size:12.5px;font-weight:700;color:#f6e3b4;line-height:1.5;}
+.bmini{margin-top:10px;}
+.bmini a{display:flex;align-items:center;gap:10px;text-decoration:none;color:#dbe9ff;font-size:12px;font-weight:700;}
+.bmini img{width:150px;height:auto;border-radius:8px;border:1px solid rgba(255,255,255,.25);display:block;}
+.bmini a:hover span{color:#fff;text-decoration:underline;}
+
+/* ── 주문 신청 ───────────────────────────────────────────── */
+.orderbox{margin-top:14px;padding:20px 22px 18px;border-radius:24px;background:rgba(9,30,68,.62);border:1.5px solid rgba(255,255,255,.28);
+  box-shadow:0 22px 50px rgba(3,16,42,.42),inset 0 1px 0 rgba(255,255,255,.26);}
+.ologin{display:flex;align-items:center;gap:12px;flex-wrap:wrap;font-size:14px;font-weight:600;color:#eaf2ff;}
+.ologin b{font-size:16px;font-weight:800;}
+.ologin span{color:rgba(219,233,255,.72);font-size:13px;}
+.ologin .btn{margin-left:0;}
+.ogrid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;}
+.ogrid.v{grid-template-columns:repeat(3,1fr);margin-top:10px;}
+.ofld{display:flex;flex-direction:column;gap:6px;min-width:0;}
+.ofld.full{grid-column:1/-1;}
+.ofld label{font-size:12px;font-weight:800;color:rgba(219,233,255,.82);letter-spacing:-.01em;}
+.ofld label span{font-weight:600;color:rgba(219,233,255,.55);}
+.ofld input,.ofld select,.ofld textarea{width:100%;min-height:44px;border-radius:12px;border:1.5px solid rgba(255,255,255,.34);background:rgba(8,26,60,.55);color:#fff;
+  font-family:P;font-size:14.5px;font-weight:600;padding:9px 12px;outline:none;}
+.ofld select option{color:#12377e;background:#fff;}
+.ofld textarea{resize:vertical;line-height:1.5;}
+.ofld input:focus,.ofld select:focus,.ofld textarea:focus{border-color:#f4d486;box-shadow:0 0 0 3px rgba(244,212,134,.16);}
+.ofld input::placeholder,.ofld textarea::placeholder{color:rgba(207,224,255,.5);font-weight:500;}
+.ofld input[type=file]{padding:8px;font-size:12.5px;}
+.discbox{margin-top:14px;padding:13px 15px;border-radius:16px;background:rgba(255,255,255,.07);border:1.5px solid rgba(255,255,255,.2);}
+.dhd{font-size:14px;font-weight:800;color:#fff;}
+.dhd span{font-size:12px;font-weight:600;color:rgba(219,233,255,.65);margin-left:8px;}
+.dauto{margin-top:8px;font-size:13.5px;font-weight:700;color:#9ff0c8;}
+.dopts{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px;}
+.dopt{display:inline-flex;align-items:center;gap:7px;cursor:pointer;background:rgba(255,255,255,.08);border:1.5px solid rgba(255,255,255,.28);border-radius:12px;padding:8px 12px;}
+.dopt input{accent-color:#f4d486;}
+.dopt span{display:flex;flex-direction:column;gap:1px;}
+.dopt b{font-size:13.5px;font-weight:800;color:#fff;}
+.dopt i{font-style:normal;font-size:11px;font-weight:600;color:rgba(219,233,255,.64);}
+.dopt:has(input:checked){border-color:#f4d486;background:rgba(244,212,134,.14);}
+.verify{margin-top:10px;padding-top:10px;border-top:1px dashed rgba(255,255,255,.22);}
+.vlead{font-size:12.5px;font-weight:600;color:#fbeecb;line-height:1.55;}
+.osum{margin-top:14px;border-radius:16px;background:rgba(8,26,60,.55);border:1.5px solid rgba(255,255,255,.24);padding:12px 16px;display:flex;flex-direction:column;gap:6px;}
+.srow{display:flex;align-items:baseline;justify-content:space-between;gap:14px;font-size:13.5px;font-weight:600;color:rgba(224,236,255,.86);}
+.srow b{font-weight:800;color:#fff;font-variant-numeric:tabular-nums;text-align:right;}
+.srow.disc b{color:#9ff0c8;}
+.srow.pend b{color:#f6e3b4;}
+.srow.total{margin-top:4px;padding-top:8px;border-top:1px solid rgba(255,255,255,.24);font-size:16px;}
+.srow.total b{font-size:22px;color:#f6e3b4;}
+.snote{font-size:11.5px;font-weight:500;color:rgba(213,228,255,.65);line-height:1.5;margin-top:2px;}
+.oact{display:flex;align-items:center;gap:12px;margin-top:14px;flex-wrap:wrap;}
+.obig{font-size:16px;padding:13px 26px;}
+.omsg{font-size:13px;font-weight:700;color:#ffb9a8;}
+.omsg.ok{color:#9ff0c8;}
+.ohnote{margin-top:10px;font-size:12px;font-weight:500;color:rgba(213,228,255,.66);line-height:1.5;}
+.oresult{margin-top:14px;padding:16px 18px;border-radius:16px;background:rgba(244,212,134,.12);border:1.5px solid rgba(244,212,134,.5);font-size:13.5px;font-weight:600;color:#fff;line-height:1.65;}
+.oresult h3{font-size:19px;font-weight:800;letter-spacing:-.03em;color:#f6e3b4;margin-bottom:6px;}
+.oresult .ono{font-family:ui-monospace,Menlo,monospace;font-size:15px;font-weight:800;color:#fff;}
+.oresult a{color:#f6e3b4;}
+.omy{margin-top:16px;}
+.omy .sechead{margin-bottom:0;}
+.olist{display:flex;flex-direction:column;gap:8px;margin-top:10px;}
+.oitem{border-radius:14px;background:rgba(255,255,255,.07);border:1.5px solid rgba(255,255,255,.2);padding:11px 14px;font-size:12.5px;font-weight:600;color:rgba(224,236,255,.85);display:flex;flex-direction:column;gap:4px;}
+.oitem .top{display:flex;align-items:center;gap:10px;flex-wrap:wrap;}
+.oitem .no{font-family:ui-monospace,Menlo,monospace;font-weight:800;color:#fff;font-size:13px;}
+.oitem .st{font-size:11px;font-weight:800;border-radius:99px;padding:2px 9px;background:rgba(244,212,134,.18);border:1px solid rgba(244,212,134,.5);color:#f6e3b4;}
+.oitem .amt{margin-left:auto;font-weight:800;color:#fff;}
+.oempty{font-size:13px;color:rgba(219,233,255,.6);padding:6px 2px;}
+
+.footline{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-top:34px;padding-top:20px;border-top:1px solid rgba(255,255,255,.18);font-size:12.5px;color:rgba(213,228,255,.68);}
+.footline a{color:#f6e3b4;font-weight:700;text-decoration:none;}
+.footline a:hover{color:#fff;}
+
+/* 모바일 — 1440 확대/축소 대신 한 줄 목록 */
+@media (max-width:760px){
+  html{zoom:1 !important;}
+  body{width:100%;min-height:100vh;background:#164a86 linear-gradient(180deg,#164a86 0%,#0f3874 40%,#0a2454 78%,#071a3c 100%);overflow-x:hidden;}
+  body:before{display:none;}
+  .bgc{display:none;}
+  .wrap{padding:0 16px 28px;min-height:100vh;}
+  .hd{height:auto;width:100%;min-width:0;}
+  .hd .brand{position:static;padding-top:16px;}
+  .hd .brand img{height:34px;}
+  .hd nav{position:static;transform:none;margin-top:12px;height:auto;width:100%;max-width:100%;min-width:0;padding:8px 10px;gap:2px 14px;overflow-x:auto;border-radius:18px;justify-content:flex-start;-webkit-overflow-scrolling:touch;scrollbar-width:none;}
+  .hd nav::-webkit-scrollbar{display:none;}
+  .hd nav a{font-size:13.5px;padding:6px 2px;white-space:nowrap;}
+  .hd nav a.on{padding:8px 13px;font-size:13.5px;}
+  .hd nav a.acct{padding-left:13px;border-left-width:1px;font-size:12.5px;}
+  .top{margin-top:22px;}
+  .top em{font-size:10.5px;padding:5px 11px;}
+  .top h1{font-size:36px;margin-top:10px;}
+  .top p{font-size:13.5px;line-height:1.5;padding:0 2px;margin-top:9px;}
+  .backlink{font-size:12px;padding:6px 12px;margin-top:12px;}
+  .tools{position:static;margin-top:16px;padding:13px 12px 12px;border-radius:20px;}
+  .trow{flex-wrap:wrap;gap:8px;}
+  .search{flex:1 1 100%;}
+  .search svg{left:15px;width:19px;height:19px;}
+  .search input{height:46px;font-size:14px;padding-left:44px;padding-right:14px;}
+  .count{margin-left:auto;font-size:12.5px;padding-right:2px;}
+  .count b{font-size:18px;}
+  .chips{gap:6px;margin-top:10px;}
+  .chip{font-size:12.5px;padding:7px 12px;gap:5px;}
+  .chip b{font-size:11px;}
+  .zipbar{gap:6px;margin-top:12px;}
+  .zl{width:100%;font-size:12px;}
+  .zip{font-size:12px;padding:7px 10px;gap:5px;}
+  .zip i{font-size:9px;padding:2px 4px;}
+  .spec{padding:12px 13px;font-size:12px;gap:6px;border-radius:16px;}
+  .specrow{flex-direction:column;gap:1px;}
+  .specrow b{width:auto;}
+  .sec{margin-top:22px;}
+  .sechead h2{font-size:21px;}
+  .sechead h3{font-size:18px;}
+  .sechead span{font-size:11.5px;}
+  .gal,.gal.vert,.gal.sheets{grid-template-columns:1fr;gap:10px;margin-top:10px;}
+  .tpl{border-radius:16px;}
+  .zoom{opacity:1;}
+  .tpl .body{padding:11px 12px 13px;}
+  .tpl h3{font-size:16px;}
+  .tpl p{font-size:12px;}
+  .btn{font-size:12px;padding:8px 11px;}
+  .sheet{border-radius:16px;}
+  .price{margin-top:22px;padding:15px 13px 14px;border-radius:20px;}
+  .pgrid{grid-template-columns:1fr;}
+  table.pt{font-size:11.5px;}
+  table.pt th,table.pt td{padding:7px 6px;}
+  .bwrap{grid-template-columns:1fr;}
+  .orderbox{padding:15px 13px 14px;border-radius:18px;}
+  .ogrid,.ogrid.v{grid-template-columns:1fr;}
+  .dhd span{display:block;margin-left:0;margin-top:3px;}
+  .footline{flex-direction:column;align-items:flex-start;gap:5px;font-size:11.5px;margin-top:20px;padding-top:14px;}
+}
+</style><script src="fit.js" defer></script>
+<script src="assets/js/member.js?v=20261231a" defer></script>
+<script src="assets/js/cards-order.js?v=20270101a" defer></script>
+</head>
+<body>
+<div class="bgc"><img src="assets/hero-church.png" alt=""></div>
+<div class="wrap">
+  <header class="hd">
+    <a class="brand" href="index.html"><img src="assets/enhagore-logo-white.svg" alt="엔학고레 목회지원센터"></a>
+    <nav><a href="about.html">엔학고레 소개</a><a href="share.html">무료 지원</a><a class="on" href="ministry.html">목회 지원</a><a href="news.html">소식</a><a href="gathering.html">정기 모임</a><a href="lecture.html">AI 강의</a><a href="#">동역 신청</a><a href="board.html">동역자 게시판</a><a class="acct" href="account.html">회원가입 · 로그인</a></nav>
+  </header>
+
+  <div class="top">
+    <em>FREE BUSINESS CARDS · 엔학고레 무료 명함 템플릿</em>
+    <h1>무료 명함 템플릿 50종</h1>
+    <p>가로 25 · 세로 25 · 고급지 목업 10종 — 앞·뒤 미리보기와 <b>인쇄용 PDF</b>(도련 3 mm 포함) · 단가표 · 주문 신청</p>
+    <a class="backlink" href="ministry.html">← 목회 지원으로</a>
+  </div>
+
+  <section class="tools" aria-label="검색과 갈래">
+    <div class="trow">
+      <label class="search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6"/></svg>
+        <input id="q" type="search" placeholder="번호나 스타일로 찾기 — 예: H01, 세리프, 금박" autocomplete="off" aria-label="명함 템플릿 검색">
+      </label>
+      <div class="count">찾은 템플릿 <b id="hit">60</b>종</div>
+    </div>
+    <div class="chips" id="chips">
+      <button type="button" class="chip on" data-c="all"><i class="cd" style="--c:#ffffff"></i>전체<b>60</b></button>
+      <button type="button" class="chip" data-c="h"><i class="cd" style="--c:#F4D486"></i>가로 명함<b>25</b></button>
+      <button type="button" class="chip" data-c="v"><i class="cd" style="--c:#7FE0C4"></i>세로 명함<b>25</b></button>
+      <button type="button" class="chip" data-c="p"><i class="cd" style="--c:#8FBBFF"></i>고급지<b>10</b></button>
+    </div>
+  </section>
+
+  <div class="zipbar">
+    <span class="zl"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v10m0 0l-3.6-3.6M12 13l3.6-3.6M4 17v2.5A1.5 1.5 0 0 0 5.5 21h13a1.5 1.5 0 0 0 1.5-1.5V17"/></svg>한눈에 보기</span>
+      <a class="zip" href="downloads/cards/sheet/%EC%A0%84%EC%B2%B4-%EB%AF%B8%EB%A6%AC%EB%B3%B4%EA%B8%B0-50%EC%A2%85.jpg" target="_blank" rel="noopener"><span>전체 50종 한눈에</span><b>1장</b><i>JPG</i></a>
+      <a class="zip" href="downloads/cards/sheet/%EA%B3%A0%EA%B8%89%EC%A7%80-10%EC%A2%85-%ED%95%9C%EB%88%88%EC%97%90.jpg" target="_blank" rel="noopener"><span>고급지 10종 한눈에</span><b>1장</b><i>JPG</i></a>
+      <a class="zip" href="#sheets"><span>묶음 시트</span><b>6장</b><i>JPG</i></a>
+      <a class="zip" href="#pricing"><span>단가표</span><b>명함·주보</b><i>PRICE</i></a>
+      <a class="zip" href="#order"><span>주문 신청</span><b>ORDER</b><i>GO</i></a>
+  </div>
+
+  <section class="spec" aria-label="규격과 안내">
+    <div class="specrow"><b>재단</b><span>가로 90 × 50 mm · 세로 50 × 90 mm · 양면(앞·뒤)</span></div>
+    <div class="specrow"><b>인쇄용 PDF</b><span>도련 3 mm 포함 96 × 56 mm(세로 56 × 96 mm) · 2쪽(1쪽 앞면, 2쪽 뒷면) · 300 dpi 이미지</span></div>
+    <div class="specrow"><b>예시 정보</b><span>이름·교회·연락처는 모두 성경 인물 이름과 가상 정보(010-0000-0000 · example.com)입니다. 인쇄 전에 내 정보로 바꿔 쓰세요.</span></div>
+    <div class="specrow"><b>글꼴</b><span>Pretendard · Noto Serif/Sans KR · 나눔명조 · 하믈렛 · 송명 · Cinzel · Playfair 등 오픈 라이선스</span></div>
+    <div class="specrow"><b>고급지 10종</b><span>바탕 디자인에 질감·금박·형압을 표현한 목업 예시입니다. 인쇄용 PDF는 바탕 템플릿의 PDF를 받으세요.</span></div>
+  </section>
+
+  <section class="price" id="pricing" aria-label="단가표">
+    <div class="sechead"><em>PRICE LIST</em><h2>단가표</h2><span>레드프린팅 기준 · 부가세 포함 · 배송비 별도</span></div>
+    <div class="pnotice">
+      <span>할인은 <b>한 가지만</b> 적용됩니다 — 교회 등록 <b>30%</b> 또는 사역자(교육자) <b>10%</b>, 겹쳐서 받지 않습니다.</span>
+      <span>배송비 <b>별도</b> — 명함은 택배 기본 <b>3,500원</b>, 주문 정가 <b>5만 원 이상</b>이면 무료.</span>
+    </div>
+<h3 class="ptitle">명함 <span>가로 90×50mm · 세로 50×90mm · 양면 · 100장부터</span></h3>
+<div class="pgrid">
+<div class="pgroup"><div class="pghd"><b>옵셋 일반 명함 · 스노우 250g 양면</b><span>90×50mm · 양면</span></div><table class="pt"><thead><tr><th>수량</th><th>정가</th><th>사역자 10%</th><th>교회 등록 30%</th><th>장당(정가)</th></tr></thead><tbody><tr><td class="q">100장</td><td><b>7,000원</b></td><td>6,300원</td><td>4,900원</td><td class="per">70원</td></tr><tr><td class="q">200장</td><td><b>7,800원</b></td><td>7,020원</td><td>5,460원</td><td class="per">39원</td></tr><tr><td class="q">300장</td><td><b>8,900원</b></td><td>8,010원</td><td>6,230원</td><td class="per">30원</td></tr><tr><td class="q">500장</td><td><b>10,800원</b></td><td>9,720원</td><td>7,560원</td><td class="per">22원</td></tr><tr><td class="q">1,000장</td><td><b>20,200원</b></td><td>18,180원</td><td>14,140원</td><td class="per">20원</td></tr></tbody></table></div>
+<div class="pgroup"><div class="pghd"><b>옵셋 일반 명함 · 백색모조 220g 양면</b><span>90×50mm · 양면</span></div><table class="pt"><thead><tr><th>수량</th><th>정가</th><th>사역자 10%</th><th>교회 등록 30%</th><th>장당(정가)</th></tr></thead><tbody><tr><td class="q">100장</td><td><b>8,600원</b></td><td>7,740원</td><td>6,020원</td><td class="per">86원</td></tr><tr><td class="q">200장</td><td><b>10,200원</b></td><td>9,180원</td><td>7,140원</td><td class="per">51원</td></tr><tr><td class="q">300장</td><td><b>16,700원</b></td><td>15,030원</td><td>11,690원</td><td class="per">56원</td></tr><tr><td class="q">500장</td><td><b>24,800원</b></td><td>22,320원</td><td>17,360원</td><td class="per">50원</td></tr><tr><td class="q">1,000장</td><td><b>42,600원</b></td><td>38,340원</td><td>29,820원</td><td class="per">43원</td></tr></tbody></table></div>
+<div class="pgroup"><div class="pghd"><b>고급지 명함 · 반누보화이트 250g 양면</b><span>90×50mm · 양면</span></div><table class="pt"><thead><tr><th>수량</th><th>정가</th><th>사역자 10%</th><th>교회 등록 30%</th><th>장당(정가)</th></tr></thead><tbody><tr><td class="q">100장</td><td><b>25,600원</b></td><td>23,040원</td><td>17,920원</td><td class="per">256원</td></tr><tr><td class="q">200장</td><td><b>42,900원</b></td><td>38,610원</td><td>30,030원</td><td class="per">215원</td></tr><tr><td class="q">300장</td><td><b>60,400원</b></td><td>54,360원</td><td>42,280원</td><td class="per">201원</td></tr><tr><td class="q">500장</td><td><b>91,100원</b></td><td>81,990원</td><td>63,770원</td><td class="per">182원</td></tr><tr><td class="q">1,000장</td><td><b>170,600원</b></td><td>153,540원</td><td>119,420원</td><td class="per">171원</td></tr></tbody></table></div>
+<div class="pgroup"><div class="pghd"><b>색지 명함 · 크라프트보드 240g 양면</b><span>90×50mm · 양면</span></div><table class="pt"><thead><tr><th>수량</th><th>정가</th><th>사역자 10%</th><th>교회 등록 30%</th><th>장당(정가)</th></tr></thead><tbody><tr><td class="q">100장</td><td><b>32,600원</b></td><td>29,340원</td><td>22,820원</td><td class="per">326원</td></tr><tr><td class="q">200장</td><td><b>56,300원</b></td><td>50,670원</td><td>39,410원</td><td class="per">282원</td></tr><tr><td class="q">300장</td><td><b>80,300원</b></td><td>72,270원</td><td>56,210원</td><td class="per">268원</td></tr><tr><td class="q">500장</td><td><b>122,900원</b></td><td>110,610원</td><td>86,030원</td><td class="per">246원</td></tr><tr><td class="q">1,000장</td><td><b>231,500원</b></td><td>208,350원</td><td>162,050원</td><td class="per">232원</td></tr></tbody></table></div>
+<div class="pgroup"><div class="pghd"><b>부분UV 명함 · 랑데뷰내츄럴 240g 양면</b><span>90×50mm · 양면</span></div><table class="pt"><thead><tr><th>수량</th><th>정가</th><th>사역자 10%</th><th>교회 등록 30%</th><th>장당(정가)</th></tr></thead><tbody><tr><td class="q">100장</td><td><b>74,100원</b></td><td>66,690원</td><td>51,870원</td><td class="per">741원</td></tr><tr><td class="q">200장</td><td><b>125,300원</b></td><td>112,770원</td><td>87,710원</td><td class="per">627원</td></tr><tr><td class="q">300장</td><td><b>145,500원</b></td><td>130,950원</td><td>101,850원</td><td class="per">485원</td></tr><tr><td class="q">500장</td><td><b>177,900원</b></td><td>160,110원</td><td>124,530원</td><td class="per">356원</td></tr><tr><td class="q">1,000장</td><td><b>270,600원</b></td><td>243,540원</td><td>189,420원</td><td class="per">271원</td></tr></tbody></table></div>
+<div class="pgroup"><div class="pghd"><b>박/형압 명함 · 반누보화이트 250g 양면 (박 20×20mm 이하)</b><span>90×50mm · 양면 · 박/형압</span></div><table class="pt"><thead><tr><th>수량</th><th>정가</th><th>사역자 10%</th><th>교회 등록 30%</th><th>장당(정가)</th></tr></thead><tbody><tr><td class="q">100장</td><td><b>77,900원</b></td><td>70,110원</td><td>54,530원</td><td class="per">779원</td></tr><tr><td class="q">200장</td><td><b>121,300원</b></td><td>109,170원</td><td>84,910원</td><td class="per">607원</td></tr><tr><td class="q">300장</td><td><b>150,400원</b></td><td>135,360원</td><td>105,280원</td><td class="per">501원</td></tr><tr><td class="q">500장</td><td><b>201,600원</b></td><td>181,440원</td><td>141,120원</td><td class="per">403원</td></tr><tr><td class="q">1,000장</td><td><b>338,200원</b></td><td>304,380원</td><td>236,740원</td><td class="per">338원</td></tr></tbody></table></div>
+</div>
+<h3 class="ptitle">주보 <span>좋은교회 주보 템플릿 · 표지 07번 · 군청색 로고</span></h3>
+  <div class="bwrap">
+    <a class="bshot" href="downloads/cards/bulletin/%EC%A3%BC%EB%B3%B4-%ED%91%9C%EC%A7%80-07-%EB%AF%B8%EB%A6%AC%EB%B3%B4%EA%B8%B0.jpg" target="_blank" rel="noopener" aria-label="좋은교회 주보 템플릿 표지 07번 미리보기 크게 보기">
+      <img src="downloads/cards/thumb/bulletin-cover.webp" width="640" height="456" loading="lazy" decoding="async" alt="좋은교회 주보 템플릿 표지 07번 미리보기">
+      <span class="zoom">크게 보기</span>
+    </a>
+    <div class="binfo">
+      <p class="blead"><b>백색모조 80g</b> 한 가지 · A4 양면 · 접지 없음 · <b>최소 2,000부</b></p>
+      <p class="bsub">교회 프린터에 넣어 찍는 주보라 80g으로 합니다. 교회 이름·로고·연락처는 주문하신 교회 것으로 넣어 드립니다(미리보기의 교회 정보 자리는 임시 표시입니다).</p>
+      <table class="pt"><thead><tr><th>수량</th><th>정가</th><th>사역자 10%</th><th>교회 등록 30%</th><th>부당(정가)</th></tr></thead><tbody><tr><td class="q">2,000부</td><td><b>275,000원</b></td><td>247,500원</td><td>192,500원</td><td class="per">138원</td></tr><tr><td class="q">4,000부</td><td><b>368,000원</b></td><td>331,200원</td><td>257,600원</td><td class="per">92원</td></tr></tbody></table>
+      <p class="bship">배송비 — 5만 원 이상 무료배송 · 리플렛은 무게에 따라 추가 배송비가 붙을 수 있어 확정 후 안내</p>
+      <div class="bmini">
+        <a href="downloads/cards/bulletin/%EC%A3%BC%EB%B3%B4-%EC%95%88%EC%AA%BD-%EB%AF%B8%EB%A6%AC%EB%B3%B4%EA%B8%B0.jpg" target="_blank" rel="noopener"><img src="downloads/cards/thumb/bulletin-inside.webp" width="640" height="456" loading="lazy" decoding="async" alt="좋은교회 주보 안쪽 미리보기"><span>안쪽 미리보기 →</span></a>
+      </div>
+    </div>
+  </div>
+    <p class="pfine">가격은 레드프린팅 견적을 기준으로 한 부가세 포함 금액입니다. 교회 등록 30% · 사역자(교육자) 10% 할인은 회원 등록 확인 뒤 주문 화면에서 자동으로 적용됩니다.</p>
+  </section>
+
+  <section class="sec" id="order">
+    <div class="sechead"><em>ORDER</em><h2>주문 신청</h2><span>회원 로그인 뒤 신청 · 담당자 확인 후 입금 안내</span></div>
+    <div class="orderbox">
+      <p class="ologin" id="orderLogin" hidden>
+        <b>회원 로그인 뒤에 주문하실 수 있습니다.</b>
+        <span>로그인하면 회원 등급(교회 등록 30% · 사역자 10%)에 따라 할인가가 자동으로 적용됩니다.</span>
+        <a class="btn pdf" href="account.html?mode=login&next=cards">로그인</a>
+        <a class="btn ghost" href="account.html?mode=signup&next=cards">회원가입</a>
+      </p>
+
+      <div id="orderForm" hidden>
+        <div class="ogrid">
+          <div class="ofld"><label for="oKind">종류</label>
+            <select id="oKind"><option value="card">명함 (템플릿 50종 + 고급지 목업 10종)</option><option value="bulletin">주보 (좋은교회 주보 템플릿 · 표지 07번)</option></select></div>
+          <div class="ofld" id="tplFld"><label for="oTpl">템플릿</label><select id="oTpl"><optgroup label="가로 명함 (H01–H25)"><option value="H01">H01 · 에디토리얼 세리프</option><option value="H02">H02 · 딥네이비 × 골드</option><option value="H03">H03 · 먹빛 캘리그래피</option><option value="H04">H04 · 그리드 모듈러</option><option value="H05">H05 · 모던 도트</option><option value="H06">H06 · 큰 이니셜 모노그램</option><option value="H07">H07 · 프레임 보더</option><option value="H08">H08 · 세이지 분할</option><option value="H09">H09 · 선라이즈 그라디언트</option><option value="H10">H10 · 올리브 가지</option><option value="H11">H11 · 은근한 십자가</option><option value="H12">H12 · 타이포 블록</option><option value="H13">H13 · 크라프트 빈티지</option><option value="H14">H14 · 버건디 패널</option><option value="H15">H15 · 모래색 미니멀 센터</option><option value="H16">H16 · 아치 프레임</option><option value="H17">H17 · 아웃라인 워터마크</option><option value="H18">H18 · 블루프린트</option><option value="H19">H19 · 타이포 스택</option><option value="H20">H20 · 파스텔 3색 블록</option><option value="H21">H21 · 빛 광선</option><option value="H22">H22 · 도트 그리드 노트</option><option value="H23">H23 · 명조 클래식</option><option value="H24">H24 · 산 실루엣</option><option value="H25">H25 · 대각 분할</option></optgroup><optgroup label="세로 명함 (V01–V25)"><option value="V01">V01 · 한글 세로쓰기</option><option value="V02">V02 · 딥 틸 × 샴페인</option><option value="V03">V03 · 미니멀 세로</option><option value="V04">V04 · 아치 문</option><option value="V05">V05 · 그리드 세로</option><option value="V06">V06 · 모노그램 원</option><option value="V07">V07 · 리넨 세로</option><option value="V08">V08 · 식물 세로</option><option value="V09">V09 · 블랙 × 코퍼</option><option value="V10">V10 · 선셋 그라디언트 세로</option><option value="V11">V11 · 큰 이니셜 세로</option><option value="V12">V12 · 먹선 세로</option><option value="V13">V13 · 프레임 세로</option><option value="V14">V14 · 타이포 블록 세로</option><option value="V15">V15 · 크라프트 세로</option><option value="V16">V16 · 아웃라인 워터마크 세로</option><option value="V17">V17 · 블루프린트 세로</option><option value="V18">V18 · 파스텔 블록 세로</option><option value="V19">V19 · 빛 광선 세로</option><option value="V20">V20 · 명조 고전 세로</option><option value="V21">V21 · 산 실루엣 세로</option><option value="V22">V22 · 도트 그리드 노트 세로</option><option value="V23">V23 · 버건디 밴드 세로</option><option value="V24">V24 · 모던 도트 세로</option><option value="V25">V25 · 대각 세로</option></optgroup><optgroup label="고급지 목업 (P01–P10)"><option value="P01">P01 · 블랙 무광지 + 금박 (바탕 H02)</option><option value="P02">P02 · 코튼 면지 + 먹 레터프레스 (바탕 H01)</option><option value="P03">P03 · 크림 고급지 + 딥네이비 인쇄 (바탕 H07)</option><option value="P04">P04 · 샌드 고급지 + 블라인드 엠보스 (바탕 H15)</option><option value="P05">P05 · 크라프트 고급지 + 활판 (바탕 H13)</option><option value="P06">P06 · 딥 틸 리넨 + 샴페인 금박 (바탕 V02)</option><option value="P07">P07 · 슬레이트 그레이 + 화이트 인쇄 (바탕 V13)</option><option value="P08">P08 · 딥그린 코튼 + 골드 (바탕 V04)</option><option value="P09">P09 · 아이보리 코튼 + 형압 이름 (바탕 V03)</option><option value="P10">P10 · 네이비 리넨 + 실버 (바탕 V20)</option></optgroup></select></div>
+          <div class="ofld"><label for="oPaper">종이 · 옵션</label><select id="oPaper"></select></div>
+          <div class="ofld"><label for="oQty">수량</label><select id="oQty"></select></div>
+        </div>
+
+        <div class="discbox" id="discBox">
+          <div class="dhd">할인 등급 <span id="discNote">한 가지만 적용됩니다 — 교회 등록 30% 또는 사역자 10%</span></div>
+          <div class="dauto" id="discAuto" hidden></div>
+          <div class="dopts" id="discOpts">
+            <label class="dopt"><input type="radio" name="disc" value="none" checked><span><b>일반</b><i>정가로 신청</i></span></label>
+            <label class="dopt"><input type="radio" name="disc" value="church"><span><b>교회 등록 · 30%</b><i>교단 소속 증명서 확인 뒤 적용</i></span></label>
+            <label class="dopt"><input type="radio" name="disc" value="worker"><span><b>사역자(교육자) 확인 · 10%</b><i>소속·재직 증명서 확인 뒤 적용</i></span></label>
+          </div>
+          <div class="verify" id="verifyBox" hidden>
+            <p class="vlead">확인 대기로 접수됩니다. 아래 정보와 증명서를 관리자가 확인하면 그때부터 주문에 할인이 자동으로 적용됩니다. (승인 전에는 정가로 접수됩니다)</p>
+            <div class="ogrid v">
+              <div class="ofld"><label for="vPlace">교회 이름 · 사역지</label><input id="vPlace" type="text" maxlength="60" placeholder="예: ○○교회"></div>
+              <div class="ofld"><label for="vDenom">교단</label><input id="vDenom" type="text" maxlength="40" placeholder="예: 대한예수교장로회"></div>
+              <div class="ofld"><label for="vRole">직분</label><input id="vRole" type="text" maxlength="40" placeholder="예: 담임목사"></div>
+            </div>
+            <div class="ogrid v">
+              <div class="ofld full"><label for="vDoc">소속 증명서(교단·노회 소속 증명서 또는 재직 증명서) <span id="vDocNote"></span></label><input id="vDoc" type="file" accept="image/*,application/pdf"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="ogrid" style="margin-top:14px">
+          <div class="ofld"><label for="oName">이름</label><input id="oName" type="text" maxlength="30" placeholder="받으시는 분 이름"></div>
+          <div class="ofld"><label for="oChurch">교회</label><input id="oChurch" type="text" maxlength="60" placeholder="예: ○○교회"></div>
+          <div class="ofld"><label for="oPhone">연락처</label><input id="oPhone" type="tel" maxlength="13" placeholder="010-0000-0000"></div>
+          <div class="ofld"><label for="oReceive">수령 방식</label><select id="oReceive"><option value="택배">택배</option><option value="방문">방문 수령 (레드프린팅 성수동 출고지)</option></select></div>
+          <div class="ofld full" id="addrFld"><label for="oAddr">받으실 주소</label><input id="oAddr" type="text" maxlength="200" placeholder="우편번호 · 주소 · 상세주소"></div>
+          <div class="ofld full"><label for="oNote">요청 사항</label><textarea id="oNote" maxlength="500" rows="2" placeholder="예: 교회 이름·로고 변경, 파일 관련 요청"></textarea></div>
+        </div>
+
+        <div class="osum" id="osum"></div>
+        <div class="oact"><button class="btn pdf obig" id="oSubmit" type="button">주문 신청하기</button><span class="omsg" id="oMsg" role="status" aria-live="polite"></span></div>
+        <p class="ohnote">결제는 사이트에서 바로 하지 않습니다 — 신청이 접수되면 담당자가 내용을 확인한 뒤 입금 계좌와 금액을 안내드립니다.</p>
+      </div>
+
+      <div class="oresult" id="oResult" hidden></div>
+    </div>
+
+    <div class="omy" id="myBox" hidden>
+      <div class="sechead"><em>MY ORDERS</em><h3>내 신청 내역</h3></div>
+      <div class="olist" id="myList"></div>
+    </div>
+  </section>
+
+  <section class="sec" data-sec="h">
+    <div class="sechead"><em>HORIZONTAL</em><h2>가로 명함</h2><span>90 × 50 mm · 25종</span></div>
+    <div class="gal">
+    <article class="tpl" data-c="h" data-t="H01 에디토리얼 세리프 오프화이트 바탕 · 명조 31pt 이름과 가는 선, 잡지처럼 넓은 여백 가로">
+      <a class="shot" href="downloads/cards/preview/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EA%B0%80%EB%A1%9C-H01-%EC%97%90%EB%94%94%ED%86%A0%EB%A6%AC%EC%96%BC-%EC%84%B8%EB%A6%AC%ED%94%84-%EB%AF%B8%EB%A6%AC%EB%B3%B4%EA%B8%B0.jpg" target="_blank" rel="noopener" aria-label="H01 에디토리얼 세리프 앞·뒤 미리보기 크게 보기">
+        <img src="downloads/cards/thumb/H01.webp" width="560" height="263" loading="lazy" decoding="async" alt="H01 에디토리얼 세리프 — 앞면·뒷면 미리보기">
+        <span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6"/></svg>크게 보기</span>
+      </a>
+      <div class="body">
+        <div class="row1"><span class="code">H01</span><span class="kind">가로 · 90×50 mm</span></div>
+        <h3>에디토리얼 세리프</h3>
+        <p>오프화이트 바탕 · 명조 31pt 이름과 가는 선, 잡지처럼 넓은 여백</p>
+        <div class="acts">
+          <a class="btn pdf" href="downloads/cards/pdf/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EA%B0%80%EB%A1%9C-H01-%EC%97%90%EB%94%94%ED%86%A0%EB%A6%AC%EC%96%BC-%EC%84%B8%EB%A6%AC%ED%94%84-%EC%9D%B8%EC%87%84%EC%9A%A9-96x56mm.pdf" download="무료명함-가로-H01-에디토리얼-세리프-인쇄용-96x56mm.pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-4.2-4.2M12 15l4.2-4.2M5 20h14"/></svg>인쇄용 PDF</a>
+          <button class="btn ghost pick" type="button" data-tpl="H01">이 템플릿으로 신청</button>
+        </div>
+      </div>
+    </article>
+    <article class="tpl" data-c="h" data-t="H02 딥네이비 × 골드 짙은 네이비 바탕에 이중 금선 프레임 · 십자가와 금빛 명조 이름 가로">
+      <a class="shot" href="downloads/cards/preview/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EA%B0%80%EB%A1%9C-H02-%EB%94%A5%EB%84%A4%EC%9D%B4%EB%B9%84-%C3%97-%EA%B3%A8%EB%93%9C-%EB%AF%B8%EB%A6%AC%EB%B3%B4%EA%B8%B0.jpg" target="_blank" rel="noopener" aria-label="H02 딥네이비 × 골드 앞·뒤 미리보기 크게 보기">
+        <img src="downloads/cards/thumb/H02.webp" width="560" height="263" loading="lazy" decoding="async" alt="H02 딥네이비 × 골드 — 앞면·뒷면 미리보기">
+        <span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6"/></svg>크게 보기</span>
+      </a>
+      <div class="body">
+        <div class="row1"><span class="code">H02</span><span class="kind">가로 · 90×50 mm</span></div>
+        <h3>딥네이비 × 골드</h3>
+        <p>짙은 네이비 바탕에 이중 금선 프레임 · 십자가와 금빛 명조 이름</p>
+        <div class="acts">
+          <a class="btn pdf" href="downloads/cards/pdf/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EA%B0%80%EB%A1%9C-H02-%EB%94%A5%EB%84%A4%EC%9D%B4%EB%B9%84-%C3%97-%EA%B3%A8%EB%93%9C-%EC%9D%B8%EC%87%84%EC%9A%A9-96x56mm.pdf" download="무료명함-가로-H02-딥네이비-×-골드-인쇄용-96x56mm.pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-4.2-4.2M12 15l4.2-4.2M5 20h14"/></svg>인쇄용 PDF</a>
+          <button class="btn ghost pick" type="button" data-tpl="H02">이 템플릿으로 신청</button>
+        </div>
+      </div>
+    </article>
+    <article class="tpl" data-c="h" data-t="H03 먹빛 캘리그래피 흰 한지 바탕 · 붓글씨 이름과 주홍 인장, 가는 먹선 가로">
+      <a class="shot" href="downloads/cards/preview/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EA%B0%80%EB%A1%9C-H03-%EB%A8%B9%EB%B9%9B-%EC%BA%98%EB%A6%AC%EA%B7%B8%EB%9E%98%ED%94%BC-%EB%AF%B8%EB%A6%AC%EB%B3%B4%EA%B8%B0.jpg" target="_blank" rel="noopener" aria-label="H03 먹빛 캘리그래피 앞·뒤 미리보기 크게 보기">
+        <img src="downloads/cards/thumb/H03.webp" width="560" height="263" loading="lazy" decoding="async" alt="H03 먹빛 캘리그래피 — 앞면·뒷면 미리보기">
+        <span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6"/></svg>크게 보기</span>
+      </a>
+      <div class="body">
+        <div class="row1"><span class="code">H03</span><span class="kind">가로 · 90×50 mm</span></div>
+        <h3>먹빛 캘리그래피</h3>
+        <p>흰 한지 바탕 · 붓글씨 이름과 주홍 인장, 가는 먹선</p>
+        <div class="acts">
+          <a class="btn pdf" href="downloads/cards/pdf/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EA%B0%80%EB%A1%9C-H03-%EB%A8%B9%EB%B9%9B-%EC%BA%98%EB%A6%AC%EA%B7%B8%EB%9E%98%ED%94%BC-%EC%9D%B8%EC%87%84%EC%9A%A9-96x56mm.pdf" download="무료명함-가로-H03-먹빛-캘리그래피-인쇄용-96x56mm.pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-4.2-4.2M12 15l4.2-4.2M5 20h14"/></svg>인쇄용 PDF</a>
+          <button class="btn ghost pick" type="button" data-tpl="H03">이 템플릿으로 신청</button>
+        </div>
+      </div>
+    </article>
+    <article class="tpl" data-c="h" data-t="H04 그리드 모듈러 스위스 격자와 작은 라벨 · 블루 포인트 · 정보를 칸으로 나눈 정돈형 가로">
+      <a class="shot" href="downloads/cards/preview/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EA%B0%80%EB%A1%9C-H04-%EA%B7%B8%EB%A6%AC%EB%93%9C-%EB%AA%A8%EB%93%88%EB%9F%AC-%EB%AF%B8%EB%A6%AC%EB%B3%B4%EA%B8%B0.jpg" target="_blank" rel="noopener" aria-label="H04 그리드 모듈러 앞·뒤 미리보기 크게 보기">
+        <img src="downloads/cards/thumb/H04.webp" width="560" height="263" loading="lazy" decoding="async" alt="H04 그리드 모듈러 — 앞면·뒷면 미리보기">
+        <span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6"/></svg>크게 보기</span>
+      </a>
+      <div class="body">
+        <div class="row1"><span class="code">H04</span><span class="kind">가로 · 90×50 mm</span></div>
+        <h3>그리드 모듈러</h3>
+        <p>스위스 격자와 작은 라벨 · 블루 포인트 · 정보를 칸으로 나눈 정돈형</p>
+        <div class="acts">
+          <a class="btn pdf" href="downloads/cards/pdf/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EA%B0%80%EB%A1%9C-H04-%EA%B7%B8%EB%A6%AC%EB%93%9C-%EB%AA%A8%EB%93%88%EB%9F%AC-%EC%9D%B8%EC%87%84%EC%9A%A9-96x56mm.pdf" download="무료명함-가로-H04-그리드-모듈러-인쇄용-96x56mm.pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-4.2-4.2M12 15l4.2-4.2M5 20h14"/></svg>인쇄용 PDF</a>
+          <button class="btn ghost pick" type="button" data-tpl="H04">이 템플릿으로 신청</button>
+        </div>
+      </div>
+    </article>
+    <article class="tpl" data-c="h" data-t="H05 모던 도트 오프화이트 바탕 · 모서리를 물고 나온 테라코타 큰 원과 굵은 산세리프 가로">
+      <a class="shot" href="downloads/cards/preview/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EA%B0%80%EB%A1%9C-H05-%EB%AA%A8%EB%8D%98-%EB%8F%84%ED%8A%B8-%EB%AF%B8%EB%A6%AC%EB%B3%B4%EA%B8%B0.jpg" target="_blank" rel="noopener" aria-label="H05 모던 도트 앞·뒤 미리보기 크게 보기">
+        <img src="downloads/cards/thumb/H05.webp" width="560" height="263" loading="lazy" decoding="async" alt="H05 모던 도트 — 앞면·뒷면 미리보기">
+        <span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6"/></svg>크게 보기</span>
+      </a>
+      <div class="body">
+        <div class="row1"><span class="code">H05</span><span class="kind">가로 · 90×50 mm</span></div>
+        <h3>모던 도트</h3>
+        <p>오프화이트 바탕 · 모서리를 물고 나온 테라코타 큰 원과 굵은 산세리프</p>
+        <div class="acts">
+          <a class="btn pdf" href="downloads/cards/pdf/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EA%B0%80%EB%A1%9C-H05-%EB%AA%A8%EB%8D%98-%EB%8F%84%ED%8A%B8-%EC%9D%B8%EC%87%84%EC%9A%A9-96x56mm.pdf" download="무료명함-가로-H05-모던-도트-인쇄용-96x56mm.pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-4.2-4.2M12 15l4.2-4.2M5 20h14"/></svg>인쇄용 PDF</a>
+          <button class="btn ghost pick" type="button" data-tpl="H05">이 템플릿으로 신청</button>
+        </div>
+      </div>
+    </article>
+    <article class="tpl" data-c="h" data-t="H06 큰 이니셜 모노그램 라이트 그레이 바탕 · 오른쪽을 꽉 채워 잘린 큰 세리프 이니셜 가로">
+      <a class="shot" href="downloads/cards/preview/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EA%B0%80%EB%A1%9C-H06-%ED%81%B0-%EC%9D%B4%EB%8B%88%EC%85%9C-%EB%AA%A8%EB%85%B8%EA%B7%B8%EB%9E%A8-%EB%AF%B8%EB%A6%AC%EB%B3%B4%EA%B8%B0.jpg" target="_blank" rel="noopener" aria-label="H06 큰 이니셜 모노그램 앞·뒤 미리보기 크게 보기">
+        <img src="downloads/cards/thumb/H06.webp" width="560" height="263" loading="lazy" decoding="async" alt="H06 큰 이니셜 모노그램 — 앞면·뒷면 미리보기">
+        <span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6"/></svg>크게 보기</span>
+      </a>
+      <div class="body">
+        <div class="row1"><span class="code">H06</span><span class="kind">가로 · 90×50 mm</span></div>
+        <h3>큰 이니셜 모노그램</h3>
+        <p>라이트 그레이 바탕 · 오른쪽을 꽉 채워 잘린 큰 세리프 이니셜</p>
+        <div class="acts">
+          <a class="btn pdf" href="downloads/cards/pdf/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EA%B0%80%EB%A1%9C-H06-%ED%81%B0-%EC%9D%B4%EB%8B%88%EC%85%9C-%EB%AA%A8%EB%85%B8%EA%B7%B8%EB%9E%A8-%EC%9D%B8%EC%87%84%EC%9A%A9-96x56mm.pdf" download="무료명함-가로-H06-큰-이니셜-모노그램-인쇄용-96x56mm.pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-4.2-4.2M12 15l4.2-4.2M5 20h14"/></svg>인쇄용 PDF</a>
+          <button class="btn ghost pick" type="button" data-tpl="H06">이 템플릿으로 신청</button>
+        </div>
+      </div>
+    </article>
+    <article class="tpl" data-c="h" data-t="H07 프레임 보더 크림 바탕 · 딥그린 이중 테두리 안에 하믈렛 명조 이름을 단정하게 가로">
+      <a class="shot" href="downloads/cards/preview/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EA%B0%80%EB%A1%9C-H07-%ED%94%84%EB%A0%88%EC%9E%84-%EB%B3%B4%EB%8D%94-%EB%AF%B8%EB%A6%AC%EB%B3%B4%EA%B8%B0.jpg" target="_blank" rel="noopener" aria-label="H07 프레임 보더 앞·뒤 미리보기 크게 보기">
+        <img src="downloads/cards/thumb/H07.webp" width="560" height="263" loading="lazy" decoding="async" alt="H07 프레임 보더 — 앞면·뒷면 미리보기">
+        <span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6"/></svg>크게 보기</span>
+      </a>
+      <div class="body">
+        <div class="row1"><span class="code">H07</span><span class="kind">가로 · 90×50 mm</span></div>
+        <h3>프레임 보더</h3>
+        <p>크림 바탕 · 딥그린 이중 테두리 안에 하믈렛 명조 이름을 단정하게</p>
+        <div class="acts">
+          <a class="btn pdf" href="downloads/cards/pdf/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EA%B0%80%EB%A1%9C-H07-%ED%94%84%EB%A0%88%EC%9E%84-%EB%B3%B4%EB%8D%94-%EC%9D%B8%EC%87%84%EC%9A%A9-96x56mm.pdf" download="무료명함-가로-H07-프레임-보더-인쇄용-96x56mm.pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-4.2-4.2M12 15l4.2-4.2M5 20h14"/></svg>인쇄용 PDF</a>
+          <button class="btn ghost pick" type="button" data-tpl="H07">이 템플릿으로 신청</button>
+        </div>
+      </div>
+    </article>
+    <article class="tpl" data-c="h" data-t="H08 세이지 분할 왼쪽 세이지 블록에 세로쓰기 이름 · 오른쪽 크림 면에 정보 가로">
+      <a class="shot" href="downloads/cards/preview/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EA%B0%80%EB%A1%9C-H08-%EC%84%B8%EC%9D%B4%EC%A7%80-%EB%B6%84%ED%95%A0-%EB%AF%B8%EB%A6%AC%EB%B3%B4%EA%B8%B0.jpg" target="_blank" rel="noopener" aria-label="H08 세이지 분할 앞·뒤 미리보기 크게 보기">
+        <img src="downloads/cards/thumb/H08.webp" width="560" height="263" loading="lazy" decoding="async" alt="H08 세이지 분할 — 앞면·뒷면 미리보기">
+        <span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6"/></svg>크게 보기</span>
+      </a>
+      <div class="body">
+        <div class="row1"><span class="code">H08</span><span class="kind">가로 · 90×50 mm</span></div>
+        <h3>세이지 분할</h3>
+        <p>왼쪽 세이지 블록에 세로쓰기 이름 · 오른쪽 크림 면에 정보</p>
+        <div class="acts">
+          <a class="btn pdf" href="downloads/cards/pdf/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EA%B0%80%EB%A1%9C-H08-%EC%84%B8%EC%9D%B4%EC%A7%80-%EB%B6%84%ED%95%A0-%EC%9D%B8%EC%87%84%EC%9A%A9-96x56mm.pdf" download="무료명함-가로-H08-세이지-분할-인쇄용-96x56mm.pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-4.2-4.2M12 15l4.2-4.2M5 20h14"/></svg>인쇄용 PDF</a>
+          <button class="btn ghost pick" type="button" data-tpl="H08">이 템플릿으로 신청</button>
+        </div>
+      </div>
+    </article>
+    <article class="tpl" data-c="h" data-t="H09 선라이즈 그라디언트 살구빛에서 테라코타로 번지는 그라디언트 · 해 원과 흰 글씨 가로">
+      <a class="shot" href="downloads/cards/preview/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EA%B0%80%EB%A1%9C-H09-%EC%84%A0%EB%9D%BC%EC%9D%B4%EC%A6%88-%EA%B7%B8%EB%9D%BC%EB%94%94%EC%96%B8%ED%8A%B8-%EB%AF%B8%EB%A6%AC%EB%B3%B4%EA%B8%B0.jpg" target="_blank" rel="noopener" aria-label="H09 선라이즈 그라디언트 앞·뒤 미리보기 크게 보기">
+        <img src="downloads/cards/thumb/H09.webp" width="560" height="263" loading="lazy" decoding="async" alt="H09 선라이즈 그라디언트 — 앞면·뒷면 미리보기">
+        <span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6"/></svg>크게 보기</span>
+      </a>
+      <div class="body">
+        <div class="row1"><span class="code">H09</span><span class="kind">가로 · 90×50 mm</span></div>
+        <h3>선라이즈 그라디언트</h3>
+        <p>살구빛에서 테라코타로 번지는 그라디언트 · 해 원과 흰 글씨</p>
+        <div class="acts">
+          <a class="btn pdf" href="downloads/cards/pdf/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EA%B0%80%EB%A1%9C-H09-%EC%84%A0%EB%9D%BC%EC%9D%B4%EC%A6%88-%EA%B7%B8%EB%9D%BC%EB%94%94%EC%96%B8%ED%8A%B8-%EC%9D%B8%EC%87%84%EC%9A%A9-96x56mm.pdf" download="무료명함-가로-H09-선라이즈-그라디언트-인쇄용-96x56mm.pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-4.2-4.2M12 15l4.2-4.2M5 20h14"/></svg>인쇄용 PDF</a>
+          <button class="btn ghost pick" type="button" data-tpl="H09">이 템플릿으로 신청</button>
+        </div>
+      </div>
+    </article>
+    <article class="tpl" data-c="h" data-t="H10 올리브 가지 흰 바탕에 세이지색 올리브 가지 라인아트 · 송명 명조 이름 가로">
+      <a class="shot" href="downloads/cards/preview/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EA%B0%80%EB%A1%9C-H10-%EC%98%AC%EB%A6%AC%EB%B8%8C-%EA%B0%80%EC%A7%80-%EB%AF%B8%EB%A6%AC%EB%B3%B4%EA%B8%B0.jpg" target="_blank" rel="noopener" aria-label="H10 올리브 가지 앞·뒤 미리보기 크게 보기">
+        <img src="downloads/cards/thumb/H10.webp" width="560" height="263" loading="lazy" decoding="async" alt="H10 올리브 가지 — 앞면·뒷면 미리보기">
+        <span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6"/></svg>크게 보기</span>
+      </a>
+      <div class="body">
+        <div class="row1"><span class="code">H10</span><span class="kind">가로 · 90×50 mm</span></div>
+        <h3>올리브 가지</h3>
+        <p>흰 바탕에 세이지색 올리브 가지 라인아트 · 송명 명조 이름</p>
+        <div class="acts">
+          <a class="btn pdf" href="downloads/cards/pdf/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EA%B0%80%EB%A1%9C-H10-%EC%98%AC%EB%A6%AC%EB%B8%8C-%EA%B0%80%EC%A7%80-%EC%9D%B8%EC%87%84%EC%9A%A9-96x56mm.pdf" download="무료명함-가로-H10-올리브-가지-인쇄용-96x56mm.pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-4.2-4.2M12 15l4.2-4.2M5 20h14"/></svg>인쇄용 PDF</a>
+          <button class="btn ghost pick" type="button" data-tpl="H10">이 템플릿으로 신청</button>
+        </div>
+      </div>
+    </article>
+    <article class="tpl" data-c="h" data-t="H11 은근한 십자가 라이트 그레이 바탕 · 오른쪽에 희미한 큰 십자가 선, 왼쪽에 단정한 정보 가로">
+      <a class="shot" href="downloads/cards/preview/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EA%B0%80%EB%A1%9C-H11-%EC%9D%80%EA%B7%BC%ED%95%9C-%EC%8B%AD%EC%9E%90%EA%B0%80-%EB%AF%B8%EB%A6%AC%EB%B3%B4%EA%B8%B0.jpg" target="_blank" rel="noopener" aria-label="H11 은근한 십자가 앞·뒤 미리보기 크게 보기">
+        <img src="downloads/cards/thumb/H11.webp" width="560" height="263" loading="lazy" decoding="async" alt="H11 은근한 십자가 — 앞면·뒷면 미리보기">
+        <span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6"/></svg>크게 보기</span>
+      </a>
+      <div class="body">
+        <div class="row1"><span class="code">H11</span><span class="kind">가로 · 90×50 mm</span></div>
+        <h3>은근한 십자가</h3>
+        <p>라이트 그레이 바탕 · 오른쪽에 희미한 큰 십자가 선, 왼쪽에 단정한 정보</p>
+        <div class="acts">
+          <a class="btn pdf" href="downloads/cards/pdf/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EA%B0%80%EB%A1%9C-H11-%EC%9D%80%EA%B7%BC%ED%95%9C-%EC%8B%AD%EC%9E%90%EA%B0%80-%EC%9D%B8%EC%87%84%EC%9A%A9-96x56mm.pdf" download="무료명함-가로-H11-은근한-십자가-인쇄용-96x56mm.pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-4.2-4.2M12 15l4.2-4.2M5 20h14"/></svg>인쇄용 PDF</a>
+          <button class="btn ghost pick" type="button" data-tpl="H11">이 템플릿으로 신청</button>
+        </div>
+      </div>
+    </article>
+    <article class="tpl" data-c="h" data-t="H12 타이포 블록 블랙 바탕 · 옐로 막대와 36pt 굵은 이름, 노란 포인트 가로">
+      <a class="shot" href="downloads/cards/preview/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EA%B0%80%EB%A1%9C-H12-%ED%83%80%EC%9D%B4%ED%8F%AC-%EB%B8%94%EB%A1%9D-%EB%AF%B8%EB%A6%AC%EB%B3%B4%EA%B8%B0.jpg" target="_blank" rel="noopener" aria-label="H12 타이포 블록 앞·뒤 미리보기 크게 보기">
+        <img src="downloads/cards/thumb/H12.webp" width="560" height="263" loading="lazy" decoding="async" alt="H12 타이포 블록 — 앞면·뒷면 미리보기">
+        <span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6"/></svg>크게 보기</span>
+      </a>
+      <div class="body">
+        <div class="row1"><span class="code">H12</span><span class="kind">가로 · 90×50 mm</span></div>
+        <h3>타이포 블록</h3>
+        <p>블랙 바탕 · 옐로 막대와 36pt 굵은 이름, 노란 포인트</p>
+        <div class="acts">
+          <a class="btn pdf" href="downloads/cards/pdf/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EA%B0%80%EB%A1%9C-H12-%ED%83%80%EC%9D%B4%ED%8F%AC-%EB%B8%94%EB%A1%9D-%EC%9D%B8%EC%87%84%EC%9A%A9-96x56mm.pdf" download="무료명함-가로-H12-타이포-블록-인쇄용-96x56mm.pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-4.2-4.2M12 15l4.2-4.2M5 20h14"/></svg>인쇄용 PDF</a>
+          <button class="btn ghost pick" type="button" data-tpl="H12">이 템플릿으로 신청</button>
+        </div>
+      </div>
+    </article>
+    <article class="tpl" data-c="h" data-t="H13 크라프트 빈티지 크라프트 종이 질감 · 이중 괘선과 명조 활자, 둥근 인장 스탬프 가로">
+      <a class="shot" href="downloads/cards/preview/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EA%B0%80%EB%A1%9C-H13-%ED%81%AC%EB%9D%BC%ED%94%84%ED%8A%B8-%EB%B9%88%ED%8B%B0%EC%A7%80-%EB%AF%B8%EB%A6%AC%EB%B3%B4%EA%B8%B0.jpg" target="_blank" rel="noopener" aria-label="H13 크라프트 빈티지 앞·뒤 미리보기 크게 보기">
+        <img src="downloads/cards/thumb/H13.webp" width="560" height="263" loading="lazy" decoding="async" alt="H13 크라프트 빈티지 — 앞면·뒷면 미리보기">
+        <span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6"/></svg>크게 보기</span>
+      </a>
+      <div class="body">
+        <div class="row1"><span class="code">H13</span><span class="kind">가로 · 90×50 mm</span></div>
+        <h3>크라프트 빈티지</h3>
+        <p>크라프트 종이 질감 · 이중 괘선과 명조 활자, 둥근 인장 스탬프</p>
+        <div class="acts">
+          <a class="btn pdf" href="downloads/cards/pdf/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EA%B0%80%EB%A1%9C-H13-%ED%81%AC%EB%9D%BC%ED%94%84%ED%8A%B8-%EB%B9%88%ED%8B%B0%EC%A7%80-%EC%9D%B8%EC%87%84%EC%9A%A9-96x56mm.pdf" download="무료명함-가로-H13-크라프트-빈티지-인쇄용-96x56mm.pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-4.2-4.2M12 15l4.2-4.2M5 20h14"/></svg>인쇄용 PDF</a>
+          <button class="btn ghost pick" type="button" data-tpl="H13">이 템플릿으로 신청</button>
+        </div>
+      </div>
+    </article>
+    <article class="tpl" data-c="h" data-t="H14 버건디 패널 왼쪽 3분의 1 버건디 패널에 흰 이름 · 오른쪽 흰 면에 정보와 이탤릭 인용 가로">
+      <a class="shot" href="downloads/cards/preview/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EA%B0%80%EB%A1%9C-H14-%EB%B2%84%EA%B1%B4%EB%94%94-%ED%8C%A8%EB%84%90-%EB%AF%B8%EB%A6%AC%EB%B3%B4%EA%B8%B0.jpg" target="_blank" rel="noopener" aria-label="H14 버건디 패널 앞·뒤 미리보기 크게 보기">
+        <img src="downloads/cards/thumb/H14.webp" width="560" height="263" loading="lazy" decoding="async" alt="H14 버건디 패널 — 앞면·뒷면 미리보기">
+        <span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6"/></svg>크게 보기</span>
+      </a>
+      <div class="body">
+        <div class="row1"><span class="code">H14</span><span class="kind">가로 · 90×50 mm</span></div>
+        <h3>버건디 패널</h3>
+        <p>왼쪽 3분의 1 버건디 패널에 흰 이름 · 오른쪽 흰 면에 정보와 이탤릭 인용</p>
+        <div class="acts">
+          <a class="btn pdf" href="downloads/cards/pdf/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EA%B0%80%EB%A1%9C-H14-%EB%B2%84%EA%B1%B4%EB%94%94-%ED%8C%A8%EB%84%90-%EC%9D%B8%EC%87%84%EC%9A%A9-96x56mm.pdf" download="무료명함-가로-H14-버건디-패널-인쇄용-96x56mm.pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-4.2-4.2M12 15l4.2-4.2M5 20h14"/></svg>인쇄용 PDF</a>
+          <button class="btn ghost pick" type="button" data-tpl="H14">이 템플릿으로 신청</button>
+        </div>
+      </div>
+    </article>
+    <article class="tpl" data-c="h" data-t="H15 모래색 미니멀 센터 샌드 바탕 · 가는 원 안 이니셜과 중앙 정렬 명조 이름, 여백 위주 가로">
+      <a class="shot" href="downloads/cards/preview/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EA%B0%80%EB%A1%9C-H15-%EB%AA%A8%EB%9E%98%EC%83%89-%EB%AF%B8%EB%8B%88%EB%A9%80-%EC%84%BC%ED%84%B0-%EB%AF%B8%EB%A6%AC%EB%B3%B4%EA%B8%B0.jpg" target="_blank" rel="noopener" aria-label="H15 모래색 미니멀 센터 앞·뒤 미리보기 크게 보기">
+        <img src="downloads/cards/thumb/H15.webp" width="560" height="263" loading="lazy" decoding="async" alt="H15 모래색 미니멀 센터 — 앞면·뒷면 미리보기">
+        <span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6"/></svg>크게 보기</span>
+      </a>
+      <div class="body">
+        <div class="row1"><span class="code">H15</span><span class="kind">가로 · 90×50 mm</span></div>
+        <h3>모래색 미니멀 센터</h3>
+        <p>샌드 바탕 · 가는 원 안 이니셜과 중앙 정렬 명조 이름, 여백 위주</p>
+        <div class="acts">
+          <a class="btn pdf" href="downloads/cards/pdf/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EA%B0%80%EB%A1%9C-H15-%EB%AA%A8%EB%9E%98%EC%83%89-%EB%AF%B8%EB%8B%88%EB%A9%80-%EC%84%BC%ED%84%B0-%EC%9D%B8%EC%87%84%EC%9A%A9-96x56mm.pdf" download="무료명함-가로-H15-모래색-미니멀-센터-인쇄용-96x56mm.pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-4.2-4.2M12 15l4.2-4.2M5 20h14"/></svg>인쇄용 PDF</a>
+          <button class="btn ghost pick" type="button" data-tpl="H15">이 템플릿으로 신청</button>
+        </div>
+      </div>
+    </article>
+    <article class="tpl" data-c="h" data-t="H16 아치 프레임 베이지 바탕 · 골드 아치 창 안에 이름, 양옆 세로쓰기 연락처 가로">
+      <a class="shot" href="downloads/cards/preview/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EA%B0%80%EB%A1%9C-H16-%EC%95%84%EC%B9%98-%ED%94%84%EB%A0%88%EC%9E%84-%EB%AF%B8%EB%A6%AC%EB%B3%B4%EA%B8%B0.jpg" target="_blank" rel="noopener" aria-label="H16 아치 프레임 앞·뒤 미리보기 크게 보기">
+        <img src="downloads/cards/thumb/H16.webp" width="560" height="263" loading="lazy" decoding="async" alt="H16 아치 프레임 — 앞면·뒷면 미리보기">
+        <span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6"/></svg>크게 보기</span>
+      </a>
+      <div class="body">
+        <div class="row1"><span class="code">H16</span><span class="kind">가로 · 90×50 mm</span></div>
+        <h3>아치 프레임</h3>
+        <p>베이지 바탕 · 골드 아치 창 안에 이름, 양옆 세로쓰기 연락처</p>
+        <div class="acts">
+          <a class="btn pdf" href="downloads/cards/pdf/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EA%B0%80%EB%A1%9C-H16-%EC%95%84%EC%B9%98-%ED%94%84%EB%A0%88%EC%9E%84-%EC%9D%B8%EC%87%84%EC%9A%A9-96x56mm.pdf" download="무료명함-가로-H16-아치-프레임-인쇄용-96x56mm.pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-4.2-4.2M12 15l4.2-4.2M5 20h14"/></svg>인쇄용 PDF</a>
+          <button class="btn ghost pick" type="button" data-tpl="H16">이 템플릿으로 신청</button>
+        </div>
+      </div>
+    </article>
+    <article class="tpl" data-c="h" data-t="H17 아웃라인 워터마크 흰 바탕에 테두리만 있는 큰 교회 이름 · 뒷면은 네이비 블록 분할 가로">
+      <a class="shot" href="downloads/cards/preview/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EA%B0%80%EB%A1%9C-H17-%EC%95%84%EC%9B%83%EB%9D%BC%EC%9D%B8-%EC%9B%8C%ED%84%B0%EB%A7%88%ED%81%AC-%EB%AF%B8%EB%A6%AC%EB%B3%B4%EA%B8%B0.jpg" target="_blank" rel="noopener" aria-label="H17 아웃라인 워터마크 앞·뒤 미리보기 크게 보기">
+        <img src="downloads/cards/thumb/H17.webp" width="560" height="263" loading="lazy" decoding="async" alt="H17 아웃라인 워터마크 — 앞면·뒷면 미리보기">
+        <span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6"/></svg>크게 보기</span>
+      </a>
+      <div class="body">
+        <div class="row1"><span class="code">H17</span><span class="kind">가로 · 90×50 mm</span></div>
+        <h3>아웃라인 워터마크</h3>
+        <p>흰 바탕에 테두리만 있는 큰 교회 이름 · 뒷면은 네이비 블록 분할</p>
+        <div class="acts">
+          <a class="btn pdf" href="downloads/cards/pdf/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EA%B0%80%EB%A1%9C-H17-%EC%95%84%EC%9B%83%EB%9D%BC%EC%9D%B8-%EC%9B%8C%ED%84%B0%EB%A7%88%ED%81%AC-%EC%9D%B8%EC%87%84%EC%9A%A9-96x56mm.pdf" download="무료명함-가로-H17-아웃라인-워터마크-인쇄용-96x56mm.pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-4.2-4.2M12 15l4.2-4.2M5 20h14"/></svg>인쇄용 PDF</a>
+          <button class="btn ghost pick" type="button" data-tpl="H17">이 템플릿으로 신청</button>
+        </div>
+      </div>
+    </article>
+    <article class="tpl" data-c="h" data-t="H18 블루프린트 네이비 도면 바탕에 5mm 격자 · 치수선과 기술 라벨처럼 얹은 정보 가로">
+      <a class="shot" href="downloads/cards/preview/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EA%B0%80%EB%A1%9C-H18-%EB%B8%94%EB%A3%A8%ED%94%84%EB%A6%B0%ED%8A%B8-%EB%AF%B8%EB%A6%AC%EB%B3%B4%EA%B8%B0.jpg" target="_blank" rel="noopener" aria-label="H18 블루프린트 앞·뒤 미리보기 크게 보기">
+        <img src="downloads/cards/thumb/H18.webp" width="560" height="263" loading="lazy" decoding="async" alt="H18 블루프린트 — 앞면·뒷면 미리보기">
+        <span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6"/></svg>크게 보기</span>
+      </a>
+      <div class="body">
+        <div class="row1"><span class="code">H18</span><span class="kind">가로 · 90×50 mm</span></div>
+        <h3>블루프린트</h3>
+        <p>네이비 도면 바탕에 5mm 격자 · 치수선과 기술 라벨처럼 얹은 정보</p>
+        <div class="acts">
+          <a class="btn pdf" href="downloads/cards/pdf/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EA%B0%80%EB%A1%9C-H18-%EB%B8%94%EB%A3%A8%ED%94%84%EB%A6%B0%ED%8A%B8-%EC%9D%B8%EC%87%84%EC%9A%A9-96x56mm.pdf" download="무료명함-가로-H18-블루프린트-인쇄용-96x56mm.pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-4.2-4.2M12 15l4.2-4.2M5 20h14"/></svg>인쇄용 PDF</a>
+          <button class="btn ghost pick" type="button" data-tpl="H18">이 템플릿으로 신청</button>
+        </div>
+      </div>
+    </article>
+    <article class="tpl" data-c="h" data-t="H19 타이포 스택 아이보리 바탕 · 이름 석 자를 세로로 쌓고 버건디 포인트와 가는 세로선 가로">
+      <a class="shot" href="downloads/cards/preview/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EA%B0%80%EB%A1%9C-H19-%ED%83%80%EC%9D%B4%ED%8F%AC-%EC%8A%A4%ED%83%9D-%EB%AF%B8%EB%A6%AC%EB%B3%B4%EA%B8%B0.jpg" target="_blank" rel="noopener" aria-label="H19 타이포 스택 앞·뒤 미리보기 크게 보기">
+        <img src="downloads/cards/thumb/H19.webp" width="560" height="263" loading="lazy" decoding="async" alt="H19 타이포 스택 — 앞면·뒷면 미리보기">
+        <span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6"/></svg>크게 보기</span>
+      </a>
+      <div class="body">
+        <div class="row1"><span class="code">H19</span><span class="kind">가로 · 90×50 mm</span></div>
+        <h3>타이포 스택</h3>
+        <p>아이보리 바탕 · 이름 석 자를 세로로 쌓고 버건디 포인트와 가는 세로선</p>
+        <div class="acts">
+          <a class="btn pdf" href="downloads/cards/pdf/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EA%B0%80%EB%A1%9C-H19-%ED%83%80%EC%9D%B4%ED%8F%AC-%EC%8A%A4%ED%83%9D-%EC%9D%B8%EC%87%84%EC%9A%A9-96x56mm.pdf" download="무료명함-가로-H19-타이포-스택-인쇄용-96x56mm.pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-4.2-4.2M12 15l4.2-4.2M5 20h14"/></svg>인쇄용 PDF</a>
+          <button class="btn ghost pick" type="button" data-tpl="H19">이 템플릿으로 신청</button>
+        </div>
+      </div>
+    </article>
+    <article class="tpl" data-c="h" data-t="H20 파스텔 3색 블록 로즈 블록에 흰 이름 석 자 · 머스터드 띠 · 크림 면에 교회와 정보 가로">
+      <a class="shot" href="downloads/cards/preview/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EA%B0%80%EB%A1%9C-H20-%ED%8C%8C%EC%8A%A4%ED%85%94-3%EC%83%89-%EB%B8%94%EB%A1%9D-%EB%AF%B8%EB%A6%AC%EB%B3%B4%EA%B8%B0.jpg" target="_blank" rel="noopener" aria-label="H20 파스텔 3색 블록 앞·뒤 미리보기 크게 보기">
+        <img src="downloads/cards/thumb/H20.webp" width="560" height="263" loading="lazy" decoding="async" alt="H20 파스텔 3색 블록 — 앞면·뒷면 미리보기">
+        <span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6"/></svg>크게 보기</span>
+      </a>
+      <div class="body">
+        <div class="row1"><span class="code">H20</span><span class="kind">가로 · 90×50 mm</span></div>
+        <h3>파스텔 3색 블록</h3>
+        <p>로즈 블록에 흰 이름 석 자 · 머스터드 띠 · 크림 면에 교회와 정보</p>
+        <div class="acts">
+          <a class="btn pdf" href="downloads/cards/pdf/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EA%B0%80%EB%A1%9C-H20-%ED%8C%8C%EC%8A%A4%ED%85%94-3%EC%83%89-%EB%B8%94%EB%A1%9D-%EC%9D%B8%EC%87%84%EC%9A%A9-96x56mm.pdf" download="무료명함-가로-H20-파스텔-3색-블록-인쇄용-96x56mm.pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-4.2-4.2M12 15l4.2-4.2M5 20h14"/></svg>인쇄용 PDF</a>
+          <button class="btn ghost pick" type="button" data-tpl="H20">이 템플릿으로 신청</button>
+        </div>
+      </div>
+    </article>
+    <article class="tpl" data-c="h" data-t="H21 빛 광선 크림 바탕에 아래에서 퍼지는 골드 빛살 · 가운데 명조 이름과 십자가 가로">
+      <a class="shot" href="downloads/cards/preview/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EA%B0%80%EB%A1%9C-H21-%EB%B9%9B-%EA%B4%91%EC%84%A0-%EB%AF%B8%EB%A6%AC%EB%B3%B4%EA%B8%B0.jpg" target="_blank" rel="noopener" aria-label="H21 빛 광선 앞·뒤 미리보기 크게 보기">
+        <img src="downloads/cards/thumb/H21.webp" width="560" height="263" loading="lazy" decoding="async" alt="H21 빛 광선 — 앞면·뒷면 미리보기">
+        <span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6"/></svg>크게 보기</span>
+      </a>
+      <div class="body">
+        <div class="row1"><span class="code">H21</span><span class="kind">가로 · 90×50 mm</span></div>
+        <h3>빛 광선</h3>
+        <p>크림 바탕에 아래에서 퍼지는 골드 빛살 · 가운데 명조 이름과 십자가</p>
+        <div class="acts">
+          <a class="btn pdf" href="downloads/cards/pdf/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EA%B0%80%EB%A1%9C-H21-%EB%B9%9B-%EA%B4%91%EC%84%A0-%EC%9D%B8%EC%87%84%EC%9A%A9-96x56mm.pdf" download="무료명함-가로-H21-빛-광선-인쇄용-96x56mm.pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-4.2-4.2M12 15l4.2-4.2M5 20h14"/></svg>인쇄용 PDF</a>
+          <button class="btn ghost pick" type="button" data-tpl="H21">이 템플릿으로 신청</button>
+        </div>
+      </div>
+    </article>
+    <article class="tpl" data-c="h" data-t="H22 도트 그리드 노트 도트 모눈종이 바탕 · 바탕체 이름과 손그림 밑줄, 체크박스 예배 안내·QR 가로">
+      <a class="shot" href="downloads/cards/preview/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EA%B0%80%EB%A1%9C-H22-%EB%8F%84%ED%8A%B8-%EA%B7%B8%EB%A6%AC%EB%93%9C-%EB%85%B8%ED%8A%B8-%EB%AF%B8%EB%A6%AC%EB%B3%B4%EA%B8%B0.jpg" target="_blank" rel="noopener" aria-label="H22 도트 그리드 노트 앞·뒤 미리보기 크게 보기">
+        <img src="downloads/cards/thumb/H22.webp" width="560" height="263" loading="lazy" decoding="async" alt="H22 도트 그리드 노트 — 앞면·뒷면 미리보기">
+        <span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6"/></svg>크게 보기</span>
+      </a>
+      <div class="body">
+        <div class="row1"><span class="code">H22</span><span class="kind">가로 · 90×50 mm</span></div>
+        <h3>도트 그리드 노트</h3>
+        <p>도트 모눈종이 바탕 · 바탕체 이름과 손그림 밑줄, 체크박스 예배 안내·QR</p>
+        <div class="acts">
+          <a class="btn pdf" href="downloads/cards/pdf/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EA%B0%80%EB%A1%9C-H22-%EB%8F%84%ED%8A%B8-%EA%B7%B8%EB%A6%AC%EB%93%9C-%EB%85%B8%ED%8A%B8-%EC%9D%B8%EC%87%84%EC%9A%A9-96x56mm.pdf" download="무료명함-가로-H22-도트-그리드-노트-인쇄용-96x56mm.pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-4.2-4.2M12 15l4.2-4.2M5 20h14"/></svg>인쇄용 PDF</a>
+          <button class="btn ghost pick" type="button" data-tpl="H22">이 템플릿으로 신청</button>
+        </div>
+      </div>
+    </article>
+    <article class="tpl" data-c="h" data-t="H23 명조 클래식 흰 바탕 · 검은 명조 24pt 이름과 자주 인장, 가는 괘선 가로">
+      <a class="shot" href="downloads/cards/preview/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EA%B0%80%EB%A1%9C-H23-%EB%AA%85%EC%A1%B0-%ED%81%B4%EB%9E%98%EC%8B%9D-%EB%AF%B8%EB%A6%AC%EB%B3%B4%EA%B8%B0.jpg" target="_blank" rel="noopener" aria-label="H23 명조 클래식 앞·뒤 미리보기 크게 보기">
+        <img src="downloads/cards/thumb/H23.webp" width="560" height="263" loading="lazy" decoding="async" alt="H23 명조 클래식 — 앞면·뒷면 미리보기">
+        <span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6"/></svg>크게 보기</span>
+      </a>
+      <div class="body">
+        <div class="row1"><span class="code">H23</span><span class="kind">가로 · 90×50 mm</span></div>
+        <h3>명조 클래식</h3>
+        <p>흰 바탕 · 검은 명조 24pt 이름과 자주 인장, 가는 괘선</p>
+        <div class="acts">
+          <a class="btn pdf" href="downloads/cards/pdf/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EA%B0%80%EB%A1%9C-H23-%EB%AA%85%EC%A1%B0-%ED%81%B4%EB%9E%98%EC%8B%9D-%EC%9D%B8%EC%87%84%EC%9A%A9-96x56mm.pdf" download="무료명함-가로-H23-명조-클래식-인쇄용-96x56mm.pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-4.2-4.2M12 15l4.2-4.2M5 20h14"/></svg>인쇄용 PDF</a>
+          <button class="btn ghost pick" type="button" data-tpl="H23">이 템플릿으로 신청</button>
+        </div>
+      </div>
+    </article>
+    <article class="tpl" data-c="h" data-t="H24 산 실루엣 새벽 여명 그라디언트 · 겹겹 산 능선 위에 검은 이름, 능선 밑 진한 연락처 가로">
+      <a class="shot" href="downloads/cards/preview/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EA%B0%80%EB%A1%9C-H24-%EC%82%B0-%EC%8B%A4%EB%A3%A8%EC%97%A3-%EB%AF%B8%EB%A6%AC%EB%B3%B4%EA%B8%B0.jpg" target="_blank" rel="noopener" aria-label="H24 산 실루엣 앞·뒤 미리보기 크게 보기">
+        <img src="downloads/cards/thumb/H24.webp" width="560" height="263" loading="lazy" decoding="async" alt="H24 산 실루엣 — 앞면·뒷면 미리보기">
+        <span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6"/></svg>크게 보기</span>
+      </a>
+      <div class="body">
+        <div class="row1"><span class="code">H24</span><span class="kind">가로 · 90×50 mm</span></div>
+        <h3>산 실루엣</h3>
+        <p>새벽 여명 그라디언트 · 겹겹 산 능선 위에 검은 이름, 능선 밑 진한 연락처</p>
+        <div class="acts">
+          <a class="btn pdf" href="downloads/cards/pdf/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EA%B0%80%EB%A1%9C-H24-%EC%82%B0-%EC%8B%A4%EB%A3%A8%EC%97%A3-%EC%9D%B8%EC%87%84%EC%9A%A9-96x56mm.pdf" download="무료명함-가로-H24-산-실루엣-인쇄용-96x56mm.pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-4.2-4.2M12 15l4.2-4.2M5 20h14"/></svg>인쇄용 PDF</a>
+          <button class="btn ghost pick" type="button" data-tpl="H24">이 템플릿으로 신청</button>
+        </div>
+      </div>
+    </article>
+    <article class="tpl" data-c="h" data-t="H25 대각 분할 크림 바탕을 가르는 먹빛 대각 삼각 · 흰 이름과 골드 사선 가로">
+      <a class="shot" href="downloads/cards/preview/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EA%B0%80%EB%A1%9C-H25-%EB%8C%80%EA%B0%81-%EB%B6%84%ED%95%A0-%EB%AF%B8%EB%A6%AC%EB%B3%B4%EA%B8%B0.jpg" target="_blank" rel="noopener" aria-label="H25 대각 분할 앞·뒤 미리보기 크게 보기">
+        <img src="downloads/cards/thumb/H25.webp" width="560" height="263" loading="lazy" decoding="async" alt="H25 대각 분할 — 앞면·뒷면 미리보기">
+        <span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6"/></svg>크게 보기</span>
+      </a>
+      <div class="body">
+        <div class="row1"><span class="code">H25</span><span class="kind">가로 · 90×50 mm</span></div>
+        <h3>대각 분할</h3>
+        <p>크림 바탕을 가르는 먹빛 대각 삼각 · 흰 이름과 골드 사선</p>
+        <div class="acts">
+          <a class="btn pdf" href="downloads/cards/pdf/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EA%B0%80%EB%A1%9C-H25-%EB%8C%80%EA%B0%81-%EB%B6%84%ED%95%A0-%EC%9D%B8%EC%87%84%EC%9A%A9-96x56mm.pdf" download="무료명함-가로-H25-대각-분할-인쇄용-96x56mm.pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-4.2-4.2M12 15l4.2-4.2M5 20h14"/></svg>인쇄용 PDF</a>
+          <button class="btn ghost pick" type="button" data-tpl="H25">이 템플릿으로 신청</button>
+        </div>
+      </div>
+    </article>
+    </div>
+  </section>
+
+  <section class="sec" data-sec="v">
+    <div class="sechead"><em>VERTICAL</em><h2>세로 명함</h2><span>50 × 90 mm · 25종</span></div>
+    <div class="gal vert">
+    <article class="tpl" data-c="v" data-t="V01 한글 세로쓰기 아이보리 바탕 · 한글 세로쓰기 이름과 교회명, 주홍 인장 세로">
+      <a class="shot" href="downloads/cards/preview/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EC%84%B8%EB%A1%9C-V01-%ED%95%9C%EA%B8%80-%EC%84%B8%EB%A1%9C%EC%93%B0%EA%B8%B0-%EB%AF%B8%EB%A6%AC%EB%B3%B4%EA%B8%B0.jpg" target="_blank" rel="noopener" aria-label="V01 한글 세로쓰기 앞·뒤 미리보기 크게 보기">
+        <img src="downloads/cards/thumb/V01.webp" width="560" height="560" loading="lazy" decoding="async" alt="V01 한글 세로쓰기 — 앞면·뒷면 미리보기">
+        <span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6"/></svg>크게 보기</span>
+      </a>
+      <div class="body">
+        <div class="row1"><span class="code">V01</span><span class="kind">세로 · 50×90 mm</span></div>
+        <h3>한글 세로쓰기</h3>
+        <p>아이보리 바탕 · 한글 세로쓰기 이름과 교회명, 주홍 인장</p>
+        <div class="acts">
+          <a class="btn pdf" href="downloads/cards/pdf/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EC%84%B8%EB%A1%9C-V01-%ED%95%9C%EA%B8%80-%EC%84%B8%EB%A1%9C%EC%93%B0%EA%B8%B0-%EC%9D%B8%EC%87%84%EC%9A%A9-56x96mm.pdf" download="무료명함-세로-V01-한글-세로쓰기-인쇄용-56x96mm.pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-4.2-4.2M12 15l4.2-4.2M5 20h14"/></svg>인쇄용 PDF</a>
+          <button class="btn ghost pick" type="button" data-tpl="V01">이 템플릿으로 신청</button>
+        </div>
+      </div>
+    </article>
+    <article class="tpl" data-c="v" data-t="V02 딥 틸 × 샴페인 깊은 틸 바탕에 샴페인 금 이중 프레임 · 원 안 이니셜과 명조 이름 세로">
+      <a class="shot" href="downloads/cards/preview/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EC%84%B8%EB%A1%9C-V02-%EB%94%A5-%ED%8B%B8-%C3%97-%EC%83%B4%ED%8E%98%EC%9D%B8-%EB%AF%B8%EB%A6%AC%EB%B3%B4%EA%B8%B0.jpg" target="_blank" rel="noopener" aria-label="V02 딥 틸 × 샴페인 앞·뒤 미리보기 크게 보기">
+        <img src="downloads/cards/thumb/V02.webp" width="560" height="560" loading="lazy" decoding="async" alt="V02 딥 틸 × 샴페인 — 앞면·뒷면 미리보기">
+        <span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6"/></svg>크게 보기</span>
+      </a>
+      <div class="body">
+        <div class="row1"><span class="code">V02</span><span class="kind">세로 · 50×90 mm</span></div>
+        <h3>딥 틸 × 샴페인</h3>
+        <p>깊은 틸 바탕에 샴페인 금 이중 프레임 · 원 안 이니셜과 명조 이름</p>
+        <div class="acts">
+          <a class="btn pdf" href="downloads/cards/pdf/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EC%84%B8%EB%A1%9C-V02-%EB%94%A5-%ED%8B%B8-%C3%97-%EC%83%B4%ED%8E%98%EC%9D%B8-%EC%9D%B8%EC%87%84%EC%9A%A9-56x96mm.pdf" download="무료명함-세로-V02-딥-틸-×-샴페인-인쇄용-56x96mm.pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-4.2-4.2M12 15l4.2-4.2M5 20h14"/></svg>인쇄용 PDF</a>
+          <button class="btn ghost pick" type="button" data-tpl="V02">이 템플릿으로 신청</button>
+        </div>
+      </div>
+    </article>
+    <article class="tpl" data-c="v" data-t="V03 미니멀 세로 오프화이트 바탕 · 위쪽 큰 여백과 작은 골드 십자가, 아래 굵은 이름 세로">
+      <a class="shot" href="downloads/cards/preview/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EC%84%B8%EB%A1%9C-V03-%EB%AF%B8%EB%8B%88%EB%A9%80-%EC%84%B8%EB%A1%9C-%EB%AF%B8%EB%A6%AC%EB%B3%B4%EA%B8%B0.jpg" target="_blank" rel="noopener" aria-label="V03 미니멀 세로 앞·뒤 미리보기 크게 보기">
+        <img src="downloads/cards/thumb/V03.webp" width="560" height="560" loading="lazy" decoding="async" alt="V03 미니멀 세로 — 앞면·뒷면 미리보기">
+        <span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6"/></svg>크게 보기</span>
+      </a>
+      <div class="body">
+        <div class="row1"><span class="code">V03</span><span class="kind">세로 · 50×90 mm</span></div>
+        <h3>미니멀 세로</h3>
+        <p>오프화이트 바탕 · 위쪽 큰 여백과 작은 골드 십자가, 아래 굵은 이름</p>
+        <div class="acts">
+          <a class="btn pdf" href="downloads/cards/pdf/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EC%84%B8%EB%A1%9C-V03-%EB%AF%B8%EB%8B%88%EB%A9%80-%EC%84%B8%EB%A1%9C-%EC%9D%B8%EC%87%84%EC%9A%A9-56x96mm.pdf" download="무료명함-세로-V03-미니멀-세로-인쇄용-56x96mm.pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-4.2-4.2M12 15l4.2-4.2M5 20h14"/></svg>인쇄용 PDF</a>
+          <button class="btn ghost pick" type="button" data-tpl="V03">이 템플릿으로 신청</button>
+        </div>
+      </div>
+    </article>
+    <article class="tpl" data-c="v" data-t="V04 아치 문 딥그린 바탕 · 골드 아치 문 안에 이름, 아래에 연락처 세로">
+      <a class="shot" href="downloads/cards/preview/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EC%84%B8%EB%A1%9C-V04-%EC%95%84%EC%B9%98-%EB%AC%B8-%EB%AF%B8%EB%A6%AC%EB%B3%B4%EA%B8%B0.jpg" target="_blank" rel="noopener" aria-label="V04 아치 문 앞·뒤 미리보기 크게 보기">
+        <img src="downloads/cards/thumb/V04.webp" width="560" height="560" loading="lazy" decoding="async" alt="V04 아치 문 — 앞면·뒷면 미리보기">
+        <span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6"/></svg>크게 보기</span>
+      </a>
+      <div class="body">
+        <div class="row1"><span class="code">V04</span><span class="kind">세로 · 50×90 mm</span></div>
+        <h3>아치 문</h3>
+        <p>딥그린 바탕 · 골드 아치 문 안에 이름, 아래에 연락처</p>
+        <div class="acts">
+          <a class="btn pdf" href="downloads/cards/pdf/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EC%84%B8%EB%A1%9C-V04-%EC%95%84%EC%B9%98-%EB%AC%B8-%EC%9D%B8%EC%87%84%EC%9A%A9-56x96mm.pdf" download="무료명함-세로-V04-아치-문-인쇄용-56x96mm.pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-4.2-4.2M12 15l4.2-4.2M5 20h14"/></svg>인쇄용 PDF</a>
+          <button class="btn ghost pick" type="button" data-tpl="V04">이 템플릿으로 신청</button>
+        </div>
+      </div>
+    </article>
+    <article class="tpl" data-c="v" data-t="V05 그리드 세로 흰 바탕 격자에 블루 라벨 · 정보를 칸칸이 나눈 스위스 스타일 세로">
+      <a class="shot" href="downloads/cards/preview/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EC%84%B8%EB%A1%9C-V05-%EA%B7%B8%EB%A6%AC%EB%93%9C-%EC%84%B8%EB%A1%9C-%EB%AF%B8%EB%A6%AC%EB%B3%B4%EA%B8%B0.jpg" target="_blank" rel="noopener" aria-label="V05 그리드 세로 앞·뒤 미리보기 크게 보기">
+        <img src="downloads/cards/thumb/V05.webp" width="560" height="560" loading="lazy" decoding="async" alt="V05 그리드 세로 — 앞면·뒷면 미리보기">
+        <span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6"/></svg>크게 보기</span>
+      </a>
+      <div class="body">
+        <div class="row1"><span class="code">V05</span><span class="kind">세로 · 50×90 mm</span></div>
+        <h3>그리드 세로</h3>
+        <p>흰 바탕 격자에 블루 라벨 · 정보를 칸칸이 나눈 스위스 스타일</p>
+        <div class="acts">
+          <a class="btn pdf" href="downloads/cards/pdf/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EC%84%B8%EB%A1%9C-V05-%EA%B7%B8%EB%A6%AC%EB%93%9C-%EC%84%B8%EB%A1%9C-%EC%9D%B8%EC%87%84%EC%9A%A9-56x96mm.pdf" download="무료명함-세로-V05-그리드-세로-인쇄용-56x96mm.pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-4.2-4.2M12 15l4.2-4.2M5 20h14"/></svg>인쇄용 PDF</a>
+          <button class="btn ghost pick" type="button" data-tpl="V05">이 템플릿으로 신청</button>
+        </div>
+      </div>
+    </article>
+    <article class="tpl" data-c="v" data-t="V06 모노그램 원 샌드 바탕 · 큰 원 안 이니셜 모노그램과 중앙 정렬 명조 이름 세로">
+      <a class="shot" href="downloads/cards/preview/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EC%84%B8%EB%A1%9C-V06-%EB%AA%A8%EB%85%B8%EA%B7%B8%EB%9E%A8-%EC%9B%90-%EB%AF%B8%EB%A6%AC%EB%B3%B4%EA%B8%B0.jpg" target="_blank" rel="noopener" aria-label="V06 모노그램 원 앞·뒤 미리보기 크게 보기">
+        <img src="downloads/cards/thumb/V06.webp" width="560" height="560" loading="lazy" decoding="async" alt="V06 모노그램 원 — 앞면·뒷면 미리보기">
+        <span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6"/></svg>크게 보기</span>
+      </a>
+      <div class="body">
+        <div class="row1"><span class="code">V06</span><span class="kind">세로 · 50×90 mm</span></div>
+        <h3>모노그램 원</h3>
+        <p>샌드 바탕 · 큰 원 안 이니셜 모노그램과 중앙 정렬 명조 이름</p>
+        <div class="acts">
+          <a class="btn pdf" href="downloads/cards/pdf/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EC%84%B8%EB%A1%9C-V06-%EB%AA%A8%EB%85%B8%EA%B7%B8%EB%9E%A8-%EC%9B%90-%EC%9D%B8%EC%87%84%EC%9A%A9-56x96mm.pdf" download="무료명함-세로-V06-모노그램-원-인쇄용-56x96mm.pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-4.2-4.2M12 15l4.2-4.2M5 20h14"/></svg>인쇄용 PDF</a>
+          <button class="btn ghost pick" type="button" data-tpl="V06">이 템플릿으로 신청</button>
+        </div>
+      </div>
+    </article>
+    <article class="tpl" data-c="v" data-t="V07 리넨 세로 리넨 직조 질감 바탕 · 붓글씨 이름을 눌러 찍은 듯한 레터프레스 표현 세로">
+      <a class="shot" href="downloads/cards/preview/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EC%84%B8%EB%A1%9C-V07-%EB%A6%AC%EB%84%A8-%EC%84%B8%EB%A1%9C-%EB%AF%B8%EB%A6%AC%EB%B3%B4%EA%B8%B0.jpg" target="_blank" rel="noopener" aria-label="V07 리넨 세로 앞·뒤 미리보기 크게 보기">
+        <img src="downloads/cards/thumb/V07.webp" width="560" height="560" loading="lazy" decoding="async" alt="V07 리넨 세로 — 앞면·뒷면 미리보기">
+        <span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6"/></svg>크게 보기</span>
+      </a>
+      <div class="body">
+        <div class="row1"><span class="code">V07</span><span class="kind">세로 · 50×90 mm</span></div>
+        <h3>리넨 세로</h3>
+        <p>리넨 직조 질감 바탕 · 붓글씨 이름을 눌러 찍은 듯한 레터프레스 표현</p>
+        <div class="acts">
+          <a class="btn pdf" href="downloads/cards/pdf/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EC%84%B8%EB%A1%9C-V07-%EB%A6%AC%EB%84%A8-%EC%84%B8%EB%A1%9C-%EC%9D%B8%EC%87%84%EC%9A%A9-56x96mm.pdf" download="무료명함-세로-V07-리넨-세로-인쇄용-56x96mm.pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-4.2-4.2M12 15l4.2-4.2M5 20h14"/></svg>인쇄용 PDF</a>
+          <button class="btn ghost pick" type="button" data-tpl="V07">이 템플릿으로 신청</button>
+        </div>
+      </div>
+    </article>
+    <article class="tpl" data-c="v" data-t="V08 식물 세로 흰 바탕 위 세이지색 올리브 가지 라인아트 · 아래 송명 명조 이름 세로">
+      <a class="shot" href="downloads/cards/preview/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EC%84%B8%EB%A1%9C-V08-%EC%8B%9D%EB%AC%BC-%EC%84%B8%EB%A1%9C-%EB%AF%B8%EB%A6%AC%EB%B3%B4%EA%B8%B0.jpg" target="_blank" rel="noopener" aria-label="V08 식물 세로 앞·뒤 미리보기 크게 보기">
+        <img src="downloads/cards/thumb/V08.webp" width="560" height="560" loading="lazy" decoding="async" alt="V08 식물 세로 — 앞면·뒷면 미리보기">
+        <span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6"/></svg>크게 보기</span>
+      </a>
+      <div class="body">
+        <div class="row1"><span class="code">V08</span><span class="kind">세로 · 50×90 mm</span></div>
+        <h3>식물 세로</h3>
+        <p>흰 바탕 위 세이지색 올리브 가지 라인아트 · 아래 송명 명조 이름</p>
+        <div class="acts">
+          <a class="btn pdf" href="downloads/cards/pdf/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EC%84%B8%EB%A1%9C-V08-%EC%8B%9D%EB%AC%BC-%EC%84%B8%EB%A1%9C-%EC%9D%B8%EC%87%84%EC%9A%A9-56x96mm.pdf" download="무료명함-세로-V08-식물-세로-인쇄용-56x96mm.pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-4.2-4.2M12 15l4.2-4.2M5 20h14"/></svg>인쇄용 PDF</a>
+          <button class="btn ghost pick" type="button" data-tpl="V08">이 템플릿으로 신청</button>
+        </div>
+      </div>
+    </article>
+    <article class="tpl" data-c="v" data-t="V09 블랙 × 코퍼 에스프레소 블랙 바탕 · 코퍼빛 십자가와 가는 선, 금속 같은 이름 세로">
+      <a class="shot" href="downloads/cards/preview/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EC%84%B8%EB%A1%9C-V09-%EB%B8%94%EB%9E%99-%C3%97-%EC%BD%94%ED%8D%BC-%EB%AF%B8%EB%A6%AC%EB%B3%B4%EA%B8%B0.jpg" target="_blank" rel="noopener" aria-label="V09 블랙 × 코퍼 앞·뒤 미리보기 크게 보기">
+        <img src="downloads/cards/thumb/V09.webp" width="560" height="560" loading="lazy" decoding="async" alt="V09 블랙 × 코퍼 — 앞면·뒷면 미리보기">
+        <span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6"/></svg>크게 보기</span>
+      </a>
+      <div class="body">
+        <div class="row1"><span class="code">V09</span><span class="kind">세로 · 50×90 mm</span></div>
+        <h3>블랙 × 코퍼</h3>
+        <p>에스프레소 블랙 바탕 · 코퍼빛 십자가와 가는 선, 금속 같은 이름</p>
+        <div class="acts">
+          <a class="btn pdf" href="downloads/cards/pdf/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EC%84%B8%EB%A1%9C-V09-%EB%B8%94%EB%9E%99-%C3%97-%EC%BD%94%ED%8D%BC-%EC%9D%B8%EC%87%84%EC%9A%A9-56x96mm.pdf" download="무료명함-세로-V09-블랙-×-코퍼-인쇄용-56x96mm.pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-4.2-4.2M12 15l4.2-4.2M5 20h14"/></svg>인쇄용 PDF</a>
+          <button class="btn ghost pick" type="button" data-tpl="V09">이 템플릿으로 신청</button>
+        </div>
+      </div>
+    </article>
+    <article class="tpl" data-c="v" data-t="V10 선셋 그라디언트 세로 보랏빛에서 살구빛으로 번지는 세로 그라디언트 · 해 원과 흰 글씨 세로">
+      <a class="shot" href="downloads/cards/preview/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EC%84%B8%EB%A1%9C-V10-%EC%84%A0%EC%85%8B-%EA%B7%B8%EB%9D%BC%EB%94%94%EC%96%B8%ED%8A%B8-%EC%84%B8%EB%A1%9C-%EB%AF%B8%EB%A6%AC%EB%B3%B4%EA%B8%B0.jpg" target="_blank" rel="noopener" aria-label="V10 선셋 그라디언트 세로 앞·뒤 미리보기 크게 보기">
+        <img src="downloads/cards/thumb/V10.webp" width="560" height="560" loading="lazy" decoding="async" alt="V10 선셋 그라디언트 세로 — 앞면·뒷면 미리보기">
+        <span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6"/></svg>크게 보기</span>
+      </a>
+      <div class="body">
+        <div class="row1"><span class="code">V10</span><span class="kind">세로 · 50×90 mm</span></div>
+        <h3>선셋 그라디언트 세로</h3>
+        <p>보랏빛에서 살구빛으로 번지는 세로 그라디언트 · 해 원과 흰 글씨</p>
+        <div class="acts">
+          <a class="btn pdf" href="downloads/cards/pdf/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EC%84%B8%EB%A1%9C-V10-%EC%84%A0%EC%85%8B-%EA%B7%B8%EB%9D%BC%EB%94%94%EC%96%B8%ED%8A%B8-%EC%84%B8%EB%A1%9C-%EC%9D%B8%EC%87%84%EC%9A%A9-56x96mm.pdf" download="무료명함-세로-V10-선셋-그라디언트-세로-인쇄용-56x96mm.pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-4.2-4.2M12 15l4.2-4.2M5 20h14"/></svg>인쇄용 PDF</a>
+          <button class="btn ghost pick" type="button" data-tpl="V10">이 템플릿으로 신청</button>
+        </div>
+      </div>
+    </article>
+    <article class="tpl" data-c="v" data-t="V11 큰 이니셜 세로 따뜻한 회색 바탕 · 아래를 꽉 채워 잘린 큰 세리프 이니셜과 위쪽 얇은 정보 세로">
+      <a class="shot" href="downloads/cards/preview/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EC%84%B8%EB%A1%9C-V11-%ED%81%B0-%EC%9D%B4%EB%8B%88%EC%85%9C-%EC%84%B8%EB%A1%9C-%EB%AF%B8%EB%A6%AC%EB%B3%B4%EA%B8%B0.jpg" target="_blank" rel="noopener" aria-label="V11 큰 이니셜 세로 앞·뒤 미리보기 크게 보기">
+        <img src="downloads/cards/thumb/V11.webp" width="560" height="560" loading="lazy" decoding="async" alt="V11 큰 이니셜 세로 — 앞면·뒷면 미리보기">
+        <span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6"/></svg>크게 보기</span>
+      </a>
+      <div class="body">
+        <div class="row1"><span class="code">V11</span><span class="kind">세로 · 50×90 mm</span></div>
+        <h3>큰 이니셜 세로</h3>
+        <p>따뜻한 회색 바탕 · 아래를 꽉 채워 잘린 큰 세리프 이니셜과 위쪽 얇은 정보</p>
+        <div class="acts">
+          <a class="btn pdf" href="downloads/cards/pdf/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EC%84%B8%EB%A1%9C-V11-%ED%81%B0-%EC%9D%B4%EB%8B%88%EC%85%9C-%EC%84%B8%EB%A1%9C-%EC%9D%B8%EC%87%84%EC%9A%A9-56x96mm.pdf" download="무료명함-세로-V11-큰-이니셜-세로-인쇄용-56x96mm.pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-4.2-4.2M12 15l4.2-4.2M5 20h14"/></svg>인쇄용 PDF</a>
+          <button class="btn ghost pick" type="button" data-tpl="V11">이 템플릿으로 신청</button>
+        </div>
+      </div>
+    </article>
+    <article class="tpl" data-c="v" data-t="V12 먹선 세로 흰 한지 바탕 · 붓글씨 세로 이름과 먹선, 주홍 인장 세로">
+      <a class="shot" href="downloads/cards/preview/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EC%84%B8%EB%A1%9C-V12-%EB%A8%B9%EC%84%A0-%EC%84%B8%EB%A1%9C-%EB%AF%B8%EB%A6%AC%EB%B3%B4%EA%B8%B0.jpg" target="_blank" rel="noopener" aria-label="V12 먹선 세로 앞·뒤 미리보기 크게 보기">
+        <img src="downloads/cards/thumb/V12.webp" width="560" height="560" loading="lazy" decoding="async" alt="V12 먹선 세로 — 앞면·뒷면 미리보기">
+        <span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6"/></svg>크게 보기</span>
+      </a>
+      <div class="body">
+        <div class="row1"><span class="code">V12</span><span class="kind">세로 · 50×90 mm</span></div>
+        <h3>먹선 세로</h3>
+        <p>흰 한지 바탕 · 붓글씨 세로 이름과 먹선, 주홍 인장</p>
+        <div class="acts">
+          <a class="btn pdf" href="downloads/cards/pdf/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EC%84%B8%EB%A1%9C-V12-%EB%A8%B9%EC%84%A0-%EC%84%B8%EB%A1%9C-%EC%9D%B8%EC%87%84%EC%9A%A9-56x96mm.pdf" download="무료명함-세로-V12-먹선-세로-인쇄용-56x96mm.pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-4.2-4.2M12 15l4.2-4.2M5 20h14"/></svg>인쇄용 PDF</a>
+          <button class="btn ghost pick" type="button" data-tpl="V12">이 템플릿으로 신청</button>
+        </div>
+      </div>
+    </article>
+    <article class="tpl" data-c="v" data-t="V13 프레임 세로 크림 바탕 · 포레스트 이중 테두리 안에 원형 모노그램과 명조 이름 세로">
+      <a class="shot" href="downloads/cards/preview/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EC%84%B8%EB%A1%9C-V13-%ED%94%84%EB%A0%88%EC%9E%84-%EC%84%B8%EB%A1%9C-%EB%AF%B8%EB%A6%AC%EB%B3%B4%EA%B8%B0.jpg" target="_blank" rel="noopener" aria-label="V13 프레임 세로 앞·뒤 미리보기 크게 보기">
+        <img src="downloads/cards/thumb/V13.webp" width="560" height="560" loading="lazy" decoding="async" alt="V13 프레임 세로 — 앞면·뒷면 미리보기">
+        <span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6"/></svg>크게 보기</span>
+      </a>
+      <div class="body">
+        <div class="row1"><span class="code">V13</span><span class="kind">세로 · 50×90 mm</span></div>
+        <h3>프레임 세로</h3>
+        <p>크림 바탕 · 포레스트 이중 테두리 안에 원형 모노그램과 명조 이름</p>
+        <div class="acts">
+          <a class="btn pdf" href="downloads/cards/pdf/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EC%84%B8%EB%A1%9C-V13-%ED%94%84%EB%A0%88%EC%9E%84-%EC%84%B8%EB%A1%9C-%EC%9D%B8%EC%87%84%EC%9A%A9-56x96mm.pdf" download="무료명함-세로-V13-프레임-세로-인쇄용-56x96mm.pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-4.2-4.2M12 15l4.2-4.2M5 20h14"/></svg>인쇄용 PDF</a>
+          <button class="btn ghost pick" type="button" data-tpl="V13">이 템플릿으로 신청</button>
+        </div>
+      </div>
+    </article>
+    <article class="tpl" data-c="v" data-t="V14 타이포 블록 세로 크림 바탕 · 이름을 세로로 쌓고 옐로 막대와 하이라이트 포인트 세로">
+      <a class="shot" href="downloads/cards/preview/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EC%84%B8%EB%A1%9C-V14-%ED%83%80%EC%9D%B4%ED%8F%AC-%EB%B8%94%EB%A1%9D-%EC%84%B8%EB%A1%9C-%EB%AF%B8%EB%A6%AC%EB%B3%B4%EA%B8%B0.jpg" target="_blank" rel="noopener" aria-label="V14 타이포 블록 세로 앞·뒤 미리보기 크게 보기">
+        <img src="downloads/cards/thumb/V14.webp" width="560" height="560" loading="lazy" decoding="async" alt="V14 타이포 블록 세로 — 앞면·뒷면 미리보기">
+        <span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6"/></svg>크게 보기</span>
+      </a>
+      <div class="body">
+        <div class="row1"><span class="code">V14</span><span class="kind">세로 · 50×90 mm</span></div>
+        <h3>타이포 블록 세로</h3>
+        <p>크림 바탕 · 이름을 세로로 쌓고 옐로 막대와 하이라이트 포인트</p>
+        <div class="acts">
+          <a class="btn pdf" href="downloads/cards/pdf/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EC%84%B8%EB%A1%9C-V14-%ED%83%80%EC%9D%B4%ED%8F%AC-%EB%B8%94%EB%A1%9D-%EC%84%B8%EB%A1%9C-%EC%9D%B8%EC%87%84%EC%9A%A9-56x96mm.pdf" download="무료명함-세로-V14-타이포-블록-세로-인쇄용-56x96mm.pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-4.2-4.2M12 15l4.2-4.2M5 20h14"/></svg>인쇄용 PDF</a>
+          <button class="btn ghost pick" type="button" data-tpl="V14">이 템플릿으로 신청</button>
+        </div>
+      </div>
+    </article>
+    <article class="tpl" data-c="v" data-t="V15 크라프트 세로 크라프트 질감 · 이중 괘선, 둥근 인장과 명조 이름·구절 세로">
+      <a class="shot" href="downloads/cards/preview/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EC%84%B8%EB%A1%9C-V15-%ED%81%AC%EB%9D%BC%ED%94%84%ED%8A%B8-%EC%84%B8%EB%A1%9C-%EB%AF%B8%EB%A6%AC%EB%B3%B4%EA%B8%B0.jpg" target="_blank" rel="noopener" aria-label="V15 크라프트 세로 앞·뒤 미리보기 크게 보기">
+        <img src="downloads/cards/thumb/V15.webp" width="560" height="560" loading="lazy" decoding="async" alt="V15 크라프트 세로 — 앞면·뒷면 미리보기">
+        <span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6"/></svg>크게 보기</span>
+      </a>
+      <div class="body">
+        <div class="row1"><span class="code">V15</span><span class="kind">세로 · 50×90 mm</span></div>
+        <h3>크라프트 세로</h3>
+        <p>크라프트 질감 · 이중 괘선, 둥근 인장과 명조 이름·구절</p>
+        <div class="acts">
+          <a class="btn pdf" href="downloads/cards/pdf/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EC%84%B8%EB%A1%9C-V15-%ED%81%AC%EB%9D%BC%ED%94%84%ED%8A%B8-%EC%84%B8%EB%A1%9C-%EC%9D%B8%EC%87%84%EC%9A%A9-56x96mm.pdf" download="무료명함-세로-V15-크라프트-세로-인쇄용-56x96mm.pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-4.2-4.2M12 15l4.2-4.2M5 20h14"/></svg>인쇄용 PDF</a>
+          <button class="btn ghost pick" type="button" data-tpl="V15">이 템플릿으로 신청</button>
+        </div>
+      </div>
+    </article>
+    <article class="tpl" data-c="v" data-t="V16 아웃라인 워터마크 세로 흰 바탕에 테두리만 있는 큰 이니셜 · 아래 네이비 블록에 흰 연락처 세로">
+      <a class="shot" href="downloads/cards/preview/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EC%84%B8%EB%A1%9C-V16-%EC%95%84%EC%9B%83%EB%9D%BC%EC%9D%B8-%EC%9B%8C%ED%84%B0%EB%A7%88%ED%81%AC-%EC%84%B8%EB%A1%9C-%EB%AF%B8%EB%A6%AC%EB%B3%B4%EA%B8%B0.jpg" target="_blank" rel="noopener" aria-label="V16 아웃라인 워터마크 세로 앞·뒤 미리보기 크게 보기">
+        <img src="downloads/cards/thumb/V16.webp" width="560" height="560" loading="lazy" decoding="async" alt="V16 아웃라인 워터마크 세로 — 앞면·뒷면 미리보기">
+        <span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6"/></svg>크게 보기</span>
+      </a>
+      <div class="body">
+        <div class="row1"><span class="code">V16</span><span class="kind">세로 · 50×90 mm</span></div>
+        <h3>아웃라인 워터마크 세로</h3>
+        <p>흰 바탕에 테두리만 있는 큰 이니셜 · 아래 네이비 블록에 흰 연락처</p>
+        <div class="acts">
+          <a class="btn pdf" href="downloads/cards/pdf/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EC%84%B8%EB%A1%9C-V16-%EC%95%84%EC%9B%83%EB%9D%BC%EC%9D%B8-%EC%9B%8C%ED%84%B0%EB%A7%88%ED%81%AC-%EC%84%B8%EB%A1%9C-%EC%9D%B8%EC%87%84%EC%9A%A9-56x96mm.pdf" download="무료명함-세로-V16-아웃라인-워터마크-세로-인쇄용-56x96mm.pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-4.2-4.2M12 15l4.2-4.2M5 20h14"/></svg>인쇄용 PDF</a>
+          <button class="btn ghost pick" type="button" data-tpl="V16">이 템플릿으로 신청</button>
+        </div>
+      </div>
+    </article>
+    <article class="tpl" data-c="v" data-t="V17 블루프린트 세로 네이비 도면 격자 · 세로 치수선과 기술 라벨, 표로 정리한 예배 시간 세로">
+      <a class="shot" href="downloads/cards/preview/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EC%84%B8%EB%A1%9C-V17-%EB%B8%94%EB%A3%A8%ED%94%84%EB%A6%B0%ED%8A%B8-%EC%84%B8%EB%A1%9C-%EB%AF%B8%EB%A6%AC%EB%B3%B4%EA%B8%B0.jpg" target="_blank" rel="noopener" aria-label="V17 블루프린트 세로 앞·뒤 미리보기 크게 보기">
+        <img src="downloads/cards/thumb/V17.webp" width="560" height="560" loading="lazy" decoding="async" alt="V17 블루프린트 세로 — 앞면·뒷면 미리보기">
+        <span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6"/></svg>크게 보기</span>
+      </a>
+      <div class="body">
+        <div class="row1"><span class="code">V17</span><span class="kind">세로 · 50×90 mm</span></div>
+        <h3>블루프린트 세로</h3>
+        <p>네이비 도면 격자 · 세로 치수선과 기술 라벨, 표로 정리한 예배 시간</p>
+        <div class="acts">
+          <a class="btn pdf" href="downloads/cards/pdf/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EC%84%B8%EB%A1%9C-V17-%EB%B8%94%EB%A3%A8%ED%94%84%EB%A6%B0%ED%8A%B8-%EC%84%B8%EB%A1%9C-%EC%9D%B8%EC%87%84%EC%9A%A9-56x96mm.pdf" download="무료명함-세로-V17-블루프린트-세로-인쇄용-56x96mm.pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-4.2-4.2M12 15l4.2-4.2M5 20h14"/></svg>인쇄용 PDF</a>
+          <button class="btn ghost pick" type="button" data-tpl="V17">이 템플릿으로 신청</button>
+        </div>
+      </div>
+    </article>
+    <article class="tpl" data-c="v" data-t="V18 파스텔 블록 세로 위쪽 로즈 블록에 흰 이름 · 머스터드 띠 · 아래 크림 면에 정보, 뒷면은 로즈 띠에 흰 글씨 세로">
+      <a class="shot" href="downloads/cards/preview/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EC%84%B8%EB%A1%9C-V18-%ED%8C%8C%EC%8A%A4%ED%85%94-%EB%B8%94%EB%A1%9D-%EC%84%B8%EB%A1%9C-%EB%AF%B8%EB%A6%AC%EB%B3%B4%EA%B8%B0.jpg" target="_blank" rel="noopener" aria-label="V18 파스텔 블록 세로 앞·뒤 미리보기 크게 보기">
+        <img src="downloads/cards/thumb/V18.webp" width="560" height="560" loading="lazy" decoding="async" alt="V18 파스텔 블록 세로 — 앞면·뒷면 미리보기">
+        <span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6"/></svg>크게 보기</span>
+      </a>
+      <div class="body">
+        <div class="row1"><span class="code">V18</span><span class="kind">세로 · 50×90 mm</span></div>
+        <h3>파스텔 블록 세로</h3>
+        <p>위쪽 로즈 블록에 흰 이름 · 머스터드 띠 · 아래 크림 면에 정보, 뒷면은 로즈 띠에 흰 글씨</p>
+        <div class="acts">
+          <a class="btn pdf" href="downloads/cards/pdf/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EC%84%B8%EB%A1%9C-V18-%ED%8C%8C%EC%8A%A4%ED%85%94-%EB%B8%94%EB%A1%9D-%EC%84%B8%EB%A1%9C-%EC%9D%B8%EC%87%84%EC%9A%A9-56x96mm.pdf" download="무료명함-세로-V18-파스텔-블록-세로-인쇄용-56x96mm.pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-4.2-4.2M12 15l4.2-4.2M5 20h14"/></svg>인쇄용 PDF</a>
+          <button class="btn ghost pick" type="button" data-tpl="V18">이 템플릿으로 신청</button>
+        </div>
+      </div>
+    </article>
+    <article class="tpl" data-c="v" data-t="V19 빛 광선 세로 크림 바탕 · 위에서 아래로 퍼지는 골드 빛살, 가운데 명조 이름 세로">
+      <a class="shot" href="downloads/cards/preview/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EC%84%B8%EB%A1%9C-V19-%EB%B9%9B-%EA%B4%91%EC%84%A0-%EC%84%B8%EB%A1%9C-%EB%AF%B8%EB%A6%AC%EB%B3%B4%EA%B8%B0.jpg" target="_blank" rel="noopener" aria-label="V19 빛 광선 세로 앞·뒤 미리보기 크게 보기">
+        <img src="downloads/cards/thumb/V19.webp" width="560" height="560" loading="lazy" decoding="async" alt="V19 빛 광선 세로 — 앞면·뒷면 미리보기">
+        <span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6"/></svg>크게 보기</span>
+      </a>
+      <div class="body">
+        <div class="row1"><span class="code">V19</span><span class="kind">세로 · 50×90 mm</span></div>
+        <h3>빛 광선 세로</h3>
+        <p>크림 바탕 · 위에서 아래로 퍼지는 골드 빛살, 가운데 명조 이름</p>
+        <div class="acts">
+          <a class="btn pdf" href="downloads/cards/pdf/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EC%84%B8%EB%A1%9C-V19-%EB%B9%9B-%EA%B4%91%EC%84%A0-%EC%84%B8%EB%A1%9C-%EC%9D%B8%EC%87%84%EC%9A%A9-56x96mm.pdf" download="무료명함-세로-V19-빛-광선-세로-인쇄용-56x96mm.pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-4.2-4.2M12 15l4.2-4.2M5 20h14"/></svg>인쇄용 PDF</a>
+          <button class="btn ghost pick" type="button" data-tpl="V19">이 템플릿으로 신청</button>
+        </div>
+      </div>
+    </article>
+    <article class="tpl" data-c="v" data-t="V20 명조 고전 세로 흰 바탕 · 한글 세로 명조 이름과 네이비 인장, 괘선 아래 연락처 세로">
+      <a class="shot" href="downloads/cards/preview/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EC%84%B8%EB%A1%9C-V20-%EB%AA%85%EC%A1%B0-%EA%B3%A0%EC%A0%84-%EC%84%B8%EB%A1%9C-%EB%AF%B8%EB%A6%AC%EB%B3%B4%EA%B8%B0.jpg" target="_blank" rel="noopener" aria-label="V20 명조 고전 세로 앞·뒤 미리보기 크게 보기">
+        <img src="downloads/cards/thumb/V20.webp" width="560" height="560" loading="lazy" decoding="async" alt="V20 명조 고전 세로 — 앞면·뒷면 미리보기">
+        <span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6"/></svg>크게 보기</span>
+      </a>
+      <div class="body">
+        <div class="row1"><span class="code">V20</span><span class="kind">세로 · 50×90 mm</span></div>
+        <h3>명조 고전 세로</h3>
+        <p>흰 바탕 · 한글 세로 명조 이름과 네이비 인장, 괘선 아래 연락처</p>
+        <div class="acts">
+          <a class="btn pdf" href="downloads/cards/pdf/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EC%84%B8%EB%A1%9C-V20-%EB%AA%85%EC%A1%B0-%EA%B3%A0%EC%A0%84-%EC%84%B8%EB%A1%9C-%EC%9D%B8%EC%87%84%EC%9A%A9-56x96mm.pdf" download="무료명함-세로-V20-명조-고전-세로-인쇄용-56x96mm.pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-4.2-4.2M12 15l4.2-4.2M5 20h14"/></svg>인쇄용 PDF</a>
+          <button class="btn ghost pick" type="button" data-tpl="V20">이 템플릿으로 신청</button>
+        </div>
+      </div>
+    </article>
+    <article class="tpl" data-c="v" data-t="V21 산 실루엣 세로 새벽 여명 그라디언트 · 아래 겹겹 산 능선 위 진한 연락처 세로">
+      <a class="shot" href="downloads/cards/preview/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EC%84%B8%EB%A1%9C-V21-%EC%82%B0-%EC%8B%A4%EB%A3%A8%EC%97%A3-%EC%84%B8%EB%A1%9C-%EB%AF%B8%EB%A6%AC%EB%B3%B4%EA%B8%B0.jpg" target="_blank" rel="noopener" aria-label="V21 산 실루엣 세로 앞·뒤 미리보기 크게 보기">
+        <img src="downloads/cards/thumb/V21.webp" width="560" height="560" loading="lazy" decoding="async" alt="V21 산 실루엣 세로 — 앞면·뒷면 미리보기">
+        <span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6"/></svg>크게 보기</span>
+      </a>
+      <div class="body">
+        <div class="row1"><span class="code">V21</span><span class="kind">세로 · 50×90 mm</span></div>
+        <h3>산 실루엣 세로</h3>
+        <p>새벽 여명 그라디언트 · 아래 겹겹 산 능선 위 진한 연락처</p>
+        <div class="acts">
+          <a class="btn pdf" href="downloads/cards/pdf/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EC%84%B8%EB%A1%9C-V21-%EC%82%B0-%EC%8B%A4%EB%A3%A8%EC%97%A3-%EC%84%B8%EB%A1%9C-%EC%9D%B8%EC%87%84%EC%9A%A9-56x96mm.pdf" download="무료명함-세로-V21-산-실루엣-세로-인쇄용-56x96mm.pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-4.2-4.2M12 15l4.2-4.2M5 20h14"/></svg>인쇄용 PDF</a>
+          <button class="btn ghost pick" type="button" data-tpl="V21">이 템플릿으로 신청</button>
+        </div>
+      </div>
+    </article>
+    <article class="tpl" data-c="v" data-t="V22 도트 그리드 노트 세로 도트 모눈 바탕 · 바탕체 이름과 손그림 밑줄, QR·체크리스트 세로">
+      <a class="shot" href="downloads/cards/preview/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EC%84%B8%EB%A1%9C-V22-%EB%8F%84%ED%8A%B8-%EA%B7%B8%EB%A6%AC%EB%93%9C-%EB%85%B8%ED%8A%B8-%EC%84%B8%EB%A1%9C-%EB%AF%B8%EB%A6%AC%EB%B3%B4%EA%B8%B0.jpg" target="_blank" rel="noopener" aria-label="V22 도트 그리드 노트 세로 앞·뒤 미리보기 크게 보기">
+        <img src="downloads/cards/thumb/V22.webp" width="560" height="560" loading="lazy" decoding="async" alt="V22 도트 그리드 노트 세로 — 앞면·뒷면 미리보기">
+        <span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6"/></svg>크게 보기</span>
+      </a>
+      <div class="body">
+        <div class="row1"><span class="code">V22</span><span class="kind">세로 · 50×90 mm</span></div>
+        <h3>도트 그리드 노트 세로</h3>
+        <p>도트 모눈 바탕 · 바탕체 이름과 손그림 밑줄, QR·체크리스트</p>
+        <div class="acts">
+          <a class="btn pdf" href="downloads/cards/pdf/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EC%84%B8%EB%A1%9C-V22-%EB%8F%84%ED%8A%B8-%EA%B7%B8%EB%A6%AC%EB%93%9C-%EB%85%B8%ED%8A%B8-%EC%84%B8%EB%A1%9C-%EC%9D%B8%EC%87%84%EC%9A%A9-56x96mm.pdf" download="무료명함-세로-V22-도트-그리드-노트-세로-인쇄용-56x96mm.pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-4.2-4.2M12 15l4.2-4.2M5 20h14"/></svg>인쇄용 PDF</a>
+          <button class="btn ghost pick" type="button" data-tpl="V22">이 템플릿으로 신청</button>
+        </div>
+      </div>
+    </article>
+    <article class="tpl" data-c="v" data-t="V23 버건디 밴드 세로 위쪽 버건디 밴드에 흰 이름 · 아래 크림 면에 구절과 연락처 세로">
+      <a class="shot" href="downloads/cards/preview/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EC%84%B8%EB%A1%9C-V23-%EB%B2%84%EA%B1%B4%EB%94%94-%EB%B0%B4%EB%93%9C-%EC%84%B8%EB%A1%9C-%EB%AF%B8%EB%A6%AC%EB%B3%B4%EA%B8%B0.jpg" target="_blank" rel="noopener" aria-label="V23 버건디 밴드 세로 앞·뒤 미리보기 크게 보기">
+        <img src="downloads/cards/thumb/V23.webp" width="560" height="560" loading="lazy" decoding="async" alt="V23 버건디 밴드 세로 — 앞면·뒷면 미리보기">
+        <span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6"/></svg>크게 보기</span>
+      </a>
+      <div class="body">
+        <div class="row1"><span class="code">V23</span><span class="kind">세로 · 50×90 mm</span></div>
+        <h3>버건디 밴드 세로</h3>
+        <p>위쪽 버건디 밴드에 흰 이름 · 아래 크림 면에 구절과 연락처</p>
+        <div class="acts">
+          <a class="btn pdf" href="downloads/cards/pdf/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EC%84%B8%EB%A1%9C-V23-%EB%B2%84%EA%B1%B4%EB%94%94-%EB%B0%B4%EB%93%9C-%EC%84%B8%EB%A1%9C-%EC%9D%B8%EC%87%84%EC%9A%A9-56x96mm.pdf" download="무료명함-세로-V23-버건디-밴드-세로-인쇄용-56x96mm.pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-4.2-4.2M12 15l4.2-4.2M5 20h14"/></svg>인쇄용 PDF</a>
+          <button class="btn ghost pick" type="button" data-tpl="V23">이 템플릿으로 신청</button>
+        </div>
+      </div>
+    </article>
+    <article class="tpl" data-c="v" data-t="V24 모던 도트 세로 오프화이트 바탕 · 모서리를 문 테라코타 원과 굵은 산세리프 이름 세로">
+      <a class="shot" href="downloads/cards/preview/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EC%84%B8%EB%A1%9C-V24-%EB%AA%A8%EB%8D%98-%EB%8F%84%ED%8A%B8-%EC%84%B8%EB%A1%9C-%EB%AF%B8%EB%A6%AC%EB%B3%B4%EA%B8%B0.jpg" target="_blank" rel="noopener" aria-label="V24 모던 도트 세로 앞·뒤 미리보기 크게 보기">
+        <img src="downloads/cards/thumb/V24.webp" width="560" height="560" loading="lazy" decoding="async" alt="V24 모던 도트 세로 — 앞면·뒷면 미리보기">
+        <span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6"/></svg>크게 보기</span>
+      </a>
+      <div class="body">
+        <div class="row1"><span class="code">V24</span><span class="kind">세로 · 50×90 mm</span></div>
+        <h3>모던 도트 세로</h3>
+        <p>오프화이트 바탕 · 모서리를 문 테라코타 원과 굵은 산세리프 이름</p>
+        <div class="acts">
+          <a class="btn pdf" href="downloads/cards/pdf/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EC%84%B8%EB%A1%9C-V24-%EB%AA%A8%EB%8D%98-%EB%8F%84%ED%8A%B8-%EC%84%B8%EB%A1%9C-%EC%9D%B8%EC%87%84%EC%9A%A9-56x96mm.pdf" download="무료명함-세로-V24-모던-도트-세로-인쇄용-56x96mm.pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-4.2-4.2M12 15l4.2-4.2M5 20h14"/></svg>인쇄용 PDF</a>
+          <button class="btn ghost pick" type="button" data-tpl="V24">이 템플릿으로 신청</button>
+        </div>
+      </div>
+    </article>
+    <article class="tpl" data-c="v" data-t="V25 대각 세로 위쪽 먹빛 대각 블록에 흰 이름 · 골드 사선 · 아래 크림 면에 예배 시간 세로">
+      <a class="shot" href="downloads/cards/preview/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EC%84%B8%EB%A1%9C-V25-%EB%8C%80%EA%B0%81-%EC%84%B8%EB%A1%9C-%EB%AF%B8%EB%A6%AC%EB%B3%B4%EA%B8%B0.jpg" target="_blank" rel="noopener" aria-label="V25 대각 세로 앞·뒤 미리보기 크게 보기">
+        <img src="downloads/cards/thumb/V25.webp" width="560" height="560" loading="lazy" decoding="async" alt="V25 대각 세로 — 앞면·뒷면 미리보기">
+        <span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6"/></svg>크게 보기</span>
+      </a>
+      <div class="body">
+        <div class="row1"><span class="code">V25</span><span class="kind">세로 · 50×90 mm</span></div>
+        <h3>대각 세로</h3>
+        <p>위쪽 먹빛 대각 블록에 흰 이름 · 골드 사선 · 아래 크림 면에 예배 시간</p>
+        <div class="acts">
+          <a class="btn pdf" href="downloads/cards/pdf/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EC%84%B8%EB%A1%9C-V25-%EB%8C%80%EA%B0%81-%EC%84%B8%EB%A1%9C-%EC%9D%B8%EC%87%84%EC%9A%A9-56x96mm.pdf" download="무료명함-세로-V25-대각-세로-인쇄용-56x96mm.pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-4.2-4.2M12 15l4.2-4.2M5 20h14"/></svg>인쇄용 PDF</a>
+          <button class="btn ghost pick" type="button" data-tpl="V25">이 템플릿으로 신청</button>
+        </div>
+      </div>
+    </article>
+    </div>
+  </section>
+
+  <section class="sec" data-sec="p">
+    <div class="sechead"><em>PREMIUM PAPER</em><h2>고급지 목업</h2><span>질감·금박·형압 10종 — 바탕 디자인 PDF 포함</span></div>
+    <div class="gal">
+    <article class="tpl" data-c="p" data-t="P01 블랙 무광지 + 금박 검은 무광지에 이중 금박 프레임 · 십자가와 이름을 금박으로 눌렀습니다 고급지 바탕 H02 딥네이비 × 골드">
+      <a class="shot" href="downloads/cards/premium/%EA%B3%A0%EA%B8%89%EC%A7%80-01-%EB%B8%94%EB%9E%99-%EB%AC%B4%EA%B4%91%EC%A7%80-%2B-%EA%B8%88%EB%B0%95.jpg" target="_blank" rel="noopener" aria-label="P01 블랙 무광지 + 금박 목업 크게 보기">
+        <img src="downloads/cards/thumb/P01.webp" width="600" height="380" loading="lazy" decoding="async" alt="P01 블랙 무광지 + 금박 — 고급지 목업">
+        <span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6"/></svg>크게 보기</span>
+      </a>
+      <div class="body">
+        <div class="row1"><span class="code">P01</span><span class="kind">고급지 · 바탕 H02</span></div>
+        <h3>블랙 무광지 + 금박</h3>
+        <p>검은 무광지에 이중 금박 프레임 · 십자가와 이름을 금박으로 눌렀습니다</p>
+        <div class="acts">
+          <a class="btn pdf" href="downloads/cards/pdf/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EA%B0%80%EB%A1%9C-H02-%EB%94%A5%EB%84%A4%EC%9D%B4%EB%B9%84-%C3%97-%EA%B3%A8%EB%93%9C-%EC%9D%B8%EC%87%84%EC%9A%A9-96x56mm.pdf" download="무료명함-가로-H02-딥네이비-×-골드-인쇄용-96x56mm.pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-4.2-4.2M12 15l4.2-4.2M5 20h14"/></svg>바탕 H02 인쇄용 PDF</a>
+          <button class="btn ghost pick" type="button" data-tpl="P01">이 템플릿으로 신청</button>
+        </div>
+      </div>
+    </article>
+    <article class="tpl" data-c="p" data-t="P02 코튼 면지 + 먹 레터프레스 도톰한 면지에 검정 활자를 살짝 눌러 찍은 듯한 레터프레스 고급지 바탕 H01 에디토리얼 세리프">
+      <a class="shot" href="downloads/cards/premium/%EA%B3%A0%EA%B8%89%EC%A7%80-02-%EC%BD%94%ED%8A%BC-%EB%A9%B4%EC%A7%80-%2B-%EB%A8%B9-%EB%A0%88%ED%84%B0%ED%94%84%EB%A0%88%EC%8A%A4.jpg" target="_blank" rel="noopener" aria-label="P02 코튼 면지 + 먹 레터프레스 목업 크게 보기">
+        <img src="downloads/cards/thumb/P02.webp" width="600" height="380" loading="lazy" decoding="async" alt="P02 코튼 면지 + 먹 레터프레스 — 고급지 목업">
+        <span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6"/></svg>크게 보기</span>
+      </a>
+      <div class="body">
+        <div class="row1"><span class="code">P02</span><span class="kind">고급지 · 바탕 H01</span></div>
+        <h3>코튼 면지 + 먹 레터프레스</h3>
+        <p>도톰한 면지에 검정 활자를 살짝 눌러 찍은 듯한 레터프레스</p>
+        <div class="acts">
+          <a class="btn pdf" href="downloads/cards/pdf/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EA%B0%80%EB%A1%9C-H01-%EC%97%90%EB%94%94%ED%86%A0%EB%A6%AC%EC%96%BC-%EC%84%B8%EB%A6%AC%ED%94%84-%EC%9D%B8%EC%87%84%EC%9A%A9-96x56mm.pdf" download="무료명함-가로-H01-에디토리얼-세리프-인쇄용-96x56mm.pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-4.2-4.2M12 15l4.2-4.2M5 20h14"/></svg>바탕 H01 인쇄용 PDF</a>
+          <button class="btn ghost pick" type="button" data-tpl="P02">이 템플릿으로 신청</button>
+        </div>
+      </div>
+    </article>
+    <article class="tpl" data-c="p" data-t="P03 크림 고급지 + 딥네이비 인쇄 미색 고급지에 딥네이비 잉크 한 가지로만 · 이중 테두리와 햄릿 명조 고급지 바탕 H07 프레임 보더">
+      <a class="shot" href="downloads/cards/premium/%EA%B3%A0%EA%B8%89%EC%A7%80-03-%ED%81%AC%EB%A6%BC-%EA%B3%A0%EA%B8%89%EC%A7%80-%2B-%EB%94%A5%EB%84%A4%EC%9D%B4%EB%B9%84-%EC%9D%B8%EC%87%84.jpg" target="_blank" rel="noopener" aria-label="P03 크림 고급지 + 딥네이비 인쇄 목업 크게 보기">
+        <img src="downloads/cards/thumb/P03.webp" width="600" height="380" loading="lazy" decoding="async" alt="P03 크림 고급지 + 딥네이비 인쇄 — 고급지 목업">
+        <span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6"/></svg>크게 보기</span>
+      </a>
+      <div class="body">
+        <div class="row1"><span class="code">P03</span><span class="kind">고급지 · 바탕 H07</span></div>
+        <h3>크림 고급지 + 딥네이비 인쇄</h3>
+        <p>미색 고급지에 딥네이비 잉크 한 가지로만 · 이중 테두리와 햄릿 명조</p>
+        <div class="acts">
+          <a class="btn pdf" href="downloads/cards/pdf/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EA%B0%80%EB%A1%9C-H07-%ED%94%84%EB%A0%88%EC%9E%84-%EB%B3%B4%EB%8D%94-%EC%9D%B8%EC%87%84%EC%9A%A9-96x56mm.pdf" download="무료명함-가로-H07-프레임-보더-인쇄용-96x56mm.pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-4.2-4.2M12 15l4.2-4.2M5 20h14"/></svg>바탕 H07 인쇄용 PDF</a>
+          <button class="btn ghost pick" type="button" data-tpl="P03">이 템플릿으로 신청</button>
+        </div>
+      </div>
+    </article>
+    <article class="tpl" data-c="p" data-t="P04 샌드 고급지 + 블라인드 엠보스 잉크 없이 도톰한 샌드지에 도형과 이름만 형압(눌러 찍기)으로 고급지 바탕 H15 모래색 미니멀 센터">
+      <a class="shot" href="downloads/cards/premium/%EA%B3%A0%EA%B8%89%EC%A7%80-04-%EC%83%8C%EB%93%9C-%EA%B3%A0%EA%B8%89%EC%A7%80-%2B-%EB%B8%94%EB%9D%BC%EC%9D%B8%EB%93%9C-%EC%97%A0%EB%B3%B4%EC%8A%A4.jpg" target="_blank" rel="noopener" aria-label="P04 샌드 고급지 + 블라인드 엠보스 목업 크게 보기">
+        <img src="downloads/cards/thumb/P04.webp" width="600" height="380" loading="lazy" decoding="async" alt="P04 샌드 고급지 + 블라인드 엠보스 — 고급지 목업">
+        <span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6"/></svg>크게 보기</span>
+      </a>
+      <div class="body">
+        <div class="row1"><span class="code">P04</span><span class="kind">고급지 · 바탕 H15</span></div>
+        <h3>샌드 고급지 + 블라인드 엠보스</h3>
+        <p>잉크 없이 도톰한 샌드지에 도형과 이름만 형압(눌러 찍기)으로</p>
+        <div class="acts">
+          <a class="btn pdf" href="downloads/cards/pdf/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EA%B0%80%EB%A1%9C-H15-%EB%AA%A8%EB%9E%98%EC%83%89-%EB%AF%B8%EB%8B%88%EB%A9%80-%EC%84%BC%ED%84%B0-%EC%9D%B8%EC%87%84%EC%9A%A9-96x56mm.pdf" download="무료명함-가로-H15-모래색-미니멀-센터-인쇄용-96x56mm.pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-4.2-4.2M12 15l4.2-4.2M5 20h14"/></svg>바탕 H15 인쇄용 PDF</a>
+          <button class="btn ghost pick" type="button" data-tpl="P04">이 템플릿으로 신청</button>
+        </div>
+      </div>
+    </article>
+    <article class="tpl" data-c="p" data-t="P05 크라프트 고급지 + 활판 두툼한 크라프트지에 짙은 갈색 활자를 눌러 찍은 클래식 고급지 바탕 H13 크라프트 빈티지">
+      <a class="shot" href="downloads/cards/premium/%EA%B3%A0%EA%B8%89%EC%A7%80-05-%ED%81%AC%EB%9D%BC%ED%94%84%ED%8A%B8-%EA%B3%A0%EA%B8%89%EC%A7%80-%2B-%ED%99%9C%ED%8C%90.jpg" target="_blank" rel="noopener" aria-label="P05 크라프트 고급지 + 활판 목업 크게 보기">
+        <img src="downloads/cards/thumb/P05.webp" width="600" height="380" loading="lazy" decoding="async" alt="P05 크라프트 고급지 + 활판 — 고급지 목업">
+        <span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6"/></svg>크게 보기</span>
+      </a>
+      <div class="body">
+        <div class="row1"><span class="code">P05</span><span class="kind">고급지 · 바탕 H13</span></div>
+        <h3>크라프트 고급지 + 활판</h3>
+        <p>두툼한 크라프트지에 짙은 갈색 활자를 눌러 찍은 클래식</p>
+        <div class="acts">
+          <a class="btn pdf" href="downloads/cards/pdf/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EA%B0%80%EB%A1%9C-H13-%ED%81%AC%EB%9D%BC%ED%94%84%ED%8A%B8-%EB%B9%88%ED%8B%B0%EC%A7%80-%EC%9D%B8%EC%87%84%EC%9A%A9-96x56mm.pdf" download="무료명함-가로-H13-크라프트-빈티지-인쇄용-96x56mm.pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-4.2-4.2M12 15l4.2-4.2M5 20h14"/></svg>바탕 H13 인쇄용 PDF</a>
+          <button class="btn ghost pick" type="button" data-tpl="P05">이 템플릿으로 신청</button>
+        </div>
+      </div>
+    </article>
+    <article class="tpl" data-c="p" data-t="P06 딥 틸 리넨 + 샴페인 금박 직조 결이 살아 있는 딥 틸 리넨지에 샴페인 골드 박 고급지 바탕 V02 딥 틸 × 샴페인">
+      <a class="shot" href="downloads/cards/premium/%EA%B3%A0%EA%B8%89%EC%A7%80-06-%EB%94%A5-%ED%8B%B8-%EB%A6%AC%EB%84%A8-%2B-%EC%83%B4%ED%8E%98%EC%9D%B8-%EA%B8%88%EB%B0%95.jpg" target="_blank" rel="noopener" aria-label="P06 딥 틸 리넨 + 샴페인 금박 목업 크게 보기">
+        <img src="downloads/cards/thumb/P06.webp" width="600" height="644" loading="lazy" decoding="async" alt="P06 딥 틸 리넨 + 샴페인 금박 — 고급지 목업">
+        <span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6"/></svg>크게 보기</span>
+      </a>
+      <div class="body">
+        <div class="row1"><span class="code">P06</span><span class="kind">고급지 · 바탕 V02</span></div>
+        <h3>딥 틸 리넨 + 샴페인 금박</h3>
+        <p>직조 결이 살아 있는 딥 틸 리넨지에 샴페인 골드 박</p>
+        <div class="acts">
+          <a class="btn pdf" href="downloads/cards/pdf/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EC%84%B8%EB%A1%9C-V02-%EB%94%A5-%ED%8B%B8-%C3%97-%EC%83%B4%ED%8E%98%EC%9D%B8-%EC%9D%B8%EC%87%84%EC%9A%A9-56x96mm.pdf" download="무료명함-세로-V02-딥-틸-×-샴페인-인쇄용-56x96mm.pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-4.2-4.2M12 15l4.2-4.2M5 20h14"/></svg>바탕 V02 인쇄용 PDF</a>
+          <button class="btn ghost pick" type="button" data-tpl="P06">이 템플릿으로 신청</button>
+        </div>
+      </div>
+    </article>
+    <article class="tpl" data-c="p" data-t="P07 슬레이트 그레이 + 화이트 인쇄 짙은 회색 슬레이트지에 화이트 잉크 한 판 · 가는 이중 테두리 고급지 바탕 V13 프레임 세로">
+      <a class="shot" href="downloads/cards/premium/%EA%B3%A0%EA%B8%89%EC%A7%80-07-%EC%8A%AC%EB%A0%88%EC%9D%B4%ED%8A%B8-%EA%B7%B8%EB%A0%88%EC%9D%B4-%2B-%ED%99%94%EC%9D%B4%ED%8A%B8-%EC%9D%B8%EC%87%84.jpg" target="_blank" rel="noopener" aria-label="P07 슬레이트 그레이 + 화이트 인쇄 목업 크게 보기">
+        <img src="downloads/cards/thumb/P07.webp" width="600" height="644" loading="lazy" decoding="async" alt="P07 슬레이트 그레이 + 화이트 인쇄 — 고급지 목업">
+        <span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6"/></svg>크게 보기</span>
+      </a>
+      <div class="body">
+        <div class="row1"><span class="code">P07</span><span class="kind">고급지 · 바탕 V13</span></div>
+        <h3>슬레이트 그레이 + 화이트 인쇄</h3>
+        <p>짙은 회색 슬레이트지에 화이트 잉크 한 판 · 가는 이중 테두리</p>
+        <div class="acts">
+          <a class="btn pdf" href="downloads/cards/pdf/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EC%84%B8%EB%A1%9C-V13-%ED%94%84%EB%A0%88%EC%9E%84-%EC%84%B8%EB%A1%9C-%EC%9D%B8%EC%87%84%EC%9A%A9-56x96mm.pdf" download="무료명함-세로-V13-프레임-세로-인쇄용-56x96mm.pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-4.2-4.2M12 15l4.2-4.2M5 20h14"/></svg>바탕 V13 인쇄용 PDF</a>
+          <button class="btn ghost pick" type="button" data-tpl="P07">이 템플릿으로 신청</button>
+        </div>
+      </div>
+    </article>
+    <article class="tpl" data-c="p" data-t="P08 딥그린 코튼 + 골드 짙은 초록 면지에 골드 아치 문과 금박 이름 고급지 바탕 V04 아치 문">
+      <a class="shot" href="downloads/cards/premium/%EA%B3%A0%EA%B8%89%EC%A7%80-08-%EB%94%A5%EA%B7%B8%EB%A6%B0-%EC%BD%94%ED%8A%BC-%2B-%EA%B3%A8%EB%93%9C.jpg" target="_blank" rel="noopener" aria-label="P08 딥그린 코튼 + 골드 목업 크게 보기">
+        <img src="downloads/cards/thumb/P08.webp" width="600" height="644" loading="lazy" decoding="async" alt="P08 딥그린 코튼 + 골드 — 고급지 목업">
+        <span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6"/></svg>크게 보기</span>
+      </a>
+      <div class="body">
+        <div class="row1"><span class="code">P08</span><span class="kind">고급지 · 바탕 V04</span></div>
+        <h3>딥그린 코튼 + 골드</h3>
+        <p>짙은 초록 면지에 골드 아치 문과 금박 이름</p>
+        <div class="acts">
+          <a class="btn pdf" href="downloads/cards/pdf/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EC%84%B8%EB%A1%9C-V04-%EC%95%84%EC%B9%98-%EB%AC%B8-%EC%9D%B8%EC%87%84%EC%9A%A9-56x96mm.pdf" download="무료명함-세로-V04-아치-문-인쇄용-56x96mm.pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-4.2-4.2M12 15l4.2-4.2M5 20h14"/></svg>바탕 V04 인쇄용 PDF</a>
+          <button class="btn ghost pick" type="button" data-tpl="P08">이 템플릿으로 신청</button>
+        </div>
+      </div>
+    </article>
+    <article class="tpl" data-c="p" data-t="P09 아이보리 코튼 + 형압 이름 아이보리 면지에 이름은 형압으로, 십자가만 gold로 눌렀습니다 고급지 바탕 V03 미니멀 세로">
+      <a class="shot" href="downloads/cards/premium/%EA%B3%A0%EA%B8%89%EC%A7%80-09-%EC%95%84%EC%9D%B4%EB%B3%B4%EB%A6%AC-%EC%BD%94%ED%8A%BC-%2B-%ED%98%95%EC%95%95-%EC%9D%B4%EB%A6%84.jpg" target="_blank" rel="noopener" aria-label="P09 아이보리 코튼 + 형압 이름 목업 크게 보기">
+        <img src="downloads/cards/thumb/P09.webp" width="600" height="644" loading="lazy" decoding="async" alt="P09 아이보리 코튼 + 형압 이름 — 고급지 목업">
+        <span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6"/></svg>크게 보기</span>
+      </a>
+      <div class="body">
+        <div class="row1"><span class="code">P09</span><span class="kind">고급지 · 바탕 V03</span></div>
+        <h3>아이보리 코튼 + 형압 이름</h3>
+        <p>아이보리 면지에 이름은 형압으로, 십자가만 gold로 눌렀습니다</p>
+        <div class="acts">
+          <a class="btn pdf" href="downloads/cards/pdf/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EC%84%B8%EB%A1%9C-V03-%EB%AF%B8%EB%8B%88%EB%A9%80-%EC%84%B8%EB%A1%9C-%EC%9D%B8%EC%87%84%EC%9A%A9-56x96mm.pdf" download="무료명함-세로-V03-미니멀-세로-인쇄용-56x96mm.pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-4.2-4.2M12 15l4.2-4.2M5 20h14"/></svg>바탕 V03 인쇄용 PDF</a>
+          <button class="btn ghost pick" type="button" data-tpl="P09">이 템플릿으로 신청</button>
+        </div>
+      </div>
+    </article>
+    <article class="tpl" data-c="p" data-t="P10 네이비 리넨 + 실버 네이비 리넨지에 실버빛 세로 명조 이름과 은빛 인장 고급지 바탕 V20 명조 고전 세로">
+      <a class="shot" href="downloads/cards/premium/%EA%B3%A0%EA%B8%89%EC%A7%80-10-%EB%84%A4%EC%9D%B4%EB%B9%84-%EB%A6%AC%EB%84%A8-%2B-%EC%8B%A4%EB%B2%84.jpg" target="_blank" rel="noopener" aria-label="P10 네이비 리넨 + 실버 목업 크게 보기">
+        <img src="downloads/cards/thumb/P10.webp" width="600" height="644" loading="lazy" decoding="async" alt="P10 네이비 리넨 + 실버 — 고급지 목업">
+        <span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6"/></svg>크게 보기</span>
+      </a>
+      <div class="body">
+        <div class="row1"><span class="code">P10</span><span class="kind">고급지 · 바탕 V20</span></div>
+        <h3>네이비 리넨 + 실버</h3>
+        <p>네이비 리넨지에 실버빛 세로 명조 이름과 은빛 인장</p>
+        <div class="acts">
+          <a class="btn pdf" href="downloads/cards/pdf/%EB%AC%B4%EB%A3%8C%EB%AA%85%ED%95%A8-%EC%84%B8%EB%A1%9C-V20-%EB%AA%85%EC%A1%B0-%EA%B3%A0%EC%A0%84-%EC%84%B8%EB%A1%9C-%EC%9D%B8%EC%87%84%EC%9A%A9-56x96mm.pdf" download="무료명함-세로-V20-명조-고전-세로-인쇄용-56x96mm.pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-4.2-4.2M12 15l4.2-4.2M5 20h14"/></svg>바탕 V20 인쇄용 PDF</a>
+          <button class="btn ghost pick" type="button" data-tpl="P10">이 템플릿으로 신청</button>
+        </div>
+      </div>
+    </article>
+    </div>
+  </section>
+
+  <section class="sec" id="sheets" data-sec="s">
+    <div class="sechead"><em>PREVIEW SHEETS</em><h2>묶음 시트</h2><span>여러 종을 한 장에 모아 보기 · 6장</span></div>
+    <div class="gal sheets">
+    <a class="sheet" href="downloads/cards/sheet/%EB%AC%B6%EC%9D%8C%EC%8B%9C%ED%8A%B8-%EA%B0%80%EB%A1%9C-01_H01-H10.jpg" target="_blank" rel="noopener" aria-label="가로 01 · H01–H10 묶음 시트 크게 보기">
+      <img src="downloads/cards/thumb/sheet-h01.webp" width="700" height="614" loading="lazy" decoding="async" alt="가로 01 · H01–H10 묶음 시트">
+      <span><b>가로 01 · H01–H10</b><i><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6"/></svg>크게 보기</i></span>
+    </a>
+    <a class="sheet" href="downloads/cards/sheet/%EB%AC%B6%EC%9D%8C%EC%8B%9C%ED%8A%B8-%EA%B0%80%EB%A1%9C-02_H11-H20.jpg" target="_blank" rel="noopener" aria-label="가로 02 · H11–H20 묶음 시트 크게 보기">
+      <img src="downloads/cards/thumb/sheet-h02.webp" width="700" height="614" loading="lazy" decoding="async" alt="가로 02 · H11–H20 묶음 시트">
+      <span><b>가로 02 · H11–H20</b><i><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6"/></svg>크게 보기</i></span>
+    </a>
+    <a class="sheet" href="downloads/cards/sheet/%EB%AC%B6%EC%9D%8C%EC%8B%9C%ED%8A%B8-%EA%B0%80%EB%A1%9C-03_H21-H25.jpg" target="_blank" rel="noopener" aria-label="가로 03 · H21–H25 묶음 시트 크게 보기">
+      <img src="downloads/cards/thumb/sheet-h03.webp" width="700" height="393" loading="lazy" decoding="async" alt="가로 03 · H21–H25 묶음 시트">
+      <span><b>가로 03 · H21–H25</b><i><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6"/></svg>크게 보기</i></span>
+    </a>
+    <a class="sheet" href="downloads/cards/sheet/%EB%AC%B6%EC%9D%8C%EC%8B%9C%ED%8A%B8-%EC%84%B8%EB%A1%9C-01_V01-V10.jpg" target="_blank" rel="noopener" aria-label="세로 01 · V01–V10 묶음 시트 크게 보기">
+      <img src="downloads/cards/thumb/sheet-v01.webp" width="700" height="1636" loading="lazy" decoding="async" alt="세로 01 · V01–V10 묶음 시트">
+      <span><b>세로 01 · V01–V10</b><i><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6"/></svg>크게 보기</i></span>
+    </a>
+    <a class="sheet" href="downloads/cards/sheet/%EB%AC%B6%EC%9D%8C%EC%8B%9C%ED%8A%B8-%EC%84%B8%EB%A1%9C-02_V11-V20.jpg" target="_blank" rel="noopener" aria-label="세로 02 · V11–V20 묶음 시트 크게 보기">
+      <img src="downloads/cards/thumb/sheet-v02.webp" width="700" height="1636" loading="lazy" decoding="async" alt="세로 02 · V11–V20 묶음 시트">
+      <span><b>세로 02 · V11–V20</b><i><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6"/></svg>크게 보기</i></span>
+    </a>
+    <a class="sheet" href="downloads/cards/sheet/%EB%AC%B6%EC%9D%8C%EC%8B%9C%ED%8A%B8-%EC%84%B8%EB%A1%9C-03_V21-V25.jpg" target="_blank" rel="noopener" aria-label="세로 03 · V21–V25 묶음 시트 크게 보기">
+      <img src="downloads/cards/thumb/sheet-v03.webp" width="700" height="1010" loading="lazy" decoding="async" alt="세로 03 · V21–V25 묶음 시트">
+      <span><b>세로 03 · V21–V25</b><i><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6"/></svg>크게 보기</i></span>
+    </a>
+    </div>
+  </section>
+
+  <div class="empty" id="empty" hidden><b>찾는 템플릿이 없습니다</b><span>다른 번호나 스타일 이름으로 찾아보세요. 예: H01, 세리프, 금박</span><button type="button" id="reset">검색 조건 모두 지우기</button></div>
+
+  <div class="footline">
+    <span>엔학고레 목회지원센터 · 무료 명함 템플릿 · 가로 25 · 세로 25 · 고급지 10종</span>
+    <span><a href="ministry.html">← 목회 지원으로 돌아가기</a></span>
+  </div>
+</div>
+
+<script id="catalogData" type="application/json">{"ok": true, "currency": "KRW", "vatIncluded": true, "shipping": {"base": 3500, "freeFrom": 50000}, "cards": [{"key": "offset_snow250", "group": "옵셋 일반 명함 · 스노우 250g 양면", "paper": "스노우 250g", "spec": "90×50mm · 양면", "kind": "card", "options": [{"qty": 100, "list": 7000, "worker": 6300, "church": 4900, "per": 70, "shipping": 3500}, {"qty": 200, "list": 7800, "worker": 7020, "church": 5460, "per": 39, "shipping": 3500}, {"qty": 300, "list": 8900, "worker": 8010, "church": 6230, "per": 30, "shipping": 3500}, {"qty": 500, "list": 10800, "worker": 9720, "church": 7560, "per": 22, "shipping": 3500}, {"qty": 1000, "list": 20200, "worker": 18180, "church": 14140, "per": 20, "shipping": 3500}]}, {"key": "offset_white220", "group": "옵셋 일반 명함 · 백색모조 220g 양면", "paper": "백색모조 220g", "spec": "90×50mm · 양면", "kind": "card", "options": [{"qty": 100, "list": 8600, "worker": 7740, "church": 6020, "per": 86, "shipping": 3500}, {"qty": 200, "list": 10200, "worker": 9180, "church": 7140, "per": 51, "shipping": 3500}, {"qty": 300, "list": 16700, "worker": 15030, "church": 11690, "per": 56, "shipping": 3500}, {"qty": 500, "list": 24800, "worker": 22320, "church": 17360, "per": 50, "shipping": 3500}, {"qty": 1000, "list": 42600, "worker": 38340, "church": 29820, "per": 43, "shipping": 3500}]}, {"key": "highess_hno250", "group": "고급지 명함 · 반누보화이트 250g 양면", "paper": "반누보화이트 250g", "spec": "90×50mm · 양면", "kind": "card", "options": [{"qty": 100, "list": 25600, "worker": 23040, "church": 17920, "per": 256, "shipping": 3500}, {"qty": 200, "list": 42900, "worker": 38610, "church": 30030, "per": 215, "shipping": 3500}, {"qty": 300, "list": 60400, "worker": 54360, "church": 42280, "per": 201, "shipping": 0}, {"qty": 500, "list": 91100, "worker": 81990, "church": 63770, "per": 182, "shipping": 0}, {"qty": 1000, "list": 170600, "worker": 153540, "church": 119420, "per": 171, "shipping": 0}]}, {"key": "color_kraft240", "group": "색지 명함 · 크라프트보드 240g 양면", "paper": "크라프트보드 240g", "spec": "90×50mm · 양면", "kind": "card", "options": [{"qty": 100, "list": 32600, "worker": 29340, "church": 22820, "per": 326, "shipping": 3500}, {"qty": 200, "list": 56300, "worker": 50670, "church": 39410, "per": 282, "shipping": 0}, {"qty": 300, "list": 80300, "worker": 72270, "church": 56210, "per": 268, "shipping": 0}, {"qty": 500, "list": 122900, "worker": 110610, "church": 86030, "per": 246, "shipping": 0}, {"qty": 1000, "list": 231500, "worker": 208350, "church": 162050, "per": 232, "shipping": 0}]}, {"key": "uv_ran240", "group": "부분UV 명함 · 랑데뷰내츄럴 240g 양면", "paper": "랑데뷰내츄럴 240g", "spec": "90×50mm · 양면", "kind": "card", "options": [{"qty": 100, "list": 74100, "worker": 66690, "church": 51870, "per": 741, "shipping": 0}, {"qty": 200, "list": 125300, "worker": 112770, "church": 87710, "per": 627, "shipping": 0}, {"qty": 300, "list": 145500, "worker": 130950, "church": 101850, "per": 485, "shipping": 0}, {"qty": 500, "list": 177900, "worker": 160110, "church": 124530, "per": 356, "shipping": 0}, {"qty": 1000, "list": 270600, "worker": 243540, "church": 189420, "per": 271, "shipping": 0}]}, {"key": "foil_hno250", "group": "박/형압 명함 · 반누보화이트 250g 양면 (박 20×20mm 이하)", "paper": "반누보화이트 250g", "spec": "90×50mm · 양면 · 박/형압", "kind": "card", "options": [{"qty": 100, "list": 77900, "worker": 70110, "church": 54530, "per": 779, "shipping": 0}, {"qty": 200, "list": 121300, "worker": 109170, "church": 84910, "per": 607, "shipping": 0}, {"qty": 300, "list": 150400, "worker": 135360, "church": 105280, "per": 501, "shipping": 0}, {"qty": 500, "list": 201600, "worker": 181440, "church": 141120, "per": 403, "shipping": 0}, {"qty": 1000, "list": 338200, "worker": 304380, "church": 236740, "per": 338, "shipping": 0}]}], "bulletins": [{"key": "bulletin07", "group": "좋은교회 주보 템플릿 · 표지 07번 · 군청색 로고", "paper": "백색모조 80g", "spec": "A4 양면 · 접지 없음", "kind": "bulletin", "options": [{"qty": 2000, "list": 275000, "worker": 247500, "church": 192500, "per": 138, "shipping": 0}, {"qty": 4000, "list": 368000, "worker": 331200, "church": 257600, "per": 92, "shipping": 0}]}]}</script>
+<script>
+(function(){
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.tpl'));
+  var secs = Array.prototype.slice.call(document.querySelectorAll('.sec'));
+  var chips = document.querySelectorAll('.chip');
+  var q = document.getElementById('q');
+  var hit = document.getElementById('hit');
+  var empty = document.getElementById('empty');
+  var state = {c:'all', q:''};
+  function norm(s){ return (s||'').toLowerCase().replace(/\s+/g,''); }
+  function apply(){
+    var n = 0;
+    for (var i=0;i<cards.length;i++){
+      var el = cards[i];
+      var okC = state.c === 'all' || el.dataset.c === state.c;
+      var okQ = !state.q || norm(el.dataset.t).indexOf(state.q) !== -1;
+      var show = okC && okQ;
+      el.style.display = show ? '' : 'none';
+      if (show) n++;
+    }
+    for (var s=0;s<secs.length;s++){
+      var sec = secs[s];
+      var cardsIn = sec.querySelectorAll('.tpl');
+      if (cardsIn.length){
+        var any = false;
+        for (var k=0;k<cardsIn.length;k++){ if (cardsIn[k].style.display !== 'none') { any = true; break; } }
+        sec.style.display = any ? '' : 'none';
+      } else {
+        sec.style.display = (state.c === 'all' && !state.q) ? '' : 'none';
+      }
+    }
+    hit.textContent = n;
+    empty.hidden = n !== 0;
+    empty.style.display = n ? 'none' : '';
+  }
+  for (var i=0;i<chips.length;i++){
+    chips[i].addEventListener('click', function(){
+      for (var j=0;j<chips.length;j++) chips[j].classList.remove('on');
+      this.classList.add('on');
+      state.c = this.dataset.c;
+      apply();
+    });
+  }
+  var t;
+  q.addEventListener('input', function(){
+    clearTimeout(t);
+    t = setTimeout(function(){ state.q = norm(q.value); apply(); }, 90);
+  });
+  document.getElementById('reset').addEventListener('click', function(){
+    q.value=''; state.q=''; state.c='all';
+    for (var j=0;j<chips.length;j++) chips[j].classList.toggle('on', chips[j].dataset.c==='all');
+    apply();
+  });
+  apply();
+})();
+</script>
+</body></html>

@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>공지사항 — 엔학고레 목회지원센터</title>
+<meta name="description" content="엔학고레 목회지원센터 0515.kr 공지사항 — 인쇄 배송비 등 안내를 전합니다.">
+<link rel="icon" href="assets/favicon.svg">
+<style>
+@font-face{font-family:P;src:url('assets/fonts/Pretendard.woff2') format('woff2');font-weight:100 900;}
+*{box-sizing:border-box;margin:0;padding:0;font-family:P,'Noto Sans KR',sans-serif;}
+[hidden]{display:none !important;}
+html{background:#0c2a5e;overflow-x:hidden;}
+body{width:1440px;margin:0 auto;min-height:1080px;color:#fff;position:relative;overflow-x:hidden;overflow-x:clip;
+  background:#164a86 url('assets/city-day.jpg') center 38%/cover no-repeat;}
+body:before{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(24,78,146,.16) 0%,rgba(14,52,108,.30) 30%,rgba(12,44,96,.62) 48%,rgba(7,24,56,.90) 100%);}
+.bgc{position:absolute;left:0;top:0;width:1440px;z-index:0;-webkit-mask-image:linear-gradient(180deg,#000 55%,rgba(0,0,0,0) 96%);mask-image:linear-gradient(180deg,#000 55%,rgba(0,0,0,0) 96%);}
+.bgc img{width:100%;display:block;}
+.wrap{position:relative;z-index:2;min-height:1080px;display:flex;flex-direction:column;padding:0 56px 46px;}
+
+.hd{position:relative;height:0;z-index:40;}
+.hd .brand{position:absolute;left:0;top:20px;display:flex;align-items:center;gap:10px;text-decoration:none;}
+.hd .brand img{height:44px;width:auto;display:block;}
+.hd nav{position:absolute;top:14px;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:20px;height:70px;padding:0 26px 0 34px;border-radius:999px;white-space:nowrap;
+  background:rgba(255,255,255,.16);backdrop-filter:blur(22px) saturate(1.6);-webkit-backdrop-filter:blur(22px) saturate(1.6);
+  border:1.5px solid rgba(255,255,255,.5);box-shadow:0 18px 40px rgba(4,20,52,.38),inset 0 1px 0 rgba(255,255,255,.55);}
+.hd nav a{font-size:16.5px;font-weight:700;letter-spacing:-.035em;color:#eaf2ff;text-decoration:none;transition:color .2s;}
+.hd nav a:hover{color:#fff;}
+.hd nav a.acct{font-size:15px;font-weight:600;color:#cfe0ff;padding-left:22px;border-left:1.5px solid rgba(255,255,255,.35);}
+
+.top{margin-top:116px;text-align:center;}
+.top em{display:inline-block;font-style:normal;font-size:12.5px;font-weight:800;letter-spacing:.18em;color:#f6e3b4;background:rgba(244,212,134,.12);border:1px solid rgba(244,212,134,.45);padding:6px 15px;border-radius:999px;}
+.top h1{font-size:56px;font-weight:800;letter-spacing:-.05em;line-height:1.08;margin-top:14px;text-shadow:0 10px 34px rgba(3,18,48,.55);}
+.top p{font-size:17px;color:rgba(224,236,255,.9);font-weight:500;margin-top:12px;}
+.backlink{display:inline-flex;align-items:center;gap:6px;margin-top:14px;font-size:13.5px;font-weight:700;color:#dbe9ff;text-decoration:none;background:rgba(255,255,255,.10);border:1.5px solid rgba(255,255,255,.32);padding:7px 14px;border-radius:999px;transition:background .2s,color .2s,border-color .2s;}
+.backlink:hover{background:#fff;color:#12377e;border-color:#fff;}
+
+.nlist{margin-top:26px;display:flex;flex-direction:column;gap:14px;}
+.nitem{padding:22px 26px;border-radius:22px;background:rgba(255,255,255,.10);border:1.5px solid rgba(255,255,255,.28);
+  box-shadow:0 16px 34px rgba(4,18,44,.28),inset 0 1px 0 rgba(255,255,255,.3);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);}
+.nhead{display:flex;align-items:center;gap:10px;flex-wrap:wrap;}
+.pin{font-size:11px;font-weight:800;letter-spacing:.1em;color:#132a56;background:linear-gradient(172deg,#fff3cf,#f4d486);padding:4px 10px;border-radius:999px;}
+.nhead h2{font-size:22px;font-weight:800;letter-spacing:-.035em;color:#fff;}
+.nhead time{margin-left:auto;font-size:12.5px;font-weight:600;color:rgba(219,233,255,.62);font-variant-numeric:tabular-nums;}
+.nbody{margin-top:12px;font-size:15px;line-height:1.75;color:rgba(232,241,255,.9);font-weight:500;white-space:pre-line;}
+.nstate{padding:40px 20px;text-align:center;border-radius:20px;border:1.5px dashed rgba(255,255,255,.3);background:rgba(255,255,255,.06);font-size:14.5px;color:rgba(224,236,255,.8);font-weight:600;}
+
+.footline{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-top:36px;padding-top:20px;border-top:1px solid rgba(255,255,255,.18);font-size:12.5px;color:rgba(213,228,255,.68);}
+.footline a{color:#f6e3b4;font-weight:700;text-decoration:none;}
+.footline a:hover{color:#fff;}
+
+@media (max-width:760px){
+  html{zoom:1 !important;}
+  body{width:100%;min-height:100vh;background:#164a86 linear-gradient(180deg,#164a86 0%,#0f3874 40%,#0a2454 78%,#071a3c 100%);overflow-x:hidden;}
+  body:before{display:none;}
+  .bgc{display:none;}
+  .wrap{padding:0 16px 28px;min-height:100vh;}
+  .hd{height:auto;width:100%;min-width:0;}
+  .hd .brand{position:static;padding-top:16px;}
+  .hd .brand img{height:34px;}
+  .hd nav{position:static;transform:none;margin-top:12px;height:auto;width:100%;max-width:100%;min-width:0;padding:8px 10px;gap:2px 14px;overflow-x:auto;border-radius:18px;justify-content:flex-start;-webkit-overflow-scrolling:touch;scrollbar-width:none;}
+  .hd nav::-webkit-scrollbar{display:none;}
+  .hd nav a{font-size:13.5px;padding:6px 2px;white-space:nowrap;}
+  .hd nav a.acct{padding-left:13px;border-left-width:1px;font-size:12.5px;}
+  .top{margin-top:22px;}
+  .top h1{font-size:34px;margin-top:10px;}
+  .top p{font-size:13.5px;}
+  .nitem{padding:16px 15px;border-radius:16px;}
+  .nhead h2{font-size:18px;}
+  .nbody{font-size:13.5px;}
+  .footline{flex-direction:column;align-items:flex-start;gap:5px;font-size:11.5px;}
+}
+</style><script src="fit.js" defer></script>
+<script src="assets/js/member.js?v=20261231a" defer></script>
+</head>
+<body>
+<div class="bgc"><img src="assets/hero-church.png" alt=""></div>
+<div class="wrap">
+  <header class="hd">
+    <a class="brand" href="index.html"><img src="assets/enhagore-logo-white.svg" alt="엔학고레 목회지원센터"></a>
+    <nav><a href="about.html">엔학고레 소개</a><a href="share.html">무료 지원</a><a href="ministry.html">목회 지원</a><a href="news.html">소식</a><a href="gathering.html">정기 모임</a><a href="lecture.html">AI 강의</a><a href="#">동역 신청</a><a href="board.html">동역자 게시판</a><a class="acct" href="account.html">회원가입 · 로그인</a></nav>
+  </header>
+
+  <div class="top">
+    <em>NOTICE · 공지사항</em>
+    <h1>공지사항</h1>
+    <p>엔학고레 목회지원센터의 안내를 전합니다.</p>
+    <a class="backlink" href="index.html">← 처음으로</a>
+  </div>
+
+  <section class="nlist" id="nlist" aria-label="공지 목록">
+    <p class="nstate">불러오는 중…</p>
+  </section>
+
+  <div class="footline">
+    <span>엔학고레 목회지원센터 · 사업자등록번호 842-05-03541 · 02-429-1318 · 서울특별시 광진구 구의강변로3가길 33, 2층</span>
+    <span><a href="cards.html">무료 명함 템플릿 · 주문</a> · <a href="terms.html">이용약관</a> · <a href="privacy.html">개인정보 처리방침</a></span>
+  </div>
+</div>
+<script>
+(function () {
+  var box = document.getElementById('nlist');
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+  function dateText(iso) { if (!iso) return ''; var d = new Date(iso); if (isNaN(d.getTime())) return String(iso).slice(0, 10); return d.getFullYear() + '.' + String(d.getMonth() + 1).padStart(2, '0') + '.' + String(d.getDate()).padStart(2, '0'); }
+  fetch('/api/notices', { credentials: 'same-origin' }).then(function (r) { return r.json(); }).then(function (d) {
+    var list = (d && d.notices) || [];
+    if (!list.length) { box.innerHTML = '<p class="nstate">등록된 공지사항이 없습니다.</p>'; return; }
+    var h = '';
+    for (var i = 0; i < list.length; i++) {
+      var n = list[i];
+      h += '<article class="nitem"><div class="nhead">' + (n.pinned ? '<span class="pin">공지</span>' : '') +
+        '<h2>' + esc(n.title) + '</h2><time>' + esc(dateText(n.created_at)) + '</time></div>' +
+        '<div class="nbody">' + esc(n.body) + '</div></article>';
+    }
+    box.innerHTML = h;
+  }).catch(function () {
+    box.innerHTML = '<p class="nstate">공지사항을 불러오지 못했습니다. 잠시 뒤 다시 열어 주세요.</p>';
+  });
+})();
+</script>
+</body></html>
