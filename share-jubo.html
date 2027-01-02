@@ -2,7 +2,7 @@
 <html lang="ko"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>무료 주보 디자인 — 엔학고레 목회지원센터</title>
-<meta name="description" content="엔학고레가 만든 무료 주보 템플릿. A4 3단·2단 주보 표지 40종과 내지 30종, 빈 바탕 300dpi JPG 140장을 값없이 내려받아 교회 주보로 쓰세요.">
+<meta name="description" content="엔학고레가 만든 무료 주보 템플릿. A4 3단·2단 주보 표지 40종과 내지 30종, 그리고 글로벌비전교회 판형 특수 420×220mm 주보 6색(예시·빈칸) — 300dpi JPG 164장을 값없이 내려받아 교회 주보로 쓰세요.">
 <link rel="icon" href="assets/favicon.svg">
 <style>
 @font-face{font-family:P;src:url('assets/fonts/Pretendard.woff2') format('woff2');font-weight:100 900;}
@@ -78,6 +78,9 @@ body:after{content:'';position:absolute;right:-60px;top:-80px;width:900px;height
   display:flex;flex-direction:column;gap:8px;font-size:13.5px;font-weight:600;color:rgba(224,236,255,.86);line-height:1.55;letter-spacing:-.01em;}
 .specrow{display:flex;gap:14px;}
 .specrow b{flex:none;width:108px;color:#f6e3b4;font-weight:800;}
+.specrow.ours{padding-top:10px;border-top:1px dashed rgba(255,255,255,.26);}
+.specrow.ours .sz{width:auto;color:#fff;font-size:15px;font-weight:900;background:rgba(244,212,134,.20);border:1.5px solid rgba(244,212,134,.55);border-radius:9px;padding:1px 8px;margin-right:4px;}
+.specrow.ours a{color:#f6e3b4;font-weight:800;}
 
 /* 예시 — 글로벌비전교회로 만든 주보 견본 */
 .exsec{margin-top:34px;}
@@ -120,6 +123,19 @@ body:after{content:'';position:absolute;right:-60px;top:-80px;width:900px;height
 .tpl .code{font-size:12.5px;font-weight:800;letter-spacing:.01em;color:#f6e3b4;background:rgba(244,212,134,.12);border:1px solid rgba(244,212,134,.42);padding:3px 8px;border-radius:8px;font-variant-numeric:tabular-nums;white-space:nowrap;}
 .tpl .dl{display:inline-flex;align-items:center;text-decoration:none;font-size:11.5px;font-weight:800;letter-spacing:-.015em;color:#eaf2ff;background:rgba(255,255,255,.10);border:1.5px solid rgba(255,255,255,.38);padding:5px 10px;border-radius:999px;transition:all .2s ease;white-space:nowrap;}
 .tpl:hover .dl{background:#f6d682;color:#11316c;border-color:#f6d682;}
+
+
+/* 특수 사이즈 420×220 */
+.spnote{margin-top:12px;font-size:14.5px;font-weight:600;line-height:1.62;color:rgba(224,236,255,.92);letter-spacing:-.01em;}
+.sppal{margin-top:10px;padding:11px 15px;border-radius:14px;font-size:13.5px;font-weight:600;line-height:1.6;color:#eaf2ff;background:rgba(244,212,134,.12);border:1px solid rgba(244,212,134,.42);}
+.sppal b{color:#f6e3b4;font-weight:800;}
+.subh{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-top:24px;}
+.subh em{font-style:normal;font-size:11px;font-weight:800;letter-spacing:.15em;color:#f6e3b4;background:rgba(244,212,134,.12);border:1px solid rgba(244,212,134,.45);padding:4px 10px;border-radius:999px;}
+.subh h3{font-size:20px;font-weight:800;letter-spacing:-.045em;text-shadow:0 6px 18px rgba(3,18,48,.45);}
+.subh span{font-size:12.5px;font-weight:600;color:rgba(219,233,255,.75);}
+.gal.sp2{grid-template-columns:repeat(2,1fr);}
+.spzip{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:16px;}
+.spzip .zl{margin-right:2px;}
 
 /* 인쇄 주문 안내 */
 .pricebox{margin-top:34px;padding:22px 22px 20px;border-radius:26px;background:rgba(9,30,68,.55);border:1.5px solid rgba(255,255,255,.26);box-shadow:0 22px 50px rgba(3,16,42,.4),inset 0 1px 0 rgba(255,255,255,.24);}
@@ -184,6 +200,11 @@ table.pt td.per{color:rgba(207,224,255,.6);}
   .sechead h2{font-size:21px;}
   .sechead span{font-size:11.5px;}
   .gal.cover,.gal.land{grid-template-columns:repeat(2,1fr);gap:10px;margin-top:10px;}
+  .gal.sp2{grid-template-columns:1fr;}
+  .subh{margin-top:18px;}
+  .subh h3{font-size:16px;}
+  .spnote{font-size:12.8px;}
+  .sppal{font-size:12px;padding:9px 11px;}
   .tpl{border-radius:14px;}
   .zoom{opacity:1;font-size:10px;padding:3px 7px;}
   .tpl .body{padding:8px 8px 9px;flex-wrap:wrap;}
@@ -210,18 +231,19 @@ table.pt td.per{color:rgba(207,224,255,.6);}
   <div class="top">
     <em>FREE BULLETIN · 무료 주보 템플릿</em>
     <h1>주보 디자인</h1>
-    <p>값없이 가져가세요 — A4 <b>3단·2단 주보</b> 빈 바탕 템플릿 <b>표지 40종 · 내지 30종</b>, 300dpi JPG <b>140장</b>.<br>교회 이름·로고·예배 순서는 들어 있지 않아, 각자 교회에 맞게 얹어 인쇄하시면 됩니다.</p>
+    <p>값없이 가져가세요 — A4 <b>3단·2단 주보</b> 빈 바탕 템플릿 <b>표지 40종 · 내지 30종</b>과 글로벌비전교회가 쓰는 <b>특수 420×220mm 주보 6색</b>(예시·빈칸), 300dpi JPG <b>164장</b>.<br>교회 이름·로고·예배 순서는 들어 있지 않아, 각자 교회에 맞게 얹어 인쇄하시면 됩니다.</p>
     <p class="tfree">교회에서 <b>값없이 내려받아</b> 쓰시는 주보 디자인입니다.<br>인쇄가 필요하신 분은 맨 아래 <a href="#order">주보 인쇄 주문</a>에서 지원하시면 보내 드립니다.</p>
     <a class="backlink" href="share.html">← 무료 지원으로</a>
   </div>
 
   <section class="tools" aria-label="주보 템플릿 골라 보기">
-    <div class="trow"><div class="count">보이는 템플릿 <b id="hit">140</b>장</div></div>
+    <div class="trow"><div class="count">보이는 템플릿 <b id="hit">164</b>장</div></div>
     <div class="chips" id="chipsStage" role="group" aria-label="단수">
       <span class="lbl">단수</span>
-      <button type="button" class="chip on" data-stage="all"><i class="cd" style="--c:#ffffff"></i>전체<b>140</b></button>
-      <button type="button" class="chip" data-stage="3dan"><i class="cd" style="--c:#F4D486"></i>3단 주보<b>70</b></button>
-      <button type="button" class="chip" data-stage="2dan"><i class="cd" style="--c:#7FE0C4"></i>2단 주보<b>70</b></button>
+      <button type="button" class="chip on" data-stage="all"><i class="cd" style="--c:#ffffff"></i>전체<b>164</b></button>
+      <button type="button" class="chip" data-stage="3dan"><i class="cd" style="--c:#F4D486"></i>A4 3단 주보<b>70</b></button>
+      <button type="button" class="chip" data-stage="2dan"><i class="cd" style="--c:#7FE0C4"></i>A4 2단 주보<b>70</b></button>
+      <button type="button" class="chip" data-stage="420"><i class="cd" style="--c:#C7B3FF"></i>특수 420×220<b>24</b></button>
     </div>
     <div class="chips" id="chipsKind" role="group" aria-label="종류">
       <span class="lbl">종류</span>
@@ -235,13 +257,16 @@ table.pt td.per{color:rgba(207,224,255,.6);}
     <span class="zl"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v10m0 0l-3.6-3.6M12 13l3.6-3.6M4 17v2.5A1.5 1.5 0 0 0 5.5 21h13a1.5 1.5 0 0 0 1.5-1.5V17"/></svg>한꺼번에 내려받기</span>
     <a class="zip" href="downloads/jubo/zip/3%EB%8B%A8-%EC%A3%BC%EB%B3%B4-70%EC%9E%A5.zip" download><span>3단 주보</span><b>70장</b><i>ZIP</i></a>
     <a class="zip" href="downloads/jubo/zip/2%EB%8B%A8-%EC%A3%BC%EB%B3%B4-70%EC%9E%A5.zip" download><span>2단 주보</span><b>70장</b><i>ZIP</i></a>
+    <a class="zip" href="downloads/jubo/zip/%ED%8A%B9%EC%88%98-420x220-%EC%98%88%EC%8B%9C-6%EC%83%89-12%EC%9E%A5.zip" download><span>특수 420×220 예시</span><b>12장</b><i>ZIP</i></a>
+    <a class="zip" href="downloads/jubo/zip/%ED%8A%B9%EC%88%98-420x220-%EB%B9%88%EC%B9%B8-6%EC%83%89-12%EC%9E%A5.zip" download><span>특수 420×220 빈칸</span><b>12장</b><i>ZIP</i></a>
   </div>
 
   <section class="spec" aria-label="규격과 안내">
-    <div class="specrow"><b>3단 주보</b><span>표지 A4 세로 210×297mm(가운데 99×210mm 표지 패널) · 내지 A4 가로 297×210mm 세 칸 접지</span></div>
-    <div class="specrow"><b>2단 주보</b><span>A4 가로 297×210mm 반접기 — 표지(바깥면) 40종 · 내지(안쪽면) 30종</span></div>
-    <div class="specrow"><b>파일</b><span>300dpi JPG · 표지 2480×3508px · 내지 3508×2480px · 원본 그대로 내려받기</span></div>
+    <div class="specrow"><b>A4 3단 주보</b><span>표지 A4 세로 210×297mm(가운데 99×210mm 표지 패널) · 내지 A4 가로 297×210mm 세 칸 접지</span></div>
+    <div class="specrow"><b>A4 2단 주보</b><span>A4 가로 297×210mm 반접기 — 표지(바깥면) 40종 · 내지(안쪽면) 30종</span></div>
+    <div class="specrow"><b>파일</b><span>300dpi JPG · 표지 2480×3508px · 내지 3508×2480px · 특수 420×220 4961×2598px · 원본 그대로 내려받기</span></div>
     <div class="specrow"><b>내용</b><span>배경 사진·색·문양·테두리·띠만 남긴 빈 바탕 — 교회 이름·로고·글자는 넣어 쓰시면 됩니다.</span></div>
+    <div class="specrow ours"><b>우리 교회 판형</b><span><b class="sz">420×220mm</b> 가로 한 장(앞판·뒷판) — 글로벌비전교회가 쓰는 특수 사이즈로, 위 A4 3단·2단과 판형이 다릅니다. 이 판형으로 만든 <b style="color:#fff">예시·빈칸 템플릿 6색</b>은 아래 <a href="#sp420">특수 사이즈 주보 · 420×220mm</a>에 있습니다. 다른 특수 사이즈 주보를 쓰시는 교회도 문의해 주시면 맞춰 드립니다.</span></div>
   </section>
 
   <section class="exsec" id="example" aria-label="주보 예시 — 글로벌비전교회">
@@ -417,10 +442,58 @@ table.pt td.per{color:rgba(207,224,255,.6);}
   </div>
 </section>
 
+  <section class="sec" id="sp420" data-stage="420" data-kind="special" data-count="24">
+    <div class="sechead"><em>SPECIAL 420×220</em><h2>특수 사이즈 주보 · 420×220mm</h2><span>가로 420×220mm 한 장 앞판·뒷판 · 4961×2598px · 300dpi JPG</span></div>
+    <p class="spnote">A4 3단·2단 접지 주보와 달리 <b style="color:#f6e3b4">접지 없이 가로 420×220mm 한 장</b>의 앞판·뒷판으로 된 특수 사이즈 주보입니다. 글로벌비전교회가 쓰는 주보 디자인(군청 톤)을 바탕으로, 왼쪽(알립니다·교우소식)·가운데(교회안내·담임사역·오시는 길)·오른쪽(표지 칸·말씀 띠) 앞판과, 뒷판(전도·성경공부·교회비전·절기 띠)까지 한 장을 다 채운 판으로 만들었습니다.</p>
+    <p class="sppal"><b>대표색 6종</b> — 대표색(기본 <b>군청</b>)을 바탕으로 색·사진·글자를 바꿔 쓰세요. 대표색마다 예시(앞·뒤 한 벌)와 빈 바탕(교회 이름·전도 글·내용이 없는 템플릿)이 한 벌씩 있습니다.<br>예시는 글로벌비전교회 공개 정보(교회 이름·로고·예배 시간·주소·홈페이지·대표 전화)로 채운 견본이며, <b>성도 실명 명단·개인 전화번호·헌금자 명단은 넣지 않았습니다</b>(이름 자리는 ○○○).</p>
+
+    <div class="subh"><em>EXAMPLE · 대표색 군청</em><h3>예시 — 글로벌비전교회 주보 420×220 (앞판 · 뒷판)</h3><span>앞판 = 앞면(교우소식·담임사역·표지) · 뒷판 = 뒷면(전도·성경공부·교회비전)</span></div>
+    <div class="gal sp2">
+    <article class="tpl" data-code="%EB%8C%80%ED%91%9C%EC%83%89%20%EA%B5%B0%EC%B2%AD%20%C2%B7%20%EC%95%9E%ED%8C%90big"><a class="shot" href="downloads/jubo/orig/%ED%8A%B9%EC%88%98-%EC%98%88%EC%8B%9C-%EC%95%9E-%EA%B5%B0%EC%B2%AD.jpg" target="_blank" rel="noopener" aria-label="특수 420×220 주보 예시 앞판 · 대표색 군청 원본 크게 보기"><img src="downloads/jubo/thumb/420-ex-front-navy.webp" width="700" height="367" loading="lazy" decoding="async" alt="특수 420×220 주보 예시 앞판 · 대표색 군청"><span class="zoom">크게 보기</span></a><div class="body"><span class="code">대표색 군청 · 앞판</span><a class="dl" href="downloads/jubo/orig/%ED%8A%B9%EC%88%98-%EC%98%88%EC%8B%9C-%EC%95%9E-%EA%B5%B0%EC%B2%AD.jpg" download="특수-예시-앞-군청.jpg">JPG 내려받기</a></div></article>
+    <article class="tpl" data-code="%EB%8C%80%ED%91%9C%EC%83%89%20%EA%B5%B0%EC%B2%AD%20%C2%B7%20%EB%92%B7%ED%8C%90big"><a class="shot" href="downloads/jubo/orig/%ED%8A%B9%EC%88%98-%EC%98%88%EC%8B%9C-%EB%92%A4-%EA%B5%B0%EC%B2%AD.jpg" target="_blank" rel="noopener" aria-label="특수 420×220 주보 예시 뒷판 · 대표색 군청 원본 크게 보기"><img src="downloads/jubo/thumb/420-ex-back-navy.webp" width="700" height="367" loading="lazy" decoding="async" alt="특수 420×220 주보 예시 뒷판 · 대표색 군청"><span class="zoom">크게 보기</span></a><div class="body"><span class="code">대표색 군청 · 뒷판</span><a class="dl" href="downloads/jubo/orig/%ED%8A%B9%EC%88%98-%EC%98%88%EC%8B%9C-%EB%92%A4-%EA%B5%B0%EC%B2%AD.jpg" download="특수-예시-뒤-군청.jpg">JPG 내려받기</a></div></article>
+    </div>
+
+    <div class="subh"><em>COLOR</em><h3>색 변형 예시 5색 — 같은 판, 색만 다르게</h3><span>청록 · 금갈 · 자주 · 시에나 · 올리브 · 앞·뒤 한 벌씩</span></div>
+    <div class="gal land">
+    <article class="tpl" data-code="%EC%B2%AD%EB%A1%9D%20%C2%B7%20%EC%95%9E%ED%8C%90c"><a class="shot" href="downloads/jubo/orig/%ED%8A%B9%EC%88%98-%EC%98%88%EC%8B%9C-%EC%95%9E-%EC%B2%AD%EB%A1%9D.jpg" target="_blank" rel="noopener" aria-label="특수 420×220 주보 예시 앞판 · 청록 원본 크게 보기"><img src="downloads/jubo/thumb/420-ex-front-teal.webp" width="700" height="367" loading="lazy" decoding="async" alt="특수 420×220 주보 예시 앞판 · 청록"><span class="zoom">크게 보기</span></a><div class="body"><span class="code">청록 · 앞판</span><a class="dl" href="downloads/jubo/orig/%ED%8A%B9%EC%88%98-%EC%98%88%EC%8B%9C-%EC%95%9E-%EC%B2%AD%EB%A1%9D.jpg" download="특수-예시-앞-청록.jpg">JPG 내려받기</a></div></article>
+    <article class="tpl" data-code="%EC%B2%AD%EB%A1%9D%20%C2%B7%20%EB%92%B7%ED%8C%90c"><a class="shot" href="downloads/jubo/orig/%ED%8A%B9%EC%88%98-%EC%98%88%EC%8B%9C-%EB%92%A4-%EC%B2%AD%EB%A1%9D.jpg" target="_blank" rel="noopener" aria-label="특수 420×220 주보 예시 뒷판 · 청록 원본 크게 보기"><img src="downloads/jubo/thumb/420-ex-back-teal.webp" width="700" height="367" loading="lazy" decoding="async" alt="특수 420×220 주보 예시 뒷판 · 청록"><span class="zoom">크게 보기</span></a><div class="body"><span class="code">청록 · 뒷판</span><a class="dl" href="downloads/jubo/orig/%ED%8A%B9%EC%88%98-%EC%98%88%EC%8B%9C-%EB%92%A4-%EC%B2%AD%EB%A1%9D.jpg" download="특수-예시-뒤-청록.jpg">JPG 내려받기</a></div></article>
+    <article class="tpl" data-code="%EA%B8%88%EA%B0%88%20%C2%B7%20%EC%95%9E%ED%8C%90c"><a class="shot" href="downloads/jubo/orig/%ED%8A%B9%EC%88%98-%EC%98%88%EC%8B%9C-%EC%95%9E-%EA%B8%88%EA%B0%88.jpg" target="_blank" rel="noopener" aria-label="특수 420×220 주보 예시 앞판 · 금갈 원본 크게 보기"><img src="downloads/jubo/thumb/420-ex-front-bronze.webp" width="700" height="367" loading="lazy" decoding="async" alt="특수 420×220 주보 예시 앞판 · 금갈"><span class="zoom">크게 보기</span></a><div class="body"><span class="code">금갈 · 앞판</span><a class="dl" href="downloads/jubo/orig/%ED%8A%B9%EC%88%98-%EC%98%88%EC%8B%9C-%EC%95%9E-%EA%B8%88%EA%B0%88.jpg" download="특수-예시-앞-금갈.jpg">JPG 내려받기</a></div></article>
+    <article class="tpl" data-code="%EA%B8%88%EA%B0%88%20%C2%B7%20%EB%92%B7%ED%8C%90c"><a class="shot" href="downloads/jubo/orig/%ED%8A%B9%EC%88%98-%EC%98%88%EC%8B%9C-%EB%92%A4-%EA%B8%88%EA%B0%88.jpg" target="_blank" rel="noopener" aria-label="특수 420×220 주보 예시 뒷판 · 금갈 원본 크게 보기"><img src="downloads/jubo/thumb/420-ex-back-bronze.webp" width="700" height="367" loading="lazy" decoding="async" alt="특수 420×220 주보 예시 뒷판 · 금갈"><span class="zoom">크게 보기</span></a><div class="body"><span class="code">금갈 · 뒷판</span><a class="dl" href="downloads/jubo/orig/%ED%8A%B9%EC%88%98-%EC%98%88%EC%8B%9C-%EB%92%A4-%EA%B8%88%EA%B0%88.jpg" download="특수-예시-뒤-금갈.jpg">JPG 내려받기</a></div></article>
+    <article class="tpl" data-code="%EC%9E%90%EC%A3%BC%20%C2%B7%20%EC%95%9E%ED%8C%90c"><a class="shot" href="downloads/jubo/orig/%ED%8A%B9%EC%88%98-%EC%98%88%EC%8B%9C-%EC%95%9E-%EC%9E%90%EC%A3%BC.jpg" target="_blank" rel="noopener" aria-label="특수 420×220 주보 예시 앞판 · 자주 원본 크게 보기"><img src="downloads/jubo/thumb/420-ex-front-plum.webp" width="700" height="367" loading="lazy" decoding="async" alt="특수 420×220 주보 예시 앞판 · 자주"><span class="zoom">크게 보기</span></a><div class="body"><span class="code">자주 · 앞판</span><a class="dl" href="downloads/jubo/orig/%ED%8A%B9%EC%88%98-%EC%98%88%EC%8B%9C-%EC%95%9E-%EC%9E%90%EC%A3%BC.jpg" download="특수-예시-앞-자주.jpg">JPG 내려받기</a></div></article>
+    <article class="tpl" data-code="%EC%9E%90%EC%A3%BC%20%C2%B7%20%EB%92%B7%ED%8C%90c"><a class="shot" href="downloads/jubo/orig/%ED%8A%B9%EC%88%98-%EC%98%88%EC%8B%9C-%EB%92%A4-%EC%9E%90%EC%A3%BC.jpg" target="_blank" rel="noopener" aria-label="특수 420×220 주보 예시 뒷판 · 자주 원본 크게 보기"><img src="downloads/jubo/thumb/420-ex-back-plum.webp" width="700" height="367" loading="lazy" decoding="async" alt="특수 420×220 주보 예시 뒷판 · 자주"><span class="zoom">크게 보기</span></a><div class="body"><span class="code">자주 · 뒷판</span><a class="dl" href="downloads/jubo/orig/%ED%8A%B9%EC%88%98-%EC%98%88%EC%8B%9C-%EB%92%A4-%EC%9E%90%EC%A3%BC.jpg" download="특수-예시-뒤-자주.jpg">JPG 내려받기</a></div></article>
+    <article class="tpl" data-code="%EC%8B%9C%EC%97%90%EB%82%98%20%C2%B7%20%EC%95%9E%ED%8C%90c"><a class="shot" href="downloads/jubo/orig/%ED%8A%B9%EC%88%98-%EC%98%88%EC%8B%9C-%EC%95%9E-%EC%8B%9C%EC%97%90%EB%82%98.jpg" target="_blank" rel="noopener" aria-label="특수 420×220 주보 예시 앞판 · 시에나 원본 크게 보기"><img src="downloads/jubo/thumb/420-ex-front-sienna.webp" width="700" height="367" loading="lazy" decoding="async" alt="특수 420×220 주보 예시 앞판 · 시에나"><span class="zoom">크게 보기</span></a><div class="body"><span class="code">시에나 · 앞판</span><a class="dl" href="downloads/jubo/orig/%ED%8A%B9%EC%88%98-%EC%98%88%EC%8B%9C-%EC%95%9E-%EC%8B%9C%EC%97%90%EB%82%98.jpg" download="특수-예시-앞-시에나.jpg">JPG 내려받기</a></div></article>
+    <article class="tpl" data-code="%EC%8B%9C%EC%97%90%EB%82%98%20%C2%B7%20%EB%92%B7%ED%8C%90c"><a class="shot" href="downloads/jubo/orig/%ED%8A%B9%EC%88%98-%EC%98%88%EC%8B%9C-%EB%92%A4-%EC%8B%9C%EC%97%90%EB%82%98.jpg" target="_blank" rel="noopener" aria-label="특수 420×220 주보 예시 뒷판 · 시에나 원본 크게 보기"><img src="downloads/jubo/thumb/420-ex-back-sienna.webp" width="700" height="367" loading="lazy" decoding="async" alt="특수 420×220 주보 예시 뒷판 · 시에나"><span class="zoom">크게 보기</span></a><div class="body"><span class="code">시에나 · 뒷판</span><a class="dl" href="downloads/jubo/orig/%ED%8A%B9%EC%88%98-%EC%98%88%EC%8B%9C-%EB%92%A4-%EC%8B%9C%EC%97%90%EB%82%98.jpg" download="특수-예시-뒤-시에나.jpg">JPG 내려받기</a></div></article>
+    <article class="tpl" data-code="%EC%98%AC%EB%A6%AC%EB%B8%8C%20%C2%B7%20%EC%95%9E%ED%8C%90c"><a class="shot" href="downloads/jubo/orig/%ED%8A%B9%EC%88%98-%EC%98%88%EC%8B%9C-%EC%95%9E-%EC%98%AC%EB%A6%AC%EB%B8%8C.jpg" target="_blank" rel="noopener" aria-label="특수 420×220 주보 예시 앞판 · 올리브 원본 크게 보기"><img src="downloads/jubo/thumb/420-ex-front-olive.webp" width="700" height="367" loading="lazy" decoding="async" alt="특수 420×220 주보 예시 앞판 · 올리브"><span class="zoom">크게 보기</span></a><div class="body"><span class="code">올리브 · 앞판</span><a class="dl" href="downloads/jubo/orig/%ED%8A%B9%EC%88%98-%EC%98%88%EC%8B%9C-%EC%95%9E-%EC%98%AC%EB%A6%AC%EB%B8%8C.jpg" download="특수-예시-앞-올리브.jpg">JPG 내려받기</a></div></article>
+    <article class="tpl" data-code="%EC%98%AC%EB%A6%AC%EB%B8%8C%20%C2%B7%20%EB%92%B7%ED%8C%90c"><a class="shot" href="downloads/jubo/orig/%ED%8A%B9%EC%88%98-%EC%98%88%EC%8B%9C-%EB%92%A4-%EC%98%AC%EB%A6%AC%EB%B8%8C.jpg" target="_blank" rel="noopener" aria-label="특수 420×220 주보 예시 뒷판 · 올리브 원본 크게 보기"><img src="downloads/jubo/thumb/420-ex-back-olive.webp" width="700" height="367" loading="lazy" decoding="async" alt="특수 420×220 주보 예시 뒷판 · 올리브"><span class="zoom">크게 보기</span></a><div class="body"><span class="code">올리브 · 뒷판</span><a class="dl" href="downloads/jubo/orig/%ED%8A%B9%EC%88%98-%EC%98%88%EC%8B%9C-%EB%92%A4-%EC%98%AC%EB%A6%AC%EB%B8%8C.jpg" download="특수-예시-뒤-올리브.jpg">JPG 내려받기</a></div></article>
+    </div>
+
+    <div class="subh"><em>BLANK</em><h3>빈 바탕 템플릿 6색 — 교회 이름·내용·전도 글 없음</h3><span>앞판·뒷판 한 벌 — 칸·띠·박스만 남긴 빈 바탕에 교회 내용을 얹어 쓰세요</span></div>
+    <div class="gal land">
+    <article class="tpl" data-code="%EA%B5%B0%EC%B2%AD%20%C2%B7%20%EC%95%9E%ED%8C%90b"><a class="shot" href="downloads/jubo/orig/%ED%8A%B9%EC%88%98-%EB%B9%88%EC%B9%B8-%EC%95%9E-%EA%B5%B0%EC%B2%AD.jpg" target="_blank" rel="noopener" aria-label="특수 420×220 빈 바탕 템플릿 앞판 · 군청 원본 크게 보기"><img src="downloads/jubo/thumb/420-blank-front-navy.webp" width="700" height="367" loading="lazy" decoding="async" alt="특수 420×220 빈 바탕 템플릿 앞판 · 군청"><span class="zoom">크게 보기</span></a><div class="body"><span class="code">군청 · 앞판</span><a class="dl" href="downloads/jubo/orig/%ED%8A%B9%EC%88%98-%EB%B9%88%EC%B9%B8-%EC%95%9E-%EA%B5%B0%EC%B2%AD.jpg" download="특수-빈칸-앞-군청.jpg">JPG 내려받기</a></div></article>
+    <article class="tpl" data-code="%EA%B5%B0%EC%B2%AD%20%C2%B7%20%EB%92%B7%ED%8C%90b"><a class="shot" href="downloads/jubo/orig/%ED%8A%B9%EC%88%98-%EB%B9%88%EC%B9%B8-%EB%92%A4-%EA%B5%B0%EC%B2%AD.jpg" target="_blank" rel="noopener" aria-label="특수 420×220 빈 바탕 템플릿 뒷판 · 군청 원본 크게 보기"><img src="downloads/jubo/thumb/420-blank-back-navy.webp" width="700" height="367" loading="lazy" decoding="async" alt="특수 420×220 빈 바탕 템플릿 뒷판 · 군청"><span class="zoom">크게 보기</span></a><div class="body"><span class="code">군청 · 뒷판</span><a class="dl" href="downloads/jubo/orig/%ED%8A%B9%EC%88%98-%EB%B9%88%EC%B9%B8-%EB%92%A4-%EA%B5%B0%EC%B2%AD.jpg" download="특수-빈칸-뒤-군청.jpg">JPG 내려받기</a></div></article>
+    <article class="tpl" data-code="%EC%B2%AD%EB%A1%9D%20%C2%B7%20%EC%95%9E%ED%8C%90b"><a class="shot" href="downloads/jubo/orig/%ED%8A%B9%EC%88%98-%EB%B9%88%EC%B9%B8-%EC%95%9E-%EC%B2%AD%EB%A1%9D.jpg" target="_blank" rel="noopener" aria-label="특수 420×220 빈 바탕 템플릿 앞판 · 청록 원본 크게 보기"><img src="downloads/jubo/thumb/420-blank-front-teal.webp" width="700" height="367" loading="lazy" decoding="async" alt="특수 420×220 빈 바탕 템플릿 앞판 · 청록"><span class="zoom">크게 보기</span></a><div class="body"><span class="code">청록 · 앞판</span><a class="dl" href="downloads/jubo/orig/%ED%8A%B9%EC%88%98-%EB%B9%88%EC%B9%B8-%EC%95%9E-%EC%B2%AD%EB%A1%9D.jpg" download="특수-빈칸-앞-청록.jpg">JPG 내려받기</a></div></article>
+    <article class="tpl" data-code="%EC%B2%AD%EB%A1%9D%20%C2%B7%20%EB%92%B7%ED%8C%90b"><a class="shot" href="downloads/jubo/orig/%ED%8A%B9%EC%88%98-%EB%B9%88%EC%B9%B8-%EB%92%A4-%EC%B2%AD%EB%A1%9D.jpg" target="_blank" rel="noopener" aria-label="특수 420×220 빈 바탕 템플릿 뒷판 · 청록 원본 크게 보기"><img src="downloads/jubo/thumb/420-blank-back-teal.webp" width="700" height="367" loading="lazy" decoding="async" alt="특수 420×220 빈 바탕 템플릿 뒷판 · 청록"><span class="zoom">크게 보기</span></a><div class="body"><span class="code">청록 · 뒷판</span><a class="dl" href="downloads/jubo/orig/%ED%8A%B9%EC%88%98-%EB%B9%88%EC%B9%B8-%EB%92%A4-%EC%B2%AD%EB%A1%9D.jpg" download="특수-빈칸-뒤-청록.jpg">JPG 내려받기</a></div></article>
+    <article class="tpl" data-code="%EA%B8%88%EA%B0%88%20%C2%B7%20%EC%95%9E%ED%8C%90b"><a class="shot" href="downloads/jubo/orig/%ED%8A%B9%EC%88%98-%EB%B9%88%EC%B9%B8-%EC%95%9E-%EA%B8%88%EA%B0%88.jpg" target="_blank" rel="noopener" aria-label="특수 420×220 빈 바탕 템플릿 앞판 · 금갈 원본 크게 보기"><img src="downloads/jubo/thumb/420-blank-front-bronze.webp" width="700" height="367" loading="lazy" decoding="async" alt="특수 420×220 빈 바탕 템플릿 앞판 · 금갈"><span class="zoom">크게 보기</span></a><div class="body"><span class="code">금갈 · 앞판</span><a class="dl" href="downloads/jubo/orig/%ED%8A%B9%EC%88%98-%EB%B9%88%EC%B9%B8-%EC%95%9E-%EA%B8%88%EA%B0%88.jpg" download="특수-빈칸-앞-금갈.jpg">JPG 내려받기</a></div></article>
+    <article class="tpl" data-code="%EA%B8%88%EA%B0%88%20%C2%B7%20%EB%92%B7%ED%8C%90b"><a class="shot" href="downloads/jubo/orig/%ED%8A%B9%EC%88%98-%EB%B9%88%EC%B9%B8-%EB%92%A4-%EA%B8%88%EA%B0%88.jpg" target="_blank" rel="noopener" aria-label="특수 420×220 빈 바탕 템플릿 뒷판 · 금갈 원본 크게 보기"><img src="downloads/jubo/thumb/420-blank-back-bronze.webp" width="700" height="367" loading="lazy" decoding="async" alt="특수 420×220 빈 바탕 템플릿 뒷판 · 금갈"><span class="zoom">크게 보기</span></a><div class="body"><span class="code">금갈 · 뒷판</span><a class="dl" href="downloads/jubo/orig/%ED%8A%B9%EC%88%98-%EB%B9%88%EC%B9%B8-%EB%92%A4-%EA%B8%88%EA%B0%88.jpg" download="특수-빈칸-뒤-금갈.jpg">JPG 내려받기</a></div></article>
+    <article class="tpl" data-code="%EC%9E%90%EC%A3%BC%20%C2%B7%20%EC%95%9E%ED%8C%90b"><a class="shot" href="downloads/jubo/orig/%ED%8A%B9%EC%88%98-%EB%B9%88%EC%B9%B8-%EC%95%9E-%EC%9E%90%EC%A3%BC.jpg" target="_blank" rel="noopener" aria-label="특수 420×220 빈 바탕 템플릿 앞판 · 자주 원본 크게 보기"><img src="downloads/jubo/thumb/420-blank-front-plum.webp" width="700" height="367" loading="lazy" decoding="async" alt="특수 420×220 빈 바탕 템플릿 앞판 · 자주"><span class="zoom">크게 보기</span></a><div class="body"><span class="code">자주 · 앞판</span><a class="dl" href="downloads/jubo/orig/%ED%8A%B9%EC%88%98-%EB%B9%88%EC%B9%B8-%EC%95%9E-%EC%9E%90%EC%A3%BC.jpg" download="특수-빈칸-앞-자주.jpg">JPG 내려받기</a></div></article>
+    <article class="tpl" data-code="%EC%9E%90%EC%A3%BC%20%C2%B7%20%EB%92%B7%ED%8C%90b"><a class="shot" href="downloads/jubo/orig/%ED%8A%B9%EC%88%98-%EB%B9%88%EC%B9%B8-%EB%92%A4-%EC%9E%90%EC%A3%BC.jpg" target="_blank" rel="noopener" aria-label="특수 420×220 빈 바탕 템플릿 뒷판 · 자주 원본 크게 보기"><img src="downloads/jubo/thumb/420-blank-back-plum.webp" width="700" height="367" loading="lazy" decoding="async" alt="특수 420×220 빈 바탕 템플릿 뒷판 · 자주"><span class="zoom">크게 보기</span></a><div class="body"><span class="code">자주 · 뒷판</span><a class="dl" href="downloads/jubo/orig/%ED%8A%B9%EC%88%98-%EB%B9%88%EC%B9%B8-%EB%92%A4-%EC%9E%90%EC%A3%BC.jpg" download="특수-빈칸-뒤-자주.jpg">JPG 내려받기</a></div></article>
+    <article class="tpl" data-code="%EC%8B%9C%EC%97%90%EB%82%98%20%C2%B7%20%EC%95%9E%ED%8C%90b"><a class="shot" href="downloads/jubo/orig/%ED%8A%B9%EC%88%98-%EB%B9%88%EC%B9%B8-%EC%95%9E-%EC%8B%9C%EC%97%90%EB%82%98.jpg" target="_blank" rel="noopener" aria-label="특수 420×220 빈 바탕 템플릿 앞판 · 시에나 원본 크게 보기"><img src="downloads/jubo/thumb/420-blank-front-sienna.webp" width="700" height="367" loading="lazy" decoding="async" alt="특수 420×220 빈 바탕 템플릿 앞판 · 시에나"><span class="zoom">크게 보기</span></a><div class="body"><span class="code">시에나 · 앞판</span><a class="dl" href="downloads/jubo/orig/%ED%8A%B9%EC%88%98-%EB%B9%88%EC%B9%B8-%EC%95%9E-%EC%8B%9C%EC%97%90%EB%82%98.jpg" download="특수-빈칸-앞-시에나.jpg">JPG 내려받기</a></div></article>
+    <article class="tpl" data-code="%EC%8B%9C%EC%97%90%EB%82%98%20%C2%B7%20%EB%92%B7%ED%8C%90b"><a class="shot" href="downloads/jubo/orig/%ED%8A%B9%EC%88%98-%EB%B9%88%EC%B9%B8-%EB%92%A4-%EC%8B%9C%EC%97%90%EB%82%98.jpg" target="_blank" rel="noopener" aria-label="특수 420×220 빈 바탕 템플릿 뒷판 · 시에나 원본 크게 보기"><img src="downloads/jubo/thumb/420-blank-back-sienna.webp" width="700" height="367" loading="lazy" decoding="async" alt="특수 420×220 빈 바탕 템플릿 뒷판 · 시에나"><span class="zoom">크게 보기</span></a><div class="body"><span class="code">시에나 · 뒷판</span><a class="dl" href="downloads/jubo/orig/%ED%8A%B9%EC%88%98-%EB%B9%88%EC%B9%B8-%EB%92%A4-%EC%8B%9C%EC%97%90%EB%82%98.jpg" download="특수-빈칸-뒤-시에나.jpg">JPG 내려받기</a></div></article>
+    <article class="tpl" data-code="%EC%98%AC%EB%A6%AC%EB%B8%8C%20%C2%B7%20%EC%95%9E%ED%8C%90b"><a class="shot" href="downloads/jubo/orig/%ED%8A%B9%EC%88%98-%EB%B9%88%EC%B9%B8-%EC%95%9E-%EC%98%AC%EB%A6%AC%EB%B8%8C.jpg" target="_blank" rel="noopener" aria-label="특수 420×220 빈 바탕 템플릿 앞판 · 올리브 원본 크게 보기"><img src="downloads/jubo/thumb/420-blank-front-olive.webp" width="700" height="367" loading="lazy" decoding="async" alt="특수 420×220 빈 바탕 템플릿 앞판 · 올리브"><span class="zoom">크게 보기</span></a><div class="body"><span class="code">올리브 · 앞판</span><a class="dl" href="downloads/jubo/orig/%ED%8A%B9%EC%88%98-%EB%B9%88%EC%B9%B8-%EC%95%9E-%EC%98%AC%EB%A6%AC%EB%B8%8C.jpg" download="특수-빈칸-앞-올리브.jpg">JPG 내려받기</a></div></article>
+    <article class="tpl" data-code="%EC%98%AC%EB%A6%AC%EB%B8%8C%20%C2%B7%20%EB%92%B7%ED%8C%90b"><a class="shot" href="downloads/jubo/orig/%ED%8A%B9%EC%88%98-%EB%B9%88%EC%B9%B8-%EB%92%A4-%EC%98%AC%EB%A6%AC%EB%B8%8C.jpg" target="_blank" rel="noopener" aria-label="특수 420×220 빈 바탕 템플릿 뒷판 · 올리브 원본 크게 보기"><img src="downloads/jubo/thumb/420-blank-back-olive.webp" width="700" height="367" loading="lazy" decoding="async" alt="특수 420×220 빈 바탕 템플릿 뒷판 · 올리브"><span class="zoom">크게 보기</span></a><div class="body"><span class="code">올리브 · 뒷판</span><a class="dl" href="downloads/jubo/orig/%ED%8A%B9%EC%88%98-%EB%B9%88%EC%B9%B8-%EB%92%A4-%EC%98%AC%EB%A6%AC%EB%B8%8C.jpg" download="특수-빈칸-뒤-올리브.jpg">JPG 내려받기</a></div></article>
+    </div>
+
+    <div class="spzip"><span class="zl"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v10m0 0l-3.6-3.6M12 13l3.6-3.6M4 17v2.5A1.5 1.5 0 0 0 5.5 21h13a1.5 1.5 0 0 0 1.5-1.5V17"/></svg>특수 420×220 한꺼번에 내려받기</span>
+      <a class="zip" href="downloads/jubo/zip/%ED%8A%B9%EC%88%98-420x220-%EC%98%88%EC%8B%9C-6%EC%83%89-12%EC%9E%A5.zip" download><span>예시 6색</span><b>12장</b><i>ZIP</i></a>
+      <a class="zip" href="downloads/jubo/zip/%ED%8A%B9%EC%88%98-420x220-%EB%B9%88%EC%B9%B8-6%EC%83%89-12%EC%9E%A5.zip" download><span>빈칸 6색</span><b>12장</b><i>ZIP</i></a>
+    </div>
+  </section>
+
+
   <section class="pricebox" id="order" aria-label="주보 인쇄 주문">
     <div class="sechead"><em>PRINT ORDER</em><h2>주보 인쇄 주문</h2><span>가져가서 인쇄하시는 분은 무료 · 인쇄를 맡기실 교회만</span></div>
     <div class="pnotice">
-      <span>주문할 때 위 템플릿 140장 가운데 <b>3단·2단, 표지 40종, 내지 30종</b>을 골라 주문 메모에 적어 주시면 됩니다.</span>
+      <span>주문할 때 위 템플릿 164장 가운데 <b>A4 3단·2단(표지 40종, 내지 30종)</b>을 골라 주문 메모에 적어 주시면 됩니다. 특수 420×220 사이즈는 별도 문의해 주세요.</span>
       <span><b>백색모조 80g</b> · A4 양면 · 최소 2,000부 · 5만 원 이상 무료배송</span>
     </div>
     <table class="pt">
@@ -445,7 +518,8 @@ table.pt td.per{color:rgba(207,224,255,.6);}
     var n = 0;
     for (var i=0;i<secs.length;i++){
       var s = secs[i];
-      var ok = (state.stage==='all' || s.dataset.stage===state.stage) && (state.kind==='all' || s.dataset.kind===state.kind);
+      var special = (s.dataset.stage === '420');
+      var ok = (state.stage==='all' || s.dataset.stage===state.stage) && (special || state.kind==='all' || s.dataset.kind===state.kind);
       s.hidden = !ok;
       if (ok) n += Number(s.dataset.count);
     }
