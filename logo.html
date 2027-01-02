@@ -1,0 +1,513 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>로고 · 현수막 · 배너 제작 — 엔학고레 목회지원센터</title>
+<meta name="description" content="「사랑 愛 교회」 로고 견본 20종과 로고 구성 안내, 그리고 절기 현수막 16종 — 한 디자인을 가로 배너형·정사각 대형·세로 배너형 세 비율로 보여 줍니다.">
+<link rel="icon" href="assets/favicon.svg">
+<style>
+@font-face{font-family:P;src:url('assets/fonts/Pretendard.woff2') format('woff2');font-weight:100 900;}
+*{box-sizing:border-box;margin:0;padding:0;font-family:P,'Noto Sans KR',sans-serif;}
+[hidden]{display:none !important;}
+html{background:#0c2a5e;overflow-x:hidden;}
+body{width:1440px;margin:0 auto;min-height:1080px;color:#fff;position:relative;overflow-x:hidden;overflow-x:clip;
+  background:linear-gradient(180deg,#164a86 0%,#0f3874 42%,#0a2454 78%,#071a3c 100%);}
+body:before{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(24,78,146,.16) 0%,rgba(14,52,108,.30) 30%,rgba(12,44,96,.55) 48%,rgba(7,24,56,.84) 100%);pointer-events:none;}
+body:after{content:'';position:absolute;right:-60px;top:-80px;width:900px;height:700px;background:radial-gradient(closest-side,rgba(70,140,255,.34),rgba(70,140,255,0) 72%);pointer-events:none;}
+.bgc{position:absolute;left:0;top:0;width:1440px;z-index:0;-webkit-mask-image:linear-gradient(180deg,#000 55%,rgba(0,0,0,0) 96%);mask-image:linear-gradient(180deg,#000 55%,rgba(0,0,0,0) 96%);}
+.bgc img{width:100%;display:block;}
+.bgc:after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,38,86,.34) 0%,rgba(10,38,86,.55) 55%,rgba(9,32,72,.9) 100%);}
+.wrap{position:relative;z-index:2;min-height:1080px;display:flex;flex-direction:column;padding:0 56px 46px;}
+
+/* floating glass header — 다른 쪽과 같은 모양 */
+.hd{position:relative;height:0;z-index:40;}
+.hd .brand{position:absolute;left:0;top:11px;display:flex;align-items:center;gap:10px;text-decoration:none;}
+.hd .brand img{height:16px;width:auto;display:block;}
+.hd nav{position:absolute;top:0;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:4px;height:44px;padding:0 10px;border-radius:999px;white-space:nowrap;
+  background:rgba(7,22,52,.80);backdrop-filter:blur(18px) saturate(1.4);-webkit-backdrop-filter:blur(18px) saturate(1.4);
+  border:1.5px solid rgba(255,255,255,.26);box-shadow:0 18px 40px rgba(4,20,52,.38),inset 0 1px 0 rgba(255,255,255,.55);}
+.hd nav a{display:inline-flex;align-items:center;height:32px;padding:0 13px;border-radius:999px;font-size:18px;font-weight:700;letter-spacing:-.035em;color:#eaf2ff;text-decoration:none;transition:color .2s,background .2s;}
+.hd nav a:hover{color:#fff;}
+.hd nav a.on{background:#fff;color:#12377e;padding:11px 24px;border-radius:999px;box-shadow:0 10px 22px rgba(4,20,54,.34);}
+.hd nav a.acct{font-size:15px;font-weight:600;color:#cfe0ff;padding:0 8px 0 14px;border-left:1.5px solid rgba(255,255,255,.35);}
+
+/* title */
+.top{margin-top:92px;text-align:center;}
+.top em{display:inline-block;font-style:normal;font-size:12.5px;font-weight:800;letter-spacing:.18em;color:#f6e3b4;background:rgba(244,212,134,.12);border:1px solid rgba(244,212,134,.45);padding:6px 15px;border-radius:999px;}
+.top h1{font-size:60px;font-weight:800;letter-spacing:-.05em;line-height:1.08;margin-top:14px;text-shadow:0 10px 34px rgba(3,18,48,.55);}
+.top p{font-size:17px;color:rgba(224,236,255,.9);font-weight:500;margin-top:12px;}
+.top p b{color:#f6e3b4;font-weight:800;}
+.backlink{display:inline-flex;align-items:center;gap:6px;margin-top:14px;font-size:13.5px;font-weight:700;color:#dbe9ff;text-decoration:none;background:rgba(255,255,255,.10);border:1.5px solid rgba(255,255,255,.32);padding:7px 14px;border-radius:999px;transition:background .2s,color .2s,border-color .2s;}
+.backlink:hover{background:#fff;color:#12377e;border-color:#fff;}
+
+/* sections */
+.sec{margin-top:34px;}
+.sechead{display:flex;align-items:center;gap:12px;flex-wrap:wrap;}
+.sechead em{font-style:normal;font-size:11.5px;font-weight:800;letter-spacing:.16em;color:#f6e3b4;background:rgba(244,212,134,.12);border:1px solid rgba(244,212,134,.45);padding:5px 12px;border-radius:999px;}
+.sechead h2{font-size:27px;font-weight:800;letter-spacing:-.045em;text-shadow:0 6px 20px rgba(3,18,48,.5);}
+.sechead span{font-size:13.5px;font-weight:600;color:rgba(219,233,255,.78);}
+.panel{border-radius:24px;background:rgba(255,255,255,.095);border:1.5px solid rgba(255,255,255,.30);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);
+  box-shadow:0 20px 46px rgba(3,16,42,.32),inset 0 1px 0 rgba(255,255,255,.34);}
+
+/* 로고 구성 */
+.parts{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:14px;}
+.part{padding:20px 22px 22px;}
+.part .pno{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;font-size:14px;font-weight:800;font-variant-numeric:tabular-nums;
+  color:#132a56;background:linear-gradient(172deg,#F6E6C0,#E3C683 55%,#D3B075);box-shadow:0 8px 18px rgba(193,154,75,.32);}
+.part h3{font-size:21px;font-weight:800;letter-spacing:-.035em;margin-top:12px;color:#fff;}
+.part p{font-size:13.5px;font-weight:500;color:rgba(224,236,255,.86);line-height:1.62;margin-top:7px;letter-spacing:-.005em;}
+.part p b{color:#f6e3b4;font-weight:700;}
+.spec{margin-top:14px;padding:16px 22px;display:flex;flex-direction:column;gap:9px;font-size:13.5px;font-weight:600;color:rgba(224,236,255,.88);line-height:1.55;letter-spacing:-.01em;}
+.specrow{display:flex;gap:14px;}
+.specrow b{flex:none;width:104px;color:#f6e3b4;font-weight:800;}
+.specrow span em{font-style:normal;font-weight:800;color:#fff;}
+
+/* 견본 20종 */
+.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:14px;}
+.tile{display:flex;flex-direction:column;border-radius:20px;overflow:hidden;
+  background:rgba(255,255,255,.105);border:1.5px solid rgba(255,255,255,.28);
+  box-shadow:0 14px 30px rgba(4,18,44,.26),inset 0 1px 0 rgba(255,255,255,.28);
+  transition:background .2s ease,transform .2s ease,border-color .2s ease,box-shadow .2s ease;}
+.tile:hover{background:rgba(255,255,255,.16);transform:translateY(-3px);border-color:rgba(244,212,134,.7);box-shadow:0 22px 44px rgba(3,16,42,.45),inset 0 1px 0 rgba(255,255,255,.35);}
+.tile .shot{position:relative;display:block;background:#fff;aspect-ratio:3/2;overflow:hidden;flex:none;text-decoration:none;cursor:zoom-in;}
+.tile .shot img{display:block;width:100%;height:100%;object-fit:contain;background:#fff;transition:transform .4s cubic-bezier(.2,.8,.2,1);}
+.tile:hover .shot img{transform:scale(1.035);}
+.zoom{position:absolute;right:10px;bottom:10px;display:inline-flex;align-items:center;gap:5px;font-size:11.5px;font-weight:800;letter-spacing:-.01em;
+  color:#eaf2ff;background:rgba(6,20,48,.68);border:1px solid rgba(255,255,255,.42);padding:5px 10px;border-radius:999px;
+  backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);opacity:0;transition:opacity .2s ease;}
+.zoom svg{width:12px;height:12px;stroke:currentColor;stroke-width:2.4;fill:none;stroke-linecap:round;stroke-linejoin:round;}
+.tile:hover .zoom,.shot:focus-visible .zoom{opacity:1;}
+.tile .body{display:flex;flex-direction:column;gap:5px;padding:12px 15px 15px;flex:1;}
+.tile .row1{display:flex;align-items:center;gap:8px;}
+.tile .code{flex:none;font-size:13px;font-weight:800;letter-spacing:.03em;color:#f6e3b4;background:rgba(244,212,134,.12);border:1px solid rgba(244,212,134,.42);padding:3px 9px;border-radius:8px;font-variant-numeric:tabular-nums;}
+.tile h3{font-size:17.5px;font-weight:800;letter-spacing:-.035em;line-height:1.25;color:#fff;text-shadow:0 2px 10px rgba(2,10,28,.45);}
+.tile p{font-size:12.5px;font-weight:500;color:rgba(220,234,255,.78);line-height:1.5;letter-spacing:-.005em;}
+
+/* 현수막 · 배너 — 절기 현수막 */
+.tabs{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap;}
+.tab{appearance:none;cursor:pointer;font-family:P;display:inline-flex;align-items:center;gap:8px;font-size:16px;font-weight:800;letter-spacing:-.02em;
+  color:#dbe9ff;background:rgba(255,255,255,.10);border:1.5px solid rgba(255,255,255,.30);padding:11px 22px;border-radius:999px;transition:all .2s ease;}
+.tab b{font-weight:800;font-size:12.5px;opacity:.7;font-variant-numeric:tabular-nums;}
+.tab:hover{background:rgba(255,255,255,.2);}
+.tab.on{background:#fff;color:#12377e;border-color:#fff;box-shadow:0 10px 24px rgba(4,18,44,.35);}
+.tabnote{margin-top:12px;padding:13px 18px;border-radius:16px;font-size:12.5px;font-weight:600;color:rgba(219,233,255,.86);line-height:1.62;letter-spacing:-.005em;}
+.tabnote b{color:#f6e3b4;font-weight:800;}
+.tabpanel{margin-top:14px;display:flex;flex-direction:column;gap:16px;}
+.jb{border-radius:24px;background:rgba(255,255,255,.095);border:1.5px solid rgba(255,255,255,.30);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);
+  box-shadow:0 20px 46px rgba(3,16,42,.32),inset 0 1px 0 rgba(255,255,255,.34);padding:15px 18px 16px;}
+.jbhead{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:12px;}
+.jbhead .jno{font-size:13px;font-weight:800;letter-spacing:.03em;color:#f6e3b4;background:rgba(244,212,134,.12);border:1px solid rgba(244,212,134,.42);padding:3px 9px;border-radius:8px;font-variant-numeric:tabular-nums;}
+.jbhead h3{font-size:21px;font-weight:800;letter-spacing:-.035em;}
+.jbhead .jen{font-size:12px;font-weight:800;letter-spacing:.14em;color:rgba(219,233,255,.62);}
+.jbhead .jex{margin-left:auto;font-size:11.5px;font-weight:800;letter-spacing:.04em;color:#132a56;background:linear-gradient(172deg,#F6E6C0,#D3B075);padding:3px 10px;border-radius:999px;}
+.jrow{display:grid;grid-template-columns:1.4345fr 1fr .3333fr;gap:12px;align-items:end;}
+.gcell{display:flex;flex-direction:column;gap:7px;min-width:0;}
+.gcell .gl{font-size:12px;font-weight:700;color:rgba(219,233,255,.82);letter-spacing:-.01em;line-height:1.4;}
+.gcell .gl b{color:#f6e3b4;font-weight:800;}
+.gd{position:relative;display:block;text-decoration:none;border-radius:14px;overflow:hidden;border:1.5px solid rgba(255,255,255,.30);
+  box-shadow:0 12px 26px rgba(3,14,36,.4);background:#0b1e44;cursor:zoom-in;transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease;}
+.gd:hover{transform:translateY(-3px);border-color:rgba(246,214,130,.85);box-shadow:0 20px 40px rgba(2,12,36,.6),0 0 0 1.5px rgba(246,214,130,.4);}
+.gd img{display:block;width:100%;aspect-ratio:2123/1480;object-fit:cover;background:#0b1e44;}
+.gd.sq img{aspect-ratio:1/1;}
+.gd.tall img{aspect-ratio:600/1800;}
+.gd .zoom{opacity:0;}
+.gd:hover .zoom,.gd:focus-visible .zoom{opacity:1;}
+
+/* 의뢰 방법 */
+.cta{margin-top:14px;padding:24px 26px 26px;display:flex;align-items:center;justify-content:space-between;gap:24px;}
+.cta .ct{flex:1;}
+.cta h3{font-size:22px;font-weight:800;letter-spacing:-.04em;}
+.cta p{font-size:14px;font-weight:500;color:rgba(224,236,255,.88);line-height:1.65;margin-top:8px;}
+.cta p b{color:#f6e3b4;font-weight:800;}
+.btn{display:inline-flex;align-items:center;gap:6px;text-decoration:none;font-size:14.5px;font-weight:800;letter-spacing:-.02em;padding:13px 22px;border-radius:999px;white-space:nowrap;transition:all .2s ease;
+  background:linear-gradient(172deg,#F6E6C0,#E3C683 55%,#D3B075);color:#132a56;border:1.5px solid #f6e6c0;box-shadow:0 10px 24px rgba(193,154,75,.32);}
+.btn:hover{filter:brightness(1.06);}
+
+.footline{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-top:34px;padding-top:20px;border-top:1px solid rgba(255,255,255,.18);font-size:12.5px;color:rgba(213,228,255,.68);}
+.footline a{color:#f6e3b4;font-weight:700;text-decoration:none;}
+.footline a:hover{color:#fff;}
+
+/* 크게 보기 */
+#lb{width:min(940px,94vw);max-height:94vh;border:1.5px solid rgba(255,255,255,.35);border-radius:22px;padding:0;background:#0b1e44;color:#fff;overflow:hidden;margin:auto;
+  box-shadow:0 40px 90px rgba(1,8,22,.7);}
+#lb::backdrop{background:rgba(4,12,30,.78);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);}
+#lb .lshot{display:block;width:100%;background:#fff;aspect-ratio:3/2;object-fit:contain;}
+#lb .lbar{display:flex;align-items:center;gap:14px;padding:14px 18px;background:#0c2456;}
+#lb .lbar .ltx{flex:1;min-width:0;}
+#lb .lbar .lrow{display:flex;align-items:center;gap:9px;}
+#lb .lbar .code{font-size:13px;font-weight:800;color:#f6e3b4;background:rgba(244,212,134,.12);border:1px solid rgba(244,212,134,.42);padding:3px 9px;border-radius:8px;}
+#lb .lbar h4{font-size:19px;font-weight:800;letter-spacing:-.03em;}
+#lb .lbar p{font-size:12.5px;color:rgba(220,234,255,.8);margin-top:4px;line-height:1.45;}
+#lb .lbar .acts{display:flex;align-items:center;gap:8px;flex:none;}
+#lb .open{display:inline-flex;align-items:center;gap:5px;text-decoration:none;font-size:12.5px;font-weight:800;color:#eaf2ff;background:rgba(255,255,255,.10);border:1.5px solid rgba(255,255,255,.34);padding:9px 13px;border-radius:999px;white-space:nowrap;}
+#lb .open:hover{background:#fff;color:#12377e;}
+#lb .x{appearance:none;cursor:pointer;width:36px;height:36px;border-radius:50%;border:1.5px solid rgba(255,255,255,.4);background:rgba(255,255,255,.10);color:#fff;font-size:17px;font-weight:700;line-height:1;}
+#lb .x:hover{background:#fff;color:#12377e;}
+
+/* 모바일 — 1440 확대/축소 대신 한 줄 */
+@media (max-width:760px){
+  html{zoom:1 !important;}
+  body{width:100%;min-height:100vh;background:#164a86 linear-gradient(180deg,#164a86 0%,#0f3874 40%,#0a2454 78%,#071a3c 100%);overflow-x:hidden;}
+  body:before,body:after{display:none;}
+  .bgc{display:none;}
+  .wrap{padding:0 16px 28px;min-height:100vh;}
+  .hd{height:auto;width:100%;min-width:0;}
+  .hd .brand{position:static;padding-top:16px;}
+  .hd .brand img{height:20px;}
+  .hd nav{position:static;transform:none;margin-top:12px;height:auto;width:100%;max-width:100%;min-width:0;padding:8px 10px;gap:2px 14px;overflow-x:auto;border-radius:18px;justify-content:flex-start;-webkit-overflow-scrolling:touch;scrollbar-width:none;}
+  .hd nav::-webkit-scrollbar{display:none;}
+  .hd nav a{font-size:13.5px;padding:6px 2px;white-space:nowrap;}
+  .hd nav a.on{padding:8px 13px;font-size:13.5px;}
+  .hd nav a.acct{padding-left:13px;border-left-width:1px;font-size:12.5px;}
+  .top{margin-top:22px;}
+  .top em{font-size:10.5px;padding:5px 11px;}
+  .top h1{font-size:34px;margin-top:10px;}
+  .top p{font-size:13.5px;line-height:1.55;padding:0 2px;margin-top:9px;}
+  .backlink{font-size:12px;padding:6px 12px;margin-top:12px;}
+  .sec{margin-top:24px;}
+  .sechead em{font-size:10px;padding:4px 10px;}
+  .sechead h2{font-size:21px;}
+  .sechead span{font-size:11.5px;width:100%;}
+  .parts{grid-template-columns:1fr;gap:10px;}
+  .part{padding:16px 16px 17px;border-radius:18px;}
+  .part h3{font-size:18px;margin-top:9px;}
+  .part p{font-size:12.5px;}
+  .spec{padding:13px 14px;font-size:12px;gap:8px;border-radius:18px;}
+  .specrow{flex-direction:column;gap:1px;}
+  .specrow b{width:auto;}
+  .gal{grid-template-columns:1fr;gap:12px;}
+  .tile{border-radius:16px;}
+  .zoom{opacity:1;}
+  .tile .body{padding:11px 13px 13px;}
+  .tile h3{font-size:16px;}
+  .tile p{font-size:12px;}
+  .tabs{gap:6px;margin-top:12px;}
+  .tab{font-size:13.5px;padding:9px 15px;}
+  .tab b{font-size:11px;}
+  .tabnote{padding:11px 13px;font-size:11.5px;border-radius:14px;}
+  .tabpanel{gap:12px;margin-top:12px;}
+  .jb{padding:12px 12px 13px;border-radius:18px;}
+  .jbhead{gap:7px;margin-bottom:9px;}
+  .jbhead .jno{font-size:11.5px;padding:2px 7px;}
+  .jbhead h3{font-size:17px;}
+  .jbhead .jen{font-size:9.5px;letter-spacing:.08em;}
+  .jbhead .jex{font-size:10px;padding:2px 8px;}
+  .jrow{grid-template-columns:1.9fr 1fr;gap:8px;align-items:end;}
+  .gcell{gap:5px;}
+  .gcell.wide{grid-column:1/-1;}
+  .gcell .gl{font-size:10.5px;line-height:1.35;}
+  .gd{border-radius:10px;}
+  .gd .zoom{opacity:1;}
+  .cta{flex-direction:column;align-items:flex-start;gap:14px;padding:17px 16px 18px;border-radius:18px;}
+  .cta h3{font-size:17.5px;}
+  .cta p{font-size:12.5px;}
+  .btn{font-size:13.5px;padding:12px 18px;}
+  .footline{flex-direction:column;align-items:flex-start;gap:5px;font-size:11.5px;margin-top:22px;padding-top:14px;}
+  #lb{border-radius:16px;}
+  #lb .lbar{flex-wrap:wrap;padding:12px 14px;gap:10px;}
+  #lb .lbar .acts{width:100%;}
+  #lb .lbar h4{font-size:16px;}
+}
+</style><script src="fit.js" defer></script>
+<script src="assets/js/member.js?v=20261231a" defer></script>
+</head>
+<body>
+<div class="bgc"><img src="assets/hero-church.png" alt=""></div>
+<div class="wrap">
+  <header class="hd">
+    <a class="brand" href="index.html"><img src="assets/enhagore-logo-white.svg" alt="엔학고레 목회지원센터"></a>
+    <nav><a href="about.html">엔학고레 소개</a><a href="share.html">무료 지원</a><a class="on" href="ministry.html">목회 지원</a><a href="news.html">소식</a><a href="gathering.html">정기 모임</a><a href="lecture.html">AI 강의</a><a href="#">동역 신청</a><a href="board.html">동역자 게시판</a><a class="acct" href="account.html">회원가입 · 로그인</a></nav>
+  </header>
+
+  <div class="top">
+    <em>LOGO · BANNER · 현수막</em>
+    <h1>로고 · 현수막 · 배너 제작</h1>
+    <p>「사랑 愛 교회」 로고 견본 <b>20종</b> — 심볼과 교회 이름, 교단명을 한 자리에 담았습니다.</p>
+    <a class="backlink" href="ministry.html">← 목회 지원으로</a>
+  </div>
+
+  <section class="sec" aria-label="로고 구성">
+    <div class="sechead"><em>LOGO SYSTEM</em><h2>로고 구성</h2><span>이 로고는 세 가지로 이루어집니다</span></div>
+    <div class="parts">
+      <div class="panel part"><span class="pno">01</span><h3>심볼</h3>
+        <p>교회를 상징하는 그림입니다. 십자가를 <b>하트 · 열린 문 · 잎 · 아치 · 성경 · 나무 · 비둘기 · 해와 언덕 · 월계관 · 스테인드글라스 · 사람 · 방패 · 익투스 · 두 손</b>에 담은 14종(05~16 · 19 · 20)이 있습니다.</p></div>
+      <div class="panel part"><span class="pno">02</span><h3>교회 이름 「사랑 愛 교회」</h3>
+        <p>한글 <b>사랑</b>과 <b>교회</b> 사이에 한자 <b>愛</b>를 두고, 愛만 붉은 계열로 강조합니다. 20종 모두에 들어갑니다.</p></div>
+      <div class="panel part"><span class="pno">03</span><h3>교단명 「대한예수교 장로회」</h3>
+        <p>이름 아래 또는 위에 작게 붙입니다. 이름 위에 올린 것은 01 · 17 · 18 세 종이고, 나머지 17종은 이름 아래에 붙습니다.</p></div>
+    </div>
+    <div class="panel spec">
+      <div class="specrow"><b>구성 요소</b><span>① 심볼(교회를 상징하는 그림) ② 교회 이름 「사랑 愛 교회」 ③ 교단명 「대한예수교 장로회」</span></div>
+      <div class="specrow"><b>배치</b><span>이름 글자만으로 된 <em>타이포형 6종</em>(01~04 · 17 · 18) · 심볼을 왼쪽에 둔 <em>가로형 3종</em>(05 · 07 · 16) · 심볼을 위에 둔 <em>세로형 11종</em>(06 · 08~15 · 19 · 20)</span></div>
+      <div class="specrow"><b>교단명 위치</b><span>이름 위 3종(01 · 17 · 18) · 이름 아래 17종</span></div>
+      <div class="specrow"><b>색</b><span>愛는 붉은 계열로 강조 · 검정 한 가지 색만 쓴 단색 시안은 19번</span></div>
+    </div>
+  </section>
+
+  <section class="sec" aria-label="견본 20종">
+    <div class="sechead"><em>20 DESIGNS</em><h2>견본 20종</h2><span>그림을 누르면 크게 열립니다 · 흰 바탕 그대로</span></div>
+    <div class="gal" id="gal">
+      <article class="tile"><a class="shot" href="assets/ministry/logos/logo-01.jpg" target="_blank" rel="noopener" data-lb aria-label="01번 로고 크게 보기"><img src="assets/ministry/logos/logo-01.jpg" alt="사랑 愛 교회 로고 01 — 교단명을 위에 두고 굵은 고딕체로 쓴 타이포" loading="lazy"><span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6M11 8v6M8 11h6"/></svg>크게 보기</span></a>
+        <div class="body"><div class="row1"><span class="code">01</span><h3>타이포 · 교단명 위</h3></div><p>교단명을 위에 두고 「사랑 愛 교회」를 굵은 고딕 계열로. 愛만 짙은 붉은색입니다.</p></div></article>
+      <article class="tile"><a class="shot" href="assets/ministry/logos/logo-02.jpg" target="_blank" rel="noopener" data-lb aria-label="02번 로고 크게 보기"><img src="assets/ministry/logos/logo-02.jpg" alt="사랑 愛 교회 로고 02 — 명조 계열 타이포와 붉은 두 줄 장식" loading="lazy"><span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6M11 8v6M8 11h6"/></svg>크게 보기</span></a>
+        <div class="body"><div class="row1"><span class="code">02</span><h3>명조 타이포 · 교단명 아래</h3></div><p>명조 계열의 단정한 글자. 교단명 양옆에 붉은 두 줄 장식을 넣었습니다.</p></div></article>
+      <article class="tile"><a class="shot" href="assets/ministry/logos/logo-03.jpg" target="_blank" rel="noopener" data-lb aria-label="03번 로고 크게 보기"><img src="assets/ministry/logos/logo-03.jpg" alt="사랑 愛 교회 로고 03 — 붉은 사각형 안에 흰 愛를 넣은 인장형" loading="lazy"><span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6M11 8v6M8 11h6"/></svg>크게 보기</span></a>
+        <div class="body"><div class="row1"><span class="code">03</span><h3>사각 인장 愛</h3></div><p>붉은 사각형 안에 흰 愛를 넣은 인장형. 굵은 고딕으로 「사랑 · 교회」를 나란히 두었습니다.</p></div></article>
+      <article class="tile"><a class="shot" href="assets/ministry/logos/logo-04.jpg" target="_blank" rel="noopener" data-lb aria-label="04번 로고 크게 보기"><img src="assets/ministry/logos/logo-04.jpg" alt="사랑 愛 교회 로고 04 — 붓글씨 한 줄 캘리그래피" loading="lazy"><span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6M11 8v6M8 11h6"/></svg>크게 보기</span></a>
+        <div class="body"><div class="row1"><span class="code">04</span><h3>붓글씨 타이포</h3></div><p>붓으로 쓴 한 줄 캘리그래피. 愛만 붉게 강조하고 교단명은 아래에 두었습니다.</p></div></article>
+
+      <article class="tile"><a class="shot" href="assets/ministry/logos/logo-05.jpg" target="_blank" rel="noopener" data-lb aria-label="05번 로고 크게 보기"><img src="assets/ministry/logos/logo-05.jpg" alt="사랑 愛 교회 로고 05 — 하트에서 십자가로 이어지는 붉은 한 획" loading="lazy"><span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6M11 8v6M8 11h6"/></svg>크게 보기</span></a>
+        <div class="body"><div class="row1"><span class="code">05</span><h3>하트와 십자가</h3></div><p>하트 꼬리에서 시작한 붉은 한 획이 십자가로 이어집니다. 이름은 오른쪽 가로 배치입니다.</p></div></article>
+      <article class="tile"><a class="shot" href="assets/ministry/logos/logo-06.jpg" target="_blank" rel="noopener" data-lb aria-label="06번 로고 크게 보기"><img src="assets/ministry/logos/logo-06.jpg" alt="사랑 愛 교회 로고 06 — 열린 문과 십자가" loading="lazy"><span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6M11 8v6M8 11h6"/></svg>크게 보기</span></a>
+        <div class="body"><div class="row1"><span class="code">06</span><h3>열린 문</h3></div><p>남색 두 짝 문 사이로 십자가 보이는 열린 문 심볼. 이름은 아래 세로 배치입니다.</p></div></article>
+      <article class="tile"><a class="shot" href="assets/ministry/logos/logo-07.jpg" target="_blank" rel="noopener" data-lb aria-label="07번 로고 크게 보기"><img src="assets/ministry/logos/logo-07.jpg" alt="사랑 愛 교회 로고 07 — 두 잎 가운데 흰 십자가" loading="lazy"><span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6M11 8v6M8 11h6"/></svg>크게 보기</span></a>
+        <div class="body"><div class="row1"><span class="code">07</span><h3>두 잎과 십자가</h3></div><p>연두와 초록 두 잎 가운데 흰 십자가. 이름은 오른쪽 가로 배치입니다.</p></div></article>
+      <article class="tile"><a class="shot" href="assets/ministry/logos/logo-08.jpg" target="_blank" rel="noopener" data-lb aria-label="08번 로고 크게 보기"><img src="assets/ministry/logos/logo-08.jpg" alt="사랑 愛 교회 로고 08 — 붉은 주황 아치 세 개 가운데 십자가" loading="lazy"><span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6M11 8v6M8 11h6"/></svg>크게 보기</span></a>
+        <div class="body"><div class="row1"><span class="code">08</span><h3>아치 교회</h3></div><p>붉은 주황 아치 세 개로 된 교회 지붕 한가운데에 십자가를 세웠습니다.</p></div></article>
+
+      <article class="tile"><a class="shot" href="assets/ministry/logos/logo-09.jpg" target="_blank" rel="noopener" data-lb aria-label="09번 로고 크게 보기"><img src="assets/ministry/logos/logo-09.jpg" alt="사랑 愛 교회 로고 09 — 파란 펼친 성경과 책갈피 십자가" loading="lazy"><span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6M11 8v6M8 11h6"/></svg>크게 보기</span></a>
+        <div class="body"><div class="row1"><span class="code">09</span><h3>펼친 성경</h3></div><p>파란 펼친 성경과 갈색 책갈피의 십자가. 이름은 아래 세로 배치입니다.</p></div></article>
+      <article class="tile"><a class="shot" href="assets/ministry/logos/logo-10.jpg" target="_blank" rel="noopener" data-lb aria-label="10번 로고 크게 보기"><img src="assets/ministry/logos/logo-10.jpg" alt="사랑 愛 교회 로고 10 — 올리브색 나무 가운데 십자가" loading="lazy"><span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6M11 8v6M8 11h6"/></svg>크게 보기</span></a>
+        <div class="body"><div class="row1"><span class="code">10</span><h3>나무와 십자가</h3></div><p>올리브색 나무의 세 갈래 잎과 기둥 한가운데에 십자가를 두었습니다.</p></div></article>
+      <article class="tile"><a class="shot" href="assets/ministry/logos/logo-11.jpg" target="_blank" rel="noopener" data-lb aria-label="11번 로고 크게 보기"><img src="assets/ministry/logos/logo-11.jpg" alt="사랑 愛 교회 로고 11 — 푸른 비둘기" loading="lazy"><span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6M11 8v6M8 11h6"/></svg>크게 보기</span></a>
+        <div class="body"><div class="row1"><span class="code">11</span><h3>비둘기</h3></div><p>날개를 편 푸른 비둘기 한 마리. 이름은 명조 계열로 단정하게 썼습니다.</p></div></article>
+      <article class="tile"><a class="shot" href="assets/ministry/logos/logo-12.jpg" target="_blank" rel="noopener" data-lb aria-label="12번 로고 크게 보기"><img src="assets/ministry/logos/logo-12.jpg" alt="사랑 愛 교회 로고 12 — 노란 해와 남색 언덕 위 십자가" loading="lazy"><span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6M11 8v6M8 11h6"/></svg>크게 보기</span></a>
+        <div class="body"><div class="row1"><span class="code">12</span><h3>해와 언덕 위 십자가</h3></div><p>노란 해와 남색 언덕 위에 십자가를 세웠습니다.</p></div></article>
+
+      <article class="tile"><a class="shot" href="assets/ministry/logos/logo-13.jpg" target="_blank" rel="noopener" data-lb aria-label="13번 로고 크게 보기"><img src="assets/ministry/logos/logo-13.jpg" alt="사랑 愛 교회 로고 13 — 자주색 원 안의 십자가와 월계관" loading="lazy"><span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6M11 8v6M8 11h6"/></svg>크게 보기</span></a>
+        <div class="body"><div class="row1"><span class="code">13</span><h3>월계관 원형</h3></div><p>자주색 원 안에 십자가와 월계수 가지를 좌우로 둔 원형 심볼입니다.</p></div></article>
+      <article class="tile"><a class="shot" href="assets/ministry/logos/logo-14.jpg" target="_blank" rel="noopener" data-lb aria-label="14번 로고 크게 보기"><img src="assets/ministry/logos/logo-14.jpg" alt="사랑 愛 교회 로고 14 — 네 조각 스테인드글라스 아치 십자가" loading="lazy"><span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6M11 8v6M8 11h6"/></svg>크게 보기</span></a>
+        <div class="body"><div class="row1"><span class="code">14</span><h3>스테인드글라스</h3></div><p>아치 창을 파랑 · 노랑 · 보라 · 연두 네 조각으로 나눠 가운데 십자가를 남겼습니다.</p></div></article>
+      <article class="tile"><a class="shot" href="assets/ministry/logos/logo-15.jpg" target="_blank" rel="noopener" data-lb aria-label="15번 로고 크게 보기"><img src="assets/ministry/logos/logo-15.jpg" alt="사랑 愛 교회 로고 15 — 두 사람이 하트를 감싼 모습" loading="lazy"><span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6M11 8v6M8 11h6"/></svg>크게 보기</span></a>
+        <div class="body"><div class="row1"><span class="code">15</span><h3>두 사람과 하트</h3></div><p>붉은 사람과 자주색 사람이 하트를 함께 감싼 모습. 愛도 붉게 강조했습니다.</p></div></article>
+      <article class="tile"><a class="shot" href="assets/ministry/logos/logo-16.jpg" target="_blank" rel="noopener" data-lb aria-label="16번 로고 크게 보기"><img src="assets/ministry/logos/logo-16.jpg" alt="사랑 愛 교회 로고 16 — 남색 방패 안의 십자가와 노란 불꽃" loading="lazy"><span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6M11 8v6M8 11h6"/></svg>크게 보기</span></a>
+        <div class="body"><div class="row1"><span class="code">16</span><h3>방패와 불꽃</h3></div><p>남색 방패 안에 흰 십자가와 노란 불꽃. 이름은 오른쪽 가로 배치입니다.</p></div></article>
+
+      <article class="tile"><a class="shot" href="assets/ministry/logos/logo-17.jpg" target="_blank" rel="noopener" data-lb aria-label="17번 로고 크게 보기"><img src="assets/ministry/logos/logo-17.jpg" alt="사랑 愛 교회 로고 17 — 붓 원 안의 愛, 붓글씨 한 줄" loading="lazy"><span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6M11 8v6M8 11h6"/></svg>크게 보기</span></a>
+        <div class="body"><div class="row1"><span class="code">17</span><h3>붓 원</h3></div><p>붓글씨 한 줄, 붉은 붓 원 안에 愛를 두었습니다. 교단명은 위에 있습니다.</p></div></article>
+      <article class="tile"><a class="shot" href="assets/ministry/logos/logo-18.jpg" target="_blank" rel="noopener" data-lb aria-label="18번 로고 크게 보기"><img src="assets/ministry/logos/logo-18.jpg" alt="사랑 愛 교회 로고 18 — 네이비 사랑 교회와 골드 愛의 2단 조합" loading="lazy"><span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6M11 8v6M8 11h6"/></svg>크게 보기</span></a>
+        <div class="body"><div class="row1"><span class="code">18</span><h3>네이비와 골드</h3></div><p>「사랑 교회」는 네이비, 「愛」는 골드로 크게 누른 2단 조합. 교단명은 위에 있습니다.</p></div></article>
+      <article class="tile"><a class="shot" href="assets/ministry/logos/logo-19.jpg" target="_blank" rel="noopener" data-lb aria-label="19번 로고 크게 보기"><img src="assets/ministry/logos/logo-19.jpg" alt="사랑 愛 교회 로고 19 — 검정 익투스 물고기 표시" loading="lazy"><span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6M11 8v6M8 11h6"/></svg>크게 보기</span></a>
+        <div class="body"><div class="row1"><span class="code">19</span><h3>익투스</h3></div><p>초대교회 물고기 표시 익투스. 검정 한 가지 색만으로 된 단색 시안입니다.</p></div></article>
+      <article class="tile"><a class="shot" href="assets/ministry/logos/logo-20.jpg" target="_blank" rel="noopener" data-lb aria-label="20번 로고 크게 보기"><img src="assets/ministry/logos/logo-20.jpg" alt="사랑 愛 교회 로고 20 — 골드 두 손이 받친 자주색 십자가" loading="lazy"><span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6M11 8v6M8 11h6"/></svg>크게 보기</span></a>
+        <div class="body"><div class="row1"><span class="code">20</span><h3>두 손과 십자가</h3></div><p>골드 두 손이 받치고 그 위에 자주색 십자가 서 있습니다.</p></div></article>
+    </div>
+  </section>
+
+  <section class="sec" id="banners" aria-label="현수막 · 배너 제작">
+    <div class="sechead"><em>BANNERS</em><h2>현수막 · 배너 제작 — 절기 현수막</h2><span>한 디자인을 가로 · 정사각 · 세로 세 비율로 나란히</span></div>
+    <div class="tabs" role="tablist" aria-label="절기 현수막 갈래">
+      <button class="tab on" type="button" role="tab" id="tab-jeolgi" aria-controls="panel-jeolgi" aria-selected="true">절기 현수막 <b>8</b></button>
+      <button class="tab" type="button" role="tab" id="tab-gita" aria-controls="panel-gita" aria-selected="false">기타 절기 <b>8</b></button>
+    </div>
+    <div class="panel tabnote">예시 교회는 <b>글로벌비전교회</b>입니다. 절기마다 그 뜻에 맞는 그림을 새로 만들어 얹었고, <b>행사명과 날짜는 모두 예시</b>입니다. 위 칸의 영문 표어와 성경구절 두 줄, 큰 제목, 행사명·날짜, 교회 이름 순서는 16개 절기가 같습니다. 규격은 실제 주문하신 치수를 따랐습니다 — 가로 배너형(강단 현수막) <b>2123×1480mm</b> · 세로 배너형 <b>600×1800mm</b> · 정사각 대형은 주문 시 크기를 정합니다.</div>
+    <div class="tabpanel" id="panel-jeolgi" role="tabpanel" aria-labelledby="tab-jeolgi">
+    <article class="jb" id="jeolgi-01">
+      <div class="jbhead"><span class="jno">01</span><h3>신년</h3><span class="jen">NEW BEGINNING</span><span class="jex">예시</span></div>
+      <div class="jrow">
+      <div class="gcell wide"><a class="gd wide" href="assets/ministry/banners/j01-wide.jpg" target="_blank" rel="noopener" data-gd data-code="01" data-name="신년 · 가로 배너형" data-desc="새 일을 행하시네 · 글로벌비전교회 · 신년 감사예배 1월 1일 (예시)" aria-label="신년 가로 배너형 크게 보기"><img src="assets/ministry/banners/j01-wide.jpg" alt="신년 가로 배너형 예시 — 새 일을 행하시네" loading="lazy"><span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6M11 8v6M8 11h6"/></svg>크게 보기</span></a><span class="gl"><b>가로 배너형</b> · 강단 현수막 2123×1480mm</span></div>
+      <div class="gcell sq"><a class="gd sq" href="assets/ministry/banners/j01-sq.jpg" target="_blank" rel="noopener" data-gd data-code="01" data-name="신년 · 정사각 대형" data-desc="새 일을 행하시네 · 글로벌비전교회 · 신년 감사예배 1월 1일 (예시)" aria-label="신년 정사각 대형 크게 보기"><img src="assets/ministry/banners/j01-sq.jpg" alt="신년 정사각 대형 예시 — 새 일을 행하시네" loading="lazy"><span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6M11 8v6M8 11h6"/></svg>크게 보기</span></a><span class="gl"><b>정사각 대형</b></span></div>
+      <div class="gcell tall"><a class="gd tall" href="assets/ministry/banners/j01-tall.jpg" target="_blank" rel="noopener" data-gd data-code="01" data-name="신년 · 세로 배너형" data-desc="새 일을 행하시네 · 글로벌비전교회 · 신년 감사예배 1월 1일 (예시)" aria-label="신년 세로 배너형 크게 보기"><img src="assets/ministry/banners/j01-tall.jpg" alt="신년 세로 배너형 예시 — 새 일을 행하시네" loading="lazy"><span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6M11 8v6M8 11h6"/></svg>크게 보기</span></a><span class="gl"><b>세로 배너형</b> · 600×1800mm</span></div>
+      </div>
+    </article>
+    <article class="jb" id="jeolgi-02">
+      <div class="jbhead"><span class="jno">02</span><h3>맥추감사주일</h3><span class="jen">FIRST FRUITS</span><span class="jex">예시</span></div>
+      <div class="jrow">
+      <div class="gcell wide"><a class="gd wide" href="assets/ministry/banners/j02-wide.jpg" target="_blank" rel="noopener" data-gd data-code="02" data-name="맥추감사주일 · 가로 배너형" data-desc="첫 열매로 드리는 감사 · 글로벌비전교회 · 맥추감사주일 7월 첫 주일 (예시)" aria-label="맥추감사주일 가로 배너형 크게 보기"><img src="assets/ministry/banners/j02-wide.jpg" alt="맥추감사주일 가로 배너형 예시 — 첫 열매로 드리는 감사" loading="lazy"><span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6M11 8v6M8 11h6"/></svg>크게 보기</span></a><span class="gl"><b>가로 배너형</b> · 강단 현수막 2123×1480mm</span></div>
+      <div class="gcell sq"><a class="gd sq" href="assets/ministry/banners/j02-sq.jpg" target="_blank" rel="noopener" data-gd data-code="02" data-name="맥추감사주일 · 정사각 대형" data-desc="첫 열매로 드리는 감사 · 글로벌비전교회 · 맥추감사주일 7월 첫 주일 (예시)" aria-label="맥추감사주일 정사각 대형 크게 보기"><img src="assets/ministry/banners/j02-sq.jpg" alt="맥추감사주일 정사각 대형 예시 — 첫 열매로 드리는 감사" loading="lazy"><span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6M11 8v6M8 11h6"/></svg>크게 보기</span></a><span class="gl"><b>정사각 대형</b></span></div>
+      <div class="gcell tall"><a class="gd tall" href="assets/ministry/banners/j02-tall.jpg" target="_blank" rel="noopener" data-gd data-code="02" data-name="맥추감사주일 · 세로 배너형" data-desc="첫 열매로 드리는 감사 · 글로벌비전교회 · 맥추감사주일 7월 첫 주일 (예시)" aria-label="맥추감사주일 세로 배너형 크게 보기"><img src="assets/ministry/banners/j02-tall.jpg" alt="맥추감사주일 세로 배너형 예시 — 첫 열매로 드리는 감사" loading="lazy"><span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6M11 8v6M8 11h6"/></svg>크게 보기</span></a><span class="gl"><b>세로 배너형</b> · 600×1800mm</span></div>
+      </div>
+    </article>
+    <article class="jb" id="jeolgi-03">
+      <div class="jbhead"><span class="jno">03</span><h3>고난주일</h3><span class="jen">GREATEST LOVE</span><span class="jex">예시</span></div>
+      <div class="jrow">
+      <div class="gcell wide"><a class="gd wide" href="assets/ministry/banners/j03-wide.jpg" target="_blank" rel="noopener" data-gd data-code="03" data-name="고난주일 · 가로 배너형" data-desc="가장 큰 사랑 여기 있네 · 글로벌비전교회 · 고난주간 특별새벽기도회 3월 22일 ~ 27일 (예시)" aria-label="고난주일 가로 배너형 크게 보기"><img src="assets/ministry/banners/j03-wide.jpg" alt="고난주일 가로 배너형 예시 — 가장 큰 사랑 여기 있네" loading="lazy"><span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6M11 8v6M8 11h6"/></svg>크게 보기</span></a><span class="gl"><b>가로 배너형</b> · 강단 현수막 2123×1480mm</span></div>
+      <div class="gcell sq"><a class="gd sq" href="assets/ministry/banners/j03-sq.jpg" target="_blank" rel="noopener" data-gd data-code="03" data-name="고난주일 · 정사각 대형" data-desc="가장 큰 사랑 여기 있네 · 글로벌비전교회 · 고난주간 특별새벽기도회 3월 22일 ~ 27일 (예시)" aria-label="고난주일 정사각 대형 크게 보기"><img src="assets/ministry/banners/j03-sq.jpg" alt="고난주일 정사각 대형 예시 — 가장 큰 사랑 여기 있네" loading="lazy"><span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6M11 8v6M8 11h6"/></svg>크게 보기</span></a><span class="gl"><b>정사각 대형</b></span></div>
+      <div class="gcell tall"><a class="gd tall" href="assets/ministry/banners/j03-tall.jpg" target="_blank" rel="noopener" data-gd data-code="03" data-name="고난주일 · 세로 배너형" data-desc="가장 큰 사랑 여기 있네 · 글로벌비전교회 · 고난주간 특별새벽기도회 3월 22일 ~ 27일 (예시)" aria-label="고난주일 세로 배너형 크게 보기"><img src="assets/ministry/banners/j03-tall.jpg" alt="고난주일 세로 배너형 예시 — 가장 큰 사랑 여기 있네" loading="lazy"><span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6M11 8v6M8 11h6"/></svg>크게 보기</span></a><span class="gl"><b>세로 배너형</b> · 600×1800mm</span></div>
+      </div>
+    </article>
+    <article class="jb" id="jeolgi-04">
+      <div class="jbhead"><span class="jno">04</span><h3>부활주일</h3><span class="jen">HE IS RISEN</span><span class="jex">예시</span></div>
+      <div class="jrow">
+      <div class="gcell wide"><a class="gd wide" href="assets/ministry/banners/j04-wide.jpg" target="_blank" rel="noopener" data-gd data-code="04" data-name="부활주일 · 가로 배너형" data-desc="그가 살아나셨다 · 글로벌비전교회 · 부활절 감사예배 3월 28일 (예시)" aria-label="부활주일 가로 배너형 크게 보기"><img src="assets/ministry/banners/j04-wide.jpg" alt="부활주일 가로 배너형 예시 — 그가 살아나셨다" loading="lazy"><span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6M11 8v6M8 11h6"/></svg>크게 보기</span></a><span class="gl"><b>가로 배너형</b> · 강단 현수막 2123×1480mm</span></div>
+      <div class="gcell sq"><a class="gd sq" href="assets/ministry/banners/j04-sq.jpg" target="_blank" rel="noopener" data-gd data-code="04" data-name="부활주일 · 정사각 대형" data-desc="그가 살아나셨다 · 글로벌비전교회 · 부활절 감사예배 3월 28일 (예시)" aria-label="부활주일 정사각 대형 크게 보기"><img src="assets/ministry/banners/j04-sq.jpg" alt="부활주일 정사각 대형 예시 — 그가 살아나셨다" loading="lazy"><span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6M11 8v6M8 11h6"/></svg>크게 보기</span></a><span class="gl"><b>정사각 대형</b></span></div>
+      <div class="gcell tall"><a class="gd tall" href="assets/ministry/banners/j04-tall.jpg" target="_blank" rel="noopener" data-gd data-code="04" data-name="부활주일 · 세로 배너형" data-desc="그가 살아나셨다 · 글로벌비전교회 · 부활절 감사예배 3월 28일 (예시)" aria-label="부활주일 세로 배너형 크게 보기"><img src="assets/ministry/banners/j04-tall.jpg" alt="부활주일 세로 배너형 예시 — 그가 살아나셨다" loading="lazy"><span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6M11 8v6M8 11h6"/></svg>크게 보기</span></a><span class="gl"><b>세로 배너형</b> · 600×1800mm</span></div>
+      </div>
+    </article>
+    <article class="jb" id="jeolgi-05">
+      <div class="jbhead"><span class="jno">05</span><h3>대림절</h3><span class="jen">THE LIGHT IS COMING</span><span class="jex">예시</span></div>
+      <div class="jrow">
+      <div class="gcell wide"><a class="gd wide" href="assets/ministry/banners/j05-wide.jpg" target="_blank" rel="noopener" data-gd data-code="05" data-name="대림절 · 가로 배너형" data-desc="오실 주님을 기다리며 · 글로벌비전교회 · 대림절 첫째 주일 11월 28일 (예시)" aria-label="대림절 가로 배너형 크게 보기"><img src="assets/ministry/banners/j05-wide.jpg" alt="대림절 가로 배너형 예시 — 오실 주님을 기다리며" loading="lazy"><span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6M11 8v6M8 11h6"/></svg>크게 보기</span></a><span class="gl"><b>가로 배너형</b> · 강단 현수막 2123×1480mm</span></div>
+      <div class="gcell sq"><a class="gd sq" href="assets/ministry/banners/j05-sq.jpg" target="_blank" rel="noopener" data-gd data-code="05" data-name="대림절 · 정사각 대형" data-desc="오실 주님을 기다리며 · 글로벌비전교회 · 대림절 첫째 주일 11월 28일 (예시)" aria-label="대림절 정사각 대형 크게 보기"><img src="assets/ministry/banners/j05-sq.jpg" alt="대림절 정사각 대형 예시 — 오실 주님을 기다리며" loading="lazy"><span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6M11 8v6M8 11h6"/></svg>크게 보기</span></a><span class="gl"><b>정사각 대형</b></span></div>
+      <div class="gcell tall"><a class="gd tall" href="assets/ministry/banners/j05-tall.jpg" target="_blank" rel="noopener" data-gd data-code="05" data-name="대림절 · 세로 배너형" data-desc="오실 주님을 기다리며 · 글로벌비전교회 · 대림절 첫째 주일 11월 28일 (예시)" aria-label="대림절 세로 배너형 크게 보기"><img src="assets/ministry/banners/j05-tall.jpg" alt="대림절 세로 배너형 예시 — 오실 주님을 기다리며" loading="lazy"><span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6M11 8v6M8 11h6"/></svg>크게 보기</span></a><span class="gl"><b>세로 배너형</b> · 600×1800mm</span></div>
+      </div>
+    </article>
+    <article class="jb" id="jeolgi-06">
+      <div class="jbhead"><span class="jno">06</span><h3>성탄주일</h3><span class="jen">GOD WITH US</span><span class="jex">예시</span></div>
+      <div class="jrow">
+      <div class="gcell wide"><a class="gd wide" href="assets/ministry/banners/j06-wide.jpg" target="_blank" rel="noopener" data-gd data-code="06" data-name="성탄주일 · 가로 배너형" data-desc="오늘 구주가 나셨다 · 글로벌비전교회 · 성탄 감사예배 12월 25일 (예시)" aria-label="성탄주일 가로 배너형 크게 보기"><img src="assets/ministry/banners/j06-wide.jpg" alt="성탄주일 가로 배너형 예시 — 오늘 구주가 나셨다" loading="lazy"><span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6M11 8v6M8 11h6"/></svg>크게 보기</span></a><span class="gl"><b>가로 배너형</b> · 강단 현수막 2123×1480mm</span></div>
+      <div class="gcell sq"><a class="gd sq" href="assets/ministry/banners/j06-sq.jpg" target="_blank" rel="noopener" data-gd data-code="06" data-name="성탄주일 · 정사각 대형" data-desc="오늘 구주가 나셨다 · 글로벌비전교회 · 성탄 감사예배 12월 25일 (예시)" aria-label="성탄주일 정사각 대형 크게 보기"><img src="assets/ministry/banners/j06-sq.jpg" alt="성탄주일 정사각 대형 예시 — 오늘 구주가 나셨다" loading="lazy"><span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6M11 8v6M8 11h6"/></svg>크게 보기</span></a><span class="gl"><b>정사각 대형</b></span></div>
+      <div class="gcell tall"><a class="gd tall" href="assets/ministry/banners/j06-tall.jpg" target="_blank" rel="noopener" data-gd data-code="06" data-name="성탄주일 · 세로 배너형" data-desc="오늘 구주가 나셨다 · 글로벌비전교회 · 성탄 감사예배 12월 25일 (예시)" aria-label="성탄주일 세로 배너형 크게 보기"><img src="assets/ministry/banners/j06-tall.jpg" alt="성탄주일 세로 배너형 예시 — 오늘 구주가 나셨다" loading="lazy"><span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6M11 8v6M8 11h6"/></svg>크게 보기</span></a><span class="gl"><b>세로 배너형</b> · 600×1800mm</span></div>
+      </div>
+    </article>
+    <article class="jb" id="jeolgi-07">
+      <div class="jbhead"><span class="jno">07</span><h3>송구영신예배</h3><span class="jen">NEW YEAR EVE</span><span class="jex">예시</span></div>
+      <div class="jrow">
+      <div class="gcell wide"><a class="gd wide" href="assets/ministry/banners/j07-wide.jpg" target="_blank" rel="noopener" data-gd data-code="07" data-name="송구영신예배 · 가로 배너형" data-desc="새해를 주께 맡기며 · 글로벌비전교회 · 송구영신예배 12월 31일 밤 (예시)" aria-label="송구영신예배 가로 배너형 크게 보기"><img src="assets/ministry/banners/j07-wide.jpg" alt="송구영신예배 가로 배너형 예시 — 새해를 주께 맡기며" loading="lazy"><span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6M11 8v6M8 11h6"/></svg>크게 보기</span></a><span class="gl"><b>가로 배너형</b> · 강단 현수막 2123×1480mm</span></div>
+      <div class="gcell sq"><a class="gd sq" href="assets/ministry/banners/j07-sq.jpg" target="_blank" rel="noopener" data-gd data-code="07" data-name="송구영신예배 · 정사각 대형" data-desc="새해를 주께 맡기며 · 글로벌비전교회 · 송구영신예배 12월 31일 밤 (예시)" aria-label="송구영신예배 정사각 대형 크게 보기"><img src="assets/ministry/banners/j07-sq.jpg" alt="송구영신예배 정사각 대형 예시 — 새해를 주께 맡기며" loading="lazy"><span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6M11 8v6M8 11h6"/></svg>크게 보기</span></a><span class="gl"><b>정사각 대형</b></span></div>
+      <div class="gcell tall"><a class="gd tall" href="assets/ministry/banners/j07-tall.jpg" target="_blank" rel="noopener" data-gd data-code="07" data-name="송구영신예배 · 세로 배너형" data-desc="새해를 주께 맡기며 · 글로벌비전교회 · 송구영신예배 12월 31일 밤 (예시)" aria-label="송구영신예배 세로 배너형 크게 보기"><img src="assets/ministry/banners/j07-tall.jpg" alt="송구영신예배 세로 배너형 예시 — 새해를 주께 맡기며" loading="lazy"><span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6M11 8v6M8 11h6"/></svg>크게 보기</span></a><span class="gl"><b>세로 배너형</b> · 600×1800mm</span></div>
+      </div>
+    </article>
+    <article class="jb" id="jeolgi-08">
+      <div class="jbhead"><span class="jno">08</span><h3>헌신예배</h3><span class="jen">HERE AM I</span><span class="jex">예시</span></div>
+      <div class="jrow">
+      <div class="gcell wide"><a class="gd wide" href="assets/ministry/banners/j08-wide.jpg" target="_blank" rel="noopener" data-gd data-code="08" data-name="헌신예배 · 가로 배너형" data-desc="나를 보내소서 · 글로벌비전교회 · 헌신예배 4월 25일 (예시)" aria-label="헌신예배 가로 배너형 크게 보기"><img src="assets/ministry/banners/j08-wide.jpg" alt="헌신예배 가로 배너형 예시 — 나를 보내소서" loading="lazy"><span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6M11 8v6M8 11h6"/></svg>크게 보기</span></a><span class="gl"><b>가로 배너형</b> · 강단 현수막 2123×1480mm</span></div>
+      <div class="gcell sq"><a class="gd sq" href="assets/ministry/banners/j08-sq.jpg" target="_blank" rel="noopener" data-gd data-code="08" data-name="헌신예배 · 정사각 대형" data-desc="나를 보내소서 · 글로벌비전교회 · 헌신예배 4월 25일 (예시)" aria-label="헌신예배 정사각 대형 크게 보기"><img src="assets/ministry/banners/j08-sq.jpg" alt="헌신예배 정사각 대형 예시 — 나를 보내소서" loading="lazy"><span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6M11 8v6M8 11h6"/></svg>크게 보기</span></a><span class="gl"><b>정사각 대형</b></span></div>
+      <div class="gcell tall"><a class="gd tall" href="assets/ministry/banners/j08-tall.jpg" target="_blank" rel="noopener" data-gd data-code="08" data-name="헌신예배 · 세로 배너형" data-desc="나를 보내소서 · 글로벌비전교회 · 헌신예배 4월 25일 (예시)" aria-label="헌신예배 세로 배너형 크게 보기"><img src="assets/ministry/banners/j08-tall.jpg" alt="헌신예배 세로 배너형 예시 — 나를 보내소서" loading="lazy"><span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6M11 8v6M8 11h6"/></svg>크게 보기</span></a><span class="gl"><b>세로 배너형</b> · 600×1800mm</span></div>
+      </div>
+    </article>
+    </div>
+    <div class="tabpanel" id="panel-gita" role="tabpanel" aria-labelledby="tab-gita" hidden>
+    <article class="jb" id="jeolgi-09">
+      <div class="jbhead"><span class="jno">09</span><h3>추수감사주일</h3><span class="jen">GIVE THANKS</span><span class="jex">예시</span></div>
+      <div class="jrow">
+      <div class="gcell wide"><a class="gd wide" href="assets/ministry/banners/j09-wide.jpg" target="_blank" rel="noopener" data-gd data-code="09" data-name="추수감사주일 · 가로 배너형" data-desc="범사에 감사하라 · 글로벌비전교회 · 추수감사주일 11월 셋째 주일 (예시)" aria-label="추수감사주일 가로 배너형 크게 보기"><img src="assets/ministry/banners/j09-wide.jpg" alt="추수감사주일 가로 배너형 예시 — 범사에 감사하라" loading="lazy"><span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6M11 8v6M8 11h6"/></svg>크게 보기</span></a><span class="gl"><b>가로 배너형</b> · 강단 현수막 2123×1480mm</span></div>
+      <div class="gcell sq"><a class="gd sq" href="assets/ministry/banners/j09-sq.jpg" target="_blank" rel="noopener" data-gd data-code="09" data-name="추수감사주일 · 정사각 대형" data-desc="범사에 감사하라 · 글로벌비전교회 · 추수감사주일 11월 셋째 주일 (예시)" aria-label="추수감사주일 정사각 대형 크게 보기"><img src="assets/ministry/banners/j09-sq.jpg" alt="추수감사주일 정사각 대형 예시 — 범사에 감사하라" loading="lazy"><span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6M11 8v6M8 11h6"/></svg>크게 보기</span></a><span class="gl"><b>정사각 대형</b></span></div>
+      <div class="gcell tall"><a class="gd tall" href="assets/ministry/banners/j09-tall.jpg" target="_blank" rel="noopener" data-gd data-code="09" data-name="추수감사주일 · 세로 배너형" data-desc="범사에 감사하라 · 글로벌비전교회 · 추수감사주일 11월 셋째 주일 (예시)" aria-label="추수감사주일 세로 배너형 크게 보기"><img src="assets/ministry/banners/j09-tall.jpg" alt="추수감사주일 세로 배너형 예시 — 범사에 감사하라" loading="lazy"><span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6M11 8v6M8 11h6"/></svg>크게 보기</span></a><span class="gl"><b>세로 배너형</b> · 600×1800mm</span></div>
+      </div>
+    </article>
+    <article class="jb" id="jeolgi-10">
+      <div class="jbhead"><span class="jno">10</span><h3>성령강림절</h3><span class="jen">PENTECOST</span><span class="jex">예시</span></div>
+      <div class="jrow">
+      <div class="gcell wide"><a class="gd wide" href="assets/ministry/banners/j10-wide.jpg" target="_blank" rel="noopener" data-gd data-code="10" data-name="성령강림절 · 가로 배너형" data-desc="성령이 임하시면 · 글로벌비전교회 · 성령강림절 · 오순절 5월 16일 (예시)" aria-label="성령강림절 가로 배너형 크게 보기"><img src="assets/ministry/banners/j10-wide.jpg" alt="성령강림절 가로 배너형 예시 — 성령이 임하시면" loading="lazy"><span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6M11 8v6M8 11h6"/></svg>크게 보기</span></a><span class="gl"><b>가로 배너형</b> · 강단 현수막 2123×1480mm</span></div>
+      <div class="gcell sq"><a class="gd sq" href="assets/ministry/banners/j10-sq.jpg" target="_blank" rel="noopener" data-gd data-code="10" data-name="성령강림절 · 정사각 대형" data-desc="성령이 임하시면 · 글로벌비전교회 · 성령강림절 · 오순절 5월 16일 (예시)" aria-label="성령강림절 정사각 대형 크게 보기"><img src="assets/ministry/banners/j10-sq.jpg" alt="성령강림절 정사각 대형 예시 — 성령이 임하시면" loading="lazy"><span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6M11 8v6M8 11h6"/></svg>크게 보기</span></a><span class="gl"><b>정사각 대형</b></span></div>
+      <div class="gcell tall"><a class="gd tall" href="assets/ministry/banners/j10-tall.jpg" target="_blank" rel="noopener" data-gd data-code="10" data-name="성령강림절 · 세로 배너형" data-desc="성령이 임하시면 · 글로벌비전교회 · 성령강림절 · 오순절 5월 16일 (예시)" aria-label="성령강림절 세로 배너형 크게 보기"><img src="assets/ministry/banners/j10-tall.jpg" alt="성령강림절 세로 배너형 예시 — 성령이 임하시면" loading="lazy"><span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6M11 8v6M8 11h6"/></svg>크게 보기</span></a><span class="gl"><b>세로 배너형</b> · 600×1800mm</span></div>
+      </div>
+    </article>
+    <article class="jb" id="jeolgi-11">
+      <div class="jbhead"><span class="jno">11</span><h3>종교개혁주일</h3><span class="jen">SOLA SCRIPTURA</span><span class="jex">예시</span></div>
+      <div class="jrow">
+      <div class="gcell wide"><a class="gd wide" href="assets/ministry/banners/j11-wide.jpg" target="_blank" rel="noopener" data-gd data-code="11" data-name="종교개혁주일 · 가로 배너형" data-desc="오직 성경 · 글로벌비전교회 · 종교개혁주일 10월 31일 (예시)" aria-label="종교개혁주일 가로 배너형 크게 보기"><img src="assets/ministry/banners/j11-wide.jpg" alt="종교개혁주일 가로 배너형 예시 — 오직 성경" loading="lazy"><span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6M11 8v6M8 11h6"/></svg>크게 보기</span></a><span class="gl"><b>가로 배너형</b> · 강단 현수막 2123×1480mm</span></div>
+      <div class="gcell sq"><a class="gd sq" href="assets/ministry/banners/j11-sq.jpg" target="_blank" rel="noopener" data-gd data-code="11" data-name="종교개혁주일 · 정사각 대형" data-desc="오직 성경 · 글로벌비전교회 · 종교개혁주일 10월 31일 (예시)" aria-label="종교개혁주일 정사각 대형 크게 보기"><img src="assets/ministry/banners/j11-sq.jpg" alt="종교개혁주일 정사각 대형 예시 — 오직 성경" loading="lazy"><span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6M11 8v6M8 11h6"/></svg>크게 보기</span></a><span class="gl"><b>정사각 대형</b></span></div>
+      <div class="gcell tall"><a class="gd tall" href="assets/ministry/banners/j11-tall.jpg" target="_blank" rel="noopener" data-gd data-code="11" data-name="종교개혁주일 · 세로 배너형" data-desc="오직 성경 · 글로벌비전교회 · 종교개혁주일 10월 31일 (예시)" aria-label="종교개혁주일 세로 배너형 크게 보기"><img src="assets/ministry/banners/j11-tall.jpg" alt="종교개혁주일 세로 배너형 예시 — 오직 성경" loading="lazy"><span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6M11 8v6M8 11h6"/></svg>크게 보기</span></a><span class="gl"><b>세로 배너형</b> · 600×1800mm</span></div>
+      </div>
+    </article>
+    <article class="jb" id="jeolgi-12">
+      <div class="jbhead"><span class="jno">12</span><h3>어버이주일</h3><span class="jen">HONOR YOUR PARENTS</span><span class="jex">예시</span></div>
+      <div class="jrow">
+      <div class="gcell wide"><a class="gd wide" href="assets/ministry/banners/j12-wide.jpg" target="_blank" rel="noopener" data-gd data-code="12" data-name="어버이주일 · 가로 배너형" data-desc="네 부모를 공경하라 · 글로벌비전교회 · 어버이주일 5월 9일 (예시)" aria-label="어버이주일 가로 배너형 크게 보기"><img src="assets/ministry/banners/j12-wide.jpg" alt="어버이주일 가로 배너형 예시 — 네 부모를 공경하라" loading="lazy"><span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6M11 8v6M8 11h6"/></svg>크게 보기</span></a><span class="gl"><b>가로 배너형</b> · 강단 현수막 2123×1480mm</span></div>
+      <div class="gcell sq"><a class="gd sq" href="assets/ministry/banners/j12-sq.jpg" target="_blank" rel="noopener" data-gd data-code="12" data-name="어버이주일 · 정사각 대형" data-desc="네 부모를 공경하라 · 글로벌비전교회 · 어버이주일 5월 9일 (예시)" aria-label="어버이주일 정사각 대형 크게 보기"><img src="assets/ministry/banners/j12-sq.jpg" alt="어버이주일 정사각 대형 예시 — 네 부모를 공경하라" loading="lazy"><span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6M11 8v6M8 11h6"/></svg>크게 보기</span></a><span class="gl"><b>정사각 대형</b></span></div>
+      <div class="gcell tall"><a class="gd tall" href="assets/ministry/banners/j12-tall.jpg" target="_blank" rel="noopener" data-gd data-code="12" data-name="어버이주일 · 세로 배너형" data-desc="네 부모를 공경하라 · 글로벌비전교회 · 어버이주일 5월 9일 (예시)" aria-label="어버이주일 세로 배너형 크게 보기"><img src="assets/ministry/banners/j12-tall.jpg" alt="어버이주일 세로 배너형 예시 — 네 부모를 공경하라" loading="lazy"><span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6M11 8v6M8 11h6"/></svg>크게 보기</span></a><span class="gl"><b>세로 배너형</b> · 600×1800mm</span></div>
+      </div>
+    </article>
+    <article class="jb" id="jeolgi-13">
+      <div class="jbhead"><span class="jno">13</span><h3>스승의주일</h3><span class="jen">HONOR YOUR TEACHERS</span><span class="jex">예시</span></div>
+      <div class="jrow">
+      <div class="gcell wide"><a class="gd wide" href="assets/ministry/banners/j13-wide.jpg" target="_blank" rel="noopener" data-gd data-code="13" data-name="스승의주일 · 가로 배너형" data-desc="가르침에 감사하며 · 글로벌비전교회 · 스승의주일 5월 셋째 주일 (예시)" aria-label="스승의주일 가로 배너형 크게 보기"><img src="assets/ministry/banners/j13-wide.jpg" alt="스승의주일 가로 배너형 예시 — 가르침에 감사하며" loading="lazy"><span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6M11 8v6M8 11h6"/></svg>크게 보기</span></a><span class="gl"><b>가로 배너형</b> · 강단 현수막 2123×1480mm</span></div>
+      <div class="gcell sq"><a class="gd sq" href="assets/ministry/banners/j13-sq.jpg" target="_blank" rel="noopener" data-gd data-code="13" data-name="스승의주일 · 정사각 대형" data-desc="가르침에 감사하며 · 글로벌비전교회 · 스승의주일 5월 셋째 주일 (예시)" aria-label="스승의주일 정사각 대형 크게 보기"><img src="assets/ministry/banners/j13-sq.jpg" alt="스승의주일 정사각 대형 예시 — 가르침에 감사하며" loading="lazy"><span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6M11 8v6M8 11h6"/></svg>크게 보기</span></a><span class="gl"><b>정사각 대형</b></span></div>
+      <div class="gcell tall"><a class="gd tall" href="assets/ministry/banners/j13-tall.jpg" target="_blank" rel="noopener" data-gd data-code="13" data-name="스승의주일 · 세로 배너형" data-desc="가르침에 감사하며 · 글로벌비전교회 · 스승의주일 5월 셋째 주일 (예시)" aria-label="스승의주일 세로 배너형 크게 보기"><img src="assets/ministry/banners/j13-tall.jpg" alt="스승의주일 세로 배너형 예시 — 가르침에 감사하며" loading="lazy"><span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6M11 8v6M8 11h6"/></svg>크게 보기</span></a><span class="gl"><b>세로 배너형</b> · 600×1800mm</span></div>
+      </div>
+    </article>
+    <article class="jb" id="jeolgi-14">
+      <div class="jbhead"><span class="jno">14</span><h3>청소년주일</h3><span class="jen">REMEMBER YOUR CREATOR</span><span class="jex">예시</span></div>
+      <div class="jrow">
+      <div class="gcell wide"><a class="gd wide" href="assets/ministry/banners/j14-wide.jpg" target="_blank" rel="noopener" data-gd data-code="14" data-name="청소년주일 · 가로 배너형" data-desc="청년의 때에 주를 기억하라 · 글로벌비전교회 · 청소년주일 6월 둘째 주일 (예시)" aria-label="청소년주일 가로 배너형 크게 보기"><img src="assets/ministry/banners/j14-wide.jpg" alt="청소년주일 가로 배너형 예시 — 청년의 때에 주를 기억하라" loading="lazy"><span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6M11 8v6M8 11h6"/></svg>크게 보기</span></a><span class="gl"><b>가로 배너형</b> · 강단 현수막 2123×1480mm</span></div>
+      <div class="gcell sq"><a class="gd sq" href="assets/ministry/banners/j14-sq.jpg" target="_blank" rel="noopener" data-gd data-code="14" data-name="청소년주일 · 정사각 대형" data-desc="청년의 때에 주를 기억하라 · 글로벌비전교회 · 청소년주일 6월 둘째 주일 (예시)" aria-label="청소년주일 정사각 대형 크게 보기"><img src="assets/ministry/banners/j14-sq.jpg" alt="청소년주일 정사각 대형 예시 — 청년의 때에 주를 기억하라" loading="lazy"><span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6M11 8v6M8 11h6"/></svg>크게 보기</span></a><span class="gl"><b>정사각 대형</b></span></div>
+      <div class="gcell tall"><a class="gd tall" href="assets/ministry/banners/j14-tall.jpg" target="_blank" rel="noopener" data-gd data-code="14" data-name="청소년주일 · 세로 배너형" data-desc="청년의 때에 주를 기억하라 · 글로벌비전교회 · 청소년주일 6월 둘째 주일 (예시)" aria-label="청소년주일 세로 배너형 크게 보기"><img src="assets/ministry/banners/j14-tall.jpg" alt="청소년주일 세로 배너형 예시 — 청년의 때에 주를 기억하라" loading="lazy"><span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6M11 8v6M8 11h6"/></svg>크게 보기</span></a><span class="gl"><b>세로 배너형</b> · 600×1800mm</span></div>
+      </div>
+    </article>
+    <article class="jb" id="jeolgi-15">
+      <div class="jbhead"><span class="jno">15</span><h3>선교주일</h3><span class="jen">GO AND MAKE DISCIPLES</span><span class="jex">예시</span></div>
+      <div class="jrow">
+      <div class="gcell wide"><a class="gd wide" href="assets/ministry/banners/j15-wide.jpg" target="_blank" rel="noopener" data-gd data-code="15" data-name="선교주일 · 가로 배너형" data-desc="땅 끝까지 증인이 되라 · 글로벌비전교회 · 선교주일 9월 둘째 주일 (예시)" aria-label="선교주일 가로 배너형 크게 보기"><img src="assets/ministry/banners/j15-wide.jpg" alt="선교주일 가로 배너형 예시 — 땅 끝까지 증인이 되라" loading="lazy"><span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6M11 8v6M8 11h6"/></svg>크게 보기</span></a><span class="gl"><b>가로 배너형</b> · 강단 현수막 2123×1480mm</span></div>
+      <div class="gcell sq"><a class="gd sq" href="assets/ministry/banners/j15-sq.jpg" target="_blank" rel="noopener" data-gd data-code="15" data-name="선교주일 · 정사각 대형" data-desc="땅 끝까지 증인이 되라 · 글로벌비전교회 · 선교주일 9월 둘째 주일 (예시)" aria-label="선교주일 정사각 대형 크게 보기"><img src="assets/ministry/banners/j15-sq.jpg" alt="선교주일 정사각 대형 예시 — 땅 끝까지 증인이 되라" loading="lazy"><span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6M11 8v6M8 11h6"/></svg>크게 보기</span></a><span class="gl"><b>정사각 대형</b></span></div>
+      <div class="gcell tall"><a class="gd tall" href="assets/ministry/banners/j15-tall.jpg" target="_blank" rel="noopener" data-gd data-code="15" data-name="선교주일 · 세로 배너형" data-desc="땅 끝까지 증인이 되라 · 글로벌비전교회 · 선교주일 9월 둘째 주일 (예시)" aria-label="선교주일 세로 배너형 크게 보기"><img src="assets/ministry/banners/j15-tall.jpg" alt="선교주일 세로 배너형 예시 — 땅 끝까지 증인이 되라" loading="lazy"><span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6M11 8v6M8 11h6"/></svg>크게 보기</span></a><span class="gl"><b>세로 배너형</b> · 600×1800mm</span></div>
+      </div>
+    </article>
+    <article class="jb" id="jeolgi-16">
+      <div class="jbhead"><span class="jno">16</span><h3>성경주일</h3><span class="jen">THE WORD OF GOD</span><span class="jex">예시</span></div>
+      <div class="jrow">
+      <div class="gcell wide"><a class="gd wide" href="assets/ministry/banners/j16-wide.jpg" target="_blank" rel="noopener" data-gd data-code="16" data-name="성경주일 · 가로 배너형" data-desc="주의 말씀, 내 길의 빛 · 글로벌비전교회 · 성경주일 10월 둘째 주일 (예시)" aria-label="성경주일 가로 배너형 크게 보기"><img src="assets/ministry/banners/j16-wide.jpg" alt="성경주일 가로 배너형 예시 — 주의 말씀, 내 길의 빛" loading="lazy"><span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6M11 8v6M8 11h6"/></svg>크게 보기</span></a><span class="gl"><b>가로 배너형</b> · 강단 현수막 2123×1480mm</span></div>
+      <div class="gcell sq"><a class="gd sq" href="assets/ministry/banners/j16-sq.jpg" target="_blank" rel="noopener" data-gd data-code="16" data-name="성경주일 · 정사각 대형" data-desc="주의 말씀, 내 길의 빛 · 글로벌비전교회 · 성경주일 10월 둘째 주일 (예시)" aria-label="성경주일 정사각 대형 크게 보기"><img src="assets/ministry/banners/j16-sq.jpg" alt="성경주일 정사각 대형 예시 — 주의 말씀, 내 길의 빛" loading="lazy"><span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6M11 8v6M8 11h6"/></svg>크게 보기</span></a><span class="gl"><b>정사각 대형</b></span></div>
+      <div class="gcell tall"><a class="gd tall" href="assets/ministry/banners/j16-tall.jpg" target="_blank" rel="noopener" data-gd data-code="16" data-name="성경주일 · 세로 배너형" data-desc="주의 말씀, 내 길의 빛 · 글로벌비전교회 · 성경주일 10월 둘째 주일 (예시)" aria-label="성경주일 세로 배너형 크게 보기"><img src="assets/ministry/banners/j16-tall.jpg" alt="성경주일 세로 배너형 예시 — 주의 말씀, 내 길의 빛" loading="lazy"><span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.6-4.6M11 8v6M8 11h6"/></svg>크게 보기</span></a><span class="gl"><b>세로 배너형</b> · 600×1800mm</span></div>
+      </div>
+    </article>
+    </div>
+  </section>
+
+  <section class="sec" aria-label="의뢰 방법">
+    <div class="sechead"><em>HOW TO ASK</em><h2>의뢰 방법</h2><span>의뢰와 견적 문의는 「구매 문의」로 받습니다</span></div>
+    <div class="panel cta">
+      <div class="ct">
+        <h3>「구매 문의」에 「로고 · 현수막 · 배너」라고 적어 보내 주세요</h3>
+        <p>엔학고레 「구매 문의」 페이지의 문의 칸에 <b>「로고 · 현수막 · 배너」</b>라고 적어 보내 주시면 담당이 확인해 답을 드립니다. 마음에 드는 시안의 <b>번호</b>를 함께 적어 주시면 좋습니다.</p>
+      </div>
+      <a class="btn" href="apply.html">구매 문의로 가기 →</a>
+    </div>
+  </section>
+
+  <div class="footline"><span>엔학고레 목회지원센터 · 목회 지원</span><span><a href="ministry.html">← 목회 지원으로 돌아가기</a></span></div>
+</div>
+
+<dialog id="lb" aria-label="크게 보기">
+  <img class="lshot" id="lbImg" src="" alt="">
+  <div class="lbar">
+    <div class="ltx"><div class="lrow"><span class="code" id="lbCode">01</span><h4 id="lbName"></h4></div><p id="lbDesc"></p></div>
+    <div class="acts"><a class="open" id="lbOpen" href="#" target="_blank" rel="noopener">원본 파일 열기 →</a><button class="x" type="button" id="lbClose" aria-label="닫기">✕</button></div>
+  </div>
+</dialog>
+<script>
+(function(){
+  var lb = document.getElementById('lb');
+  if (!lb || typeof lb.showModal !== 'function') return;
+  var img = document.getElementById('lbImg'), code = document.getElementById('lbCode'), name = document.getElementById('lbName'),
+      desc = document.getElementById('lbDesc'), open = document.getElementById('lbOpen');
+  document.querySelectorAll('#gal a.shot[data-lb]').forEach(function(a){
+    a.addEventListener('click', function(e){
+      if (e.metaKey || e.ctrlKey || e.shiftKey || e.button === 1) return; // 새 탭으로 열기 허용
+      e.preventDefault();
+      var tile = a.closest('.tile');
+      img.src = a.getAttribute('href');
+      var im = a.querySelector('img');
+      img.alt = im ? im.alt : '';
+      code.textContent = tile.querySelector('.code').textContent;
+      name.textContent = tile.querySelector('h3').textContent;
+      desc.textContent = tile.querySelector('p').textContent;
+      open.href = a.getAttribute('href');
+      lb.showModal();
+    });
+  });
+  document.querySelectorAll('a.gd[data-gd]').forEach(function(a){
+    a.addEventListener('click', function(e){
+      if (e.metaKey || e.ctrlKey || e.shiftKey || e.button === 1) return;
+      e.preventDefault();
+      img.src = a.getAttribute('href');
+      var im = a.querySelector('img');
+      img.alt = im ? im.alt : '';
+      code.textContent = a.dataset.code || '';
+      name.textContent = a.dataset.name || '';
+      desc.textContent = a.dataset.desc || '';
+      open.href = a.getAttribute('href');
+      lb.showModal();
+    });
+  });
+  document.getElementById('lbClose').addEventListener('click', function(){ lb.close(); });
+  lb.addEventListener('click', function(e){ if (e.target === lb) lb.close(); });
+  // ---- 절기 현수막 / 기타 절기 탭 ----
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('.tabs .tab'));
+  var panels = [document.getElementById('panel-jeolgi'), document.getElementById('panel-gita')];
+  function showTab(i, push){
+    tabs.forEach(function(t, k){ t.classList.toggle('on', k === i); t.setAttribute('aria-selected', k === i ? 'true' : 'false'); });
+    panels.forEach(function(p, k){ if (p) p.hidden = k !== i; });
+    if (push && history.replaceState) history.replaceState(null, '', i === 0 ? '#tab-jeolgi' : '#tab-gita');
+  }
+  tabs.forEach(function(t, i){ t.addEventListener('click', function(){ showTab(i, true); }); });
+  function fromHash(){
+    var h = location.hash || '';
+    if (h === '#tab-gita' || h === '#gita') { showTab(1, false); }
+    else if (h === '#tab-jeolgi' || h === '#jeolgi') { showTab(0, false); }
+  }
+  window.addEventListener('hashchange', fromHash);
+  fromHash();
+})();
+</script>
+</body></html>
