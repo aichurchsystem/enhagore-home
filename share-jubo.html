@@ -32,7 +32,12 @@ body:after{content:'';position:absolute;right:-60px;top:-80px;width:900px;height
 /* title */
 .top{margin-top:92px;text-align:center;}
 .top em{display:inline-block;font-style:normal;font-size:12.5px;font-weight:800;letter-spacing:.18em;color:#f6e3b4;background:rgba(244,212,134,.12);border:1px solid rgba(244,212,134,.45);padding:6px 15px;border-radius:999px;}
-.top h1{font-size:60px;font-weight:800;letter-spacing:-.05em;line-height:1.08;margin-top:14px;text-shadow:0 10px 34px rgba(3,18,48,.55);}
+.top h1{font-size:82px;font-weight:900;letter-spacing:-.055em;line-height:1.05;margin-top:16px;text-shadow:0 12px 40px rgba(3,18,48,.62);
+  background:linear-gradient(180deg,#ffffff 0%,#fff6dc 52%,#f4d486 100%);-webkit-background-clip:text;background-clip:text;color:transparent;}
+.top .tfree{margin-top:16px;display:inline-block;font-size:19px;font-weight:800;line-height:1.55;letter-spacing:-.02em;color:#fff;
+  background:linear-gradient(90deg,rgba(244,212,134,.22),rgba(244,212,134,.06));border:2px solid rgba(244,212,134,.6);border-radius:18px;padding:14px 24px;text-shadow:0 2px 10px rgba(4,18,44,.55);}
+.top .tfree b{color:#f6e3b4;font-weight:900;}
+.top .tfree a{color:#f6e3b4;font-weight:900;text-decoration:underline;}
 .top p{font-size:17px;color:rgba(224,236,255,.9);font-weight:500;margin-top:12px;line-height:1.6;}
 .top p b{color:#f6e3b4;font-weight:800;}
 .backlink{display:inline-flex;align-items:center;gap:6px;margin-top:14px;font-size:13.5px;font-weight:700;color:#dbe9ff;text-decoration:none;background:rgba(255,255,255,.10);border:1.5px solid rgba(255,255,255,.32);padding:7px 14px;border-radius:999px;transition:background .2s,color .2s,border-color .2s;}
@@ -73,6 +78,21 @@ body:after{content:'';position:absolute;right:-60px;top:-80px;width:900px;height
   display:flex;flex-direction:column;gap:8px;font-size:13.5px;font-weight:600;color:rgba(224,236,255,.86);line-height:1.55;letter-spacing:-.01em;}
 .specrow{display:flex;gap:14px;}
 .specrow b{flex:none;width:108px;color:#f6e3b4;font-weight:800;}
+
+/* 예시 — 글로벌비전교회로 만든 주보 견본 */
+.exsec{margin-top:34px;}
+.exnote{margin-top:12px;padding:16px 20px;border-radius:18px;font-size:16px;font-weight:700;line-height:1.6;letter-spacing:-.015em;color:#fff;
+  background:linear-gradient(90deg,rgba(244,212,134,.22),rgba(244,212,134,.08));border:2px solid rgba(244,212,134,.65);text-shadow:0 2px 8px rgba(4,18,44,.5);}
+.exnote b{color:#f6e3b4;font-weight:900;}
+.exnote a{color:#f6e3b4;font-weight:900;text-decoration:underline;}
+.exgal{margin-top:16px;display:grid;grid-template-columns:repeat(2,1fr);gap:16px;}
+.exgal a{display:block;position:relative;border-radius:18px;overflow:hidden;text-decoration:none;color:#fff;
+  background:rgba(255,255,255,.10);border:1.5px solid rgba(255,255,255,.32);box-shadow:0 16px 34px rgba(4,18,44,.34);transition:transform .2s ease,background .2s ease;}
+.exgal a:hover{transform:translateY(-3px);background:rgba(255,255,255,.18);}
+.exgal a.wide{grid-column:1 / -1;}
+.exgal img{display:block;width:100%;height:auto;}
+.exgal span{display:block;padding:11px 16px;font-size:14px;font-weight:800;letter-spacing:-.01em;color:#f6e3b4;background:rgba(7,22,52,.55);}
+.exgal span i{font-style:normal;font-weight:600;color:rgba(226,238,255,.82);margin-left:8px;}
 
 /* gallery */
 .sec{margin-top:30px;}
@@ -191,6 +211,7 @@ table.pt td.per{color:rgba(207,224,255,.6);}
     <em>FREE BULLETIN · 무료 주보 템플릿</em>
     <h1>주보 디자인</h1>
     <p>값없이 가져가세요 — A4 <b>3단·2단 주보</b> 빈 바탕 템플릿 <b>표지 40종 · 내지 30종</b>, 300dpi JPG <b>140장</b>.<br>교회 이름·로고·예배 순서는 들어 있지 않아, 각자 교회에 맞게 얹어 인쇄하시면 됩니다.</p>
+    <p class="tfree">교회에서 <b>값없이 내려받아</b> 쓰시는 주보 디자인입니다.<br>인쇄가 필요하신 분은 맨 아래 <a href="#order">주보 인쇄 주문</a>에서 지원하시면 보내 드립니다.</p>
     <a class="backlink" href="share.html">← 무료 지원으로</a>
   </div>
 
@@ -221,6 +242,18 @@ table.pt td.per{color:rgba(207,224,255,.6);}
     <div class="specrow"><b>2단 주보</b><span>A4 가로 297×210mm 반접기 — 표지(바깥면) 40종 · 내지(안쪽면) 30종</span></div>
     <div class="specrow"><b>파일</b><span>300dpi JPG · 표지 2480×3508px · 내지 3508×2480px · 원본 그대로 내려받기</span></div>
     <div class="specrow"><b>내용</b><span>배경 사진·색·문양·테두리·띠만 남긴 빈 바탕 — 교회 이름·로고·글자는 넣어 쓰시면 됩니다.</span></div>
+  </section>
+
+  <section class="exsec" id="example" aria-label="주보 예시 — 글로벌비전교회">
+    <div class="sechead"><em>EXAMPLE</em><h2>예시 — 글로벌비전교회 주보</h2><span>빈 템플릿에 교회 이름·예배 순서·약도를 넣으면 이렇게 됩니다</span></div>
+    <p class="exnote"><b>예시입니다.</b> 글로벌비전교회 주보로 넣어 본 견본이며, 주문하시는 교회의 이름·로고·예배 순서·약도로 바뀝니다. 주보 디자인(템플릿)은 <b>값없이 내려받아</b> 쓰시는 것이고, 인쇄가 필요하신 분은 맨 아래 <a href="#order">주보 인쇄 주문</a>에서 신청하시면 됩니다.</p>
+    <div class="exgal">
+      <a class="wide" href="assets/jubo-ex/ex-3dan-outside.jpg" target="_blank" rel="noopener"><img src="assets/jubo-ex/ex-3dan-outside.jpg" loading="lazy" decoding="async" alt="3단 주보 바깥면 예시 — 초대, 예배시간 안내, 약도, 표지"><span>3단 주보 바깥면 <i>초대 · 예배시간 안내 · 약도 · 표지</i></span></a>
+      <a href="assets/jubo-ex/ex-3dan-inside.jpg" target="_blank" rel="noopener"><img src="assets/jubo-ex/ex-3dan-inside.jpg" loading="lazy" decoding="async" alt="3단 주보 안쪽면 예시 — 예배 순서"><span>3단 주보 안쪽면 <i>예배 순서 · 쓰기면</i></span></a>
+      <a href="assets/jubo-ex/ex-3dan-cover.jpg" target="_blank" rel="noopener"><img src="assets/jubo-ex/ex-3dan-cover.jpg" loading="lazy" decoding="async" alt="3단 주보 표지 패널 예시"><span>표지 패널 <i>사진 · 성경 구절 · 제목 · 교회 정보</i></span></a>
+      <a href="assets/jubo-ex/ex-3dan-map.jpg" target="_blank" rel="noopener"><img src="assets/jubo-ex/ex-3dan-map.jpg" loading="lazy" decoding="async" alt="약도 패널 예시"><span>약도 패널 <i>찾아오는 길 · 지하철 출구 안내</i></span></a>
+      <a href="assets/jubo-ex/ex-3dan-order.jpg" target="_blank" rel="noopener"><img src="assets/jubo-ex/ex-3dan-order.jpg" loading="lazy" decoding="async" alt="예배 순서 패널 예시"><span>예배 순서 패널 <i>주일예배 순서 01~10</i></span></a>
+    </div>
   </section>
 
   <section class="sec" id="3dan-cover" data-stage="3dan" data-kind="cover" data-count="40">
