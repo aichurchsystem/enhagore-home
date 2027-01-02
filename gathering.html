@@ -17,15 +17,15 @@ body:after{content:'';position:absolute;right:-60px;top:-80px;width:900px;height
 .wrap{position:relative;z-index:2;min-height:1080px;display:flex;flex-direction:column;padding:0 56px 46px;}
 
 .hd{position:relative;height:0;z-index:10;}
-.hd .brand{position:absolute;left:0;top:20px;display:flex;align-items:center;gap:10px;text-decoration:none;}
-.hd .brand img{height:44px;width:auto;display:block;}
-.hd nav{position:absolute;top:14px;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:20px;height:70px;padding:0 24px 0 30px;border-radius:999px;white-space:nowrap;
-  background:rgba(255,255,255,.16);backdrop-filter:blur(22px) saturate(1.6);-webkit-backdrop-filter:blur(22px) saturate(1.6);
-  border:1.5px solid rgba(255,255,255,.5);box-shadow:0 18px 40px rgba(4,20,52,.38),inset 0 1px 0 rgba(255,255,255,.55);}
-.hd nav a{font-size:16.5px;font-weight:700;letter-spacing:-.035em;color:#eaf2ff;text-decoration:none;transition:color .2s,background .2s;}
+.hd .brand{position:absolute;left:0;top:11px;display:flex;align-items:center;gap:10px;text-decoration:none;}
+.hd .brand img{height:16px;width:auto;display:block;}
+.hd nav{position:absolute;top:0;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:4px;height:44px;padding:0 10px;border-radius:999px;white-space:nowrap;
+  background:rgba(7,22,52,.80);backdrop-filter:blur(18px) saturate(1.4);-webkit-backdrop-filter:blur(18px) saturate(1.4);
+  border:1.5px solid rgba(255,255,255,.26);box-shadow:0 18px 40px rgba(4,20,52,.38),inset 0 1px 0 rgba(255,255,255,.55);}
+.hd nav a{display:inline-flex;align-items:center;height:32px;padding:0 13px;border-radius:999px;font-size:18px;font-weight:700;letter-spacing:-.035em;color:#eaf2ff;text-decoration:none;transition:color .2s,background .2s;}
 .hd nav a:hover{color:#fff;}
-.hd nav a.on{background:#fff;color:#12377e;padding:11px 22px;border-radius:999px;box-shadow:0 10px 22px rgba(4,20,54,.34);}
-.hd nav a.acct{font-size:15px;font-weight:600;color:#cfe0ff;padding-left:20px;border-left:1.5px solid rgba(255,255,255,.35);}
+.hd nav a.on{background:#fff;color:#12377e;border-radius:999px;box-shadow:0 10px 22px rgba(4,20,54,.34);}
+.hd nav a.acct{font-size:15px;font-weight:600;color:#cfe0ff;padding:0 8px 0 14px;border-left:1.5px solid rgba(255,255,255,.35);}
 
 .top{margin-top:104px;text-align:center;}
 .top em{display:inline-block;font-style:normal;font-size:12.5px;font-weight:800;letter-spacing:.18em;color:#dbe9ff;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.34);padding:6px 15px;border-radius:999px;}
@@ -61,6 +61,15 @@ body:after{content:'';position:absolute;right:-60px;top:-80px;width:900px;height
 .cta .where{font-size:15px;font-weight:600;color:rgba(224,236,255,.9);line-height:1.5;}
 .cta .where b{display:inline;font-size:16px;color:#f4d486;}
 
+.card.link{text-decoration:none;color:inherit;cursor:pointer;}
+.card.link .more{margin-left:auto;color:#f4d486;font-weight:800;}
+
+.mapsec{margin-top:26px;border-radius:24px;overflow:hidden;border:1.5px solid rgba(255,255,255,.34);box-shadow:0 22px 50px rgba(2,12,36,.45);background:#0a1e44;}
+.maphead{display:flex;align-items:center;gap:14px;padding:16px 22px;background:linear-gradient(120deg,rgba(19,62,138,.95),rgba(11,38,92,.95));border-bottom:1px solid rgba(255,255,255,.18);}
+.maphead b{font-size:24px;font-weight:800;letter-spacing:-.03em;color:#fff;flex:none;}
+.maphead span{font-size:14px;font-weight:600;color:rgba(224,236,255,.85);}
+.mapsec img{display:block;width:100%;height:auto;}
+
 .footline{flex:none;display:flex;justify-content:space-between;padding-top:24px;font-size:12.5px;color:rgba(213,228,255,.68);}
 </style><script src="fit.js" defer></script>
 <script src="assets/js/member.js?v=20261231a" defer></script>
@@ -89,15 +98,15 @@ body:after{content:'';position:absolute;right:-60px;top:-80px;width:900px;height
         <div class="meta"><i>◆</i> 글로벌비전교회</div>
       </div>
     </div>
-    <div class="card">
+    <a class="card link" href="gathering-prayer.html">
       <div class="ph"><img src="assets/card-youth.jpg" alt=""><span class="day">화</span></div>
       <div class="tx">
         <div class="when">매주 화요일 · 저녁 6시</div>
         <h3>다음 세대 기도 모임</h3>
         <div class="sub">다음 세대를 위해 함께 무릎 꿇는<br>기도의 자리입니다.</div>
-        <div class="meta"><i>◆</i> 글로벌비전교회</div>
+        <div class="meta"><i>◆</i> 글로벌비전교회 <span class="more">자세히 보기 →</span></div>
       </div>
-    </div>
+    </a>
     <div class="card">
       <div class="ph"><img src="assets/np-pulpit.jpg" alt=""><span class="day">목</span></div>
       <div class="tx">
@@ -114,8 +123,13 @@ body:after{content:'';position:absolute;right:-60px;top:-80px;width:900px;height
     <span class="line"></span>
     <div class="where"><b>글로벌비전교회</b><br>매주 월 · 화 · 목 저녁 6시</div>
     <span class="line"></span>
-    <a class="tel" href="tel:01053283683">전화 문의</a>
+    <a class="tel" href="mailto:pjy53283683@gmail.com">이메일 문의</a>
   </div>
+
+  <section class="mapsec">
+    <div class="maphead"><b>오시는 길</b><span>글로벌비전교회 · 서울 광진구 구의강변로3가길 33, 상가 2층 (구의역 3번 출구 도보 8분 · 강변역 4번 출구 도보 11분)</span></div>
+    <img src="assets/map-blue.jpg" alt="글로벌비전교회 약도">
+  </section>
 
   <div class="footline"><span>엔학고레 목회지원센터 · 정기 모임</span><span>매주 월 · 화 · 목 저녁 6시</span></div>
 </div>

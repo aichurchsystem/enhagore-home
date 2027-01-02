@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+x — 엔학고레 목회지원센터</title>
+<link rel="icon" href="assets/favicon.svg">
+<style>
+@font-face{font-family:P;src:url('assets/fonts/Pretendard.woff2') format('woff2');font-weight:100 900;}
+*{box-sizing:border-box;margin:0;padding:0;font-family:P,'Noto Sans KR',sans-serif;}
+html{background:#0c2a5e;overflow-x:hidden;}
+body{width:1440px;margin:0 auto;min-height:1080px;color:#fff;position:relative;overflow:hidden;
+  background:#164a86 url('assets/city-day.jpg') center 38%/cover no-repeat;}
+body:before{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(24,78,146,.16) 0%,rgba(14,52,108,.30) 30%,rgba(12,44,96,.55) 48%,rgba(7,24,56,.84) 100%);}
+body:after{content:'';position:absolute;right:-60px;top:-80px;width:900px;height:700px;background:radial-gradient(closest-side,rgba(70,140,255,.34),rgba(70,140,255,0) 72%);pointer-events:none;}
+.bgc{position:absolute;left:0;top:0;width:1440px;z-index:0;-webkit-mask-image:linear-gradient(180deg,#000 55%,rgba(0,0,0,0) 96%);mask-image:linear-gradient(180deg,#000 55%,rgba(0,0,0,0) 96%);}
+.bgc img{width:100%;display:block;}
+.bgc:after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,38,86,.34) 0%,rgba(10,38,86,.55) 55%,rgba(9,32,72,.9) 100%);}
+.wrap{position:relative;z-index:2;min-height:1080px;display:flex;flex-direction:column;padding:0 56px 46px;}
+
+.hd{position:relative;height:0;z-index:10;}
+.hd .brand{position:absolute;left:0;top:11px;display:flex;align-items:center;gap:10px;text-decoration:none;}
+.hd .brand img{height:16px;width:auto;display:block;}
+.hd nav{position:absolute;top:0;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:4px;height:44px;padding:0 10px;border-radius:999px;white-space:nowrap;
+  background:rgba(7,22,52,.80);backdrop-filter:blur(18px) saturate(1.4);-webkit-backdrop-filter:blur(18px) saturate(1.4);
+  border:1.5px solid rgba(255,255,255,.26);box-shadow:0 18px 40px rgba(4,20,52,.38),inset 0 1px 0 rgba(255,255,255,.55);}
+.hd nav a{display:inline-flex;align-items:center;height:32px;padding:0 13px;border-radius:999px;font-size:18px;font-weight:700;letter-spacing:-.035em;color:#eaf2ff;text-decoration:none;transition:color .2s,background .2s;}
+.hd nav a:hover{color:#fff;}
+.hd nav a.on{background:#fff;color:#12377e;border-radius:999px;box-shadow:0 10px 22px rgba(4,20,54,.34);}
+.hd nav a.acct{font-size:15px;font-weight:600;color:#cfe0ff;padding:0 8px 0 14px;border-left:1.5px solid rgba(255,255,255,.35);}
+
+.top{margin-top:104px;text-align:center;}
+.top em{display:inline-block;font-style:normal;font-size:12.5px;font-weight:800;letter-spacing:.18em;color:#dbe9ff;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.34);padding:6px 15px;border-radius:999px;}
+.top h1{font-size:58px;font-weight:800;letter-spacing:-.05em;line-height:1.08;margin-top:12px;text-shadow:0 10px 34px rgba(3,18,48,.55);}
+.top p{font-size:17px;color:rgba(228,238,255,.9);font-weight:600;margin-top:12px;}
+.top p b{color:#f4d486;}
+
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:34px;}
+.card{position:relative;display:flex;flex-direction:column;overflow:hidden;border-radius:26px;height:470px;
+  background:rgba(255,255,255,.11);backdrop-filter:blur(20px) saturate(1.45);-webkit-backdrop-filter:blur(20px) saturate(1.45);
+  border:1.5px solid rgba(255,255,255,.44);box-shadow:0 22px 50px rgba(3,18,48,.34),inset 0 1px 0 rgba(255,255,255,.5);
+  transition:transform .3s cubic-bezier(.2,.8,.2,1),background .3s,box-shadow .3s,border-color .3s;}
+.card:hover{transform:translateY(-6px) scale(1.02);border-color:rgba(246,214,130,.75);}
+.card .ph{height:210px;flex:none;position:relative;overflow:visible;}
+.card .ph img{width:100%;height:100%;object-fit:cover;display:block;}
+.card .ph:after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,28,66,.05) 30%,rgba(10,36,80,.7) 100%);}
+.card .day{position:absolute;left:22px;bottom:-30px;z-index:3;width:74px;height:74px;border-radius:22px;display:flex;align-items:center;justify-content:center;
+  background:linear-gradient(160deg,#fff,#e6efff);color:#12377e;font-size:38px;font-weight:800;letter-spacing:-.04em;box-shadow:0 14px 30px rgba(4,20,54,.45);}
+.card .tx{padding:44px 24px 22px;display:flex;flex-direction:column;flex:1;}
+.card .when{font-size:13px;font-weight:800;letter-spacing:.06em;color:#f4d486;}
+.card h3{font-size:30px;font-weight:800;letter-spacing:-.045em;line-height:1.2;margin-top:6px;}
+.card .sub{font-size:15px;color:rgba(224,236,255,.86);font-weight:600;margin-top:10px;line-height:1.6;}
+.card .meta{margin-top:auto;padding-top:14px;border-top:1px solid rgba(255,255,255,.24);font-size:14px;font-weight:700;color:#eaf2ff;display:flex;gap:8px;align-items:center;}
+.card .meta i{font-style:normal;color:#f4d486;}
+
+.cta{margin-top:26px;display:flex;align-items:center;justify-content:center;gap:18px;padding:22px 30px;border-radius:24px;
+  background:linear-gradient(120deg,rgba(19,62,138,.88),rgba(11,38,92,.9));border:1.5px solid rgba(246,214,130,.6);
+  box-shadow:0 22px 50px rgba(2,12,36,.5),inset 0 1px 0 rgba(255,255,255,.25);}
+.cta small{font-size:14px;font-weight:700;letter-spacing:.04em;color:#cfe0ff;display:block;margin-bottom:4px;}
+.cta b{font-size:34px;font-weight:800;letter-spacing:-.02em;color:#fff;}
+.cta .tel{display:inline-block;text-decoration:none;font-size:16px;font-weight:800;color:#12377e;background:#fff;padding:13px 24px;border-radius:999px;box-shadow:0 10px 24px rgba(4,20,54,.4);}
+.cta .line{width:1px;height:46px;background:rgba(255,255,255,.3);}
+.cta .where{font-size:15px;font-weight:600;color:rgba(224,236,255,.9);line-height:1.5;}
+.cta .where b{display:inline;font-size:16px;color:#f4d486;}
+
+.card.link{text-decoration:none;color:inherit;cursor:pointer;}
+.card.link .more{margin-left:auto;color:#f4d486;font-weight:800;}
+
+.mapsec{margin-top:26px;border-radius:24px;overflow:hidden;border:1.5px solid rgba(255,255,255,.34);box-shadow:0 22px 50px rgba(2,12,36,.45);background:#0a1e44;}
+.maphead{display:flex;align-items:center;gap:14px;padding:16px 22px;background:linear-gradient(120deg,rgba(19,62,138,.95),rgba(11,38,92,.95));border-bottom:1px solid rgba(255,255,255,.18);}
+.maphead b{font-size:24px;font-weight:800;letter-spacing:-.03em;color:#fff;flex:none;}
+.maphead span{font-size:14px;font-weight:600;color:rgba(224,236,255,.85);}
+.mapsec img{display:block;width:100%;height:auto;}
+
+.footline{flex:none;display:flex;justify-content:space-between;padding-top:24px;font-size:12.5px;color:rgba(213,228,255,.68);}
+
+.purpose{margin-top:30px;display:grid;grid-template-columns:1.25fr 1fr;gap:20px;}
+.pbox{border-radius:24px;padding:28px 30px;background:rgba(255,255,255,.10);border:1.5px solid rgba(255,255,255,.34);backdrop-filter:blur(18px);box-shadow:0 22px 50px rgba(3,18,48,.34);}
+.pbox .lab{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.16em;color:#0f2a5a;background:linear-gradient(172deg,#fff3cf,#f4d486);padding:5px 12px;border-radius:999px;}
+.pbox h2{font-size:30px;font-weight:800;letter-spacing:-.035em;margin-top:14px;}
+.pbox p{font-size:16.5px;line-height:1.8;color:rgba(228,238,255,.92);font-weight:500;margin-top:12px;}
+.pbox p b{color:#f4d486;font-weight:800;}
+.pbox ul{list-style:none;margin-top:14px;}
+.pbox li{position:relative;padding-left:18px;font-size:16px;line-height:1.75;color:rgba(232,241,255,.92);font-weight:600;margin-top:8px;}
+.pbox li:before{content:'';position:absolute;left:0;top:10px;width:7px;height:7px;border-radius:2px;background:#f4d486;}
+.whenbox{margin-top:20px;display:flex;align-items:center;gap:16px;padding:20px 28px;border-radius:22px;background:linear-gradient(120deg,rgba(19,62,138,.9),rgba(11,38,92,.92));border:1.5px solid rgba(246,214,130,.55);}
+.whenbox b{font-size:26px;font-weight:800;color:#fff;}
+.whenbox span{font-size:15.5px;font-weight:600;color:rgba(224,236,255,.9);}
+.backline{margin-top:24px;}
+.backline a{display:inline-flex;align-items:center;gap:6px;font-size:14.5px;font-weight:800;color:#12377e;background:#fff;padding:11px 22px;border-radius:999px;text-decoration:none;box-shadow:0 10px 24px rgba(4,20,54,.4);}
+</style><script src="fit.js" defer></script>
+<script src="assets/js/member.js?v=20261231a" defer></script>
+</head>
+<body>
+<div class="bgc"><img src="assets/hero-church.png" alt=""></div>
+<div class="wrap">
+  <header class="hd">
+    <a class="brand" href="index.html"><img src="assets/enhagore-logo-white.svg" alt="엔학고레 목회지원센터"></a>
+    <nav><a href="about.html">엔학고레 소개</a><a href="share.html">무료 지원</a><a href="ministry.html">목회 지원</a><a href="news.html">소식</a><a class="on" href="gathering.html">정기 모임</a><a href="lecture.html">AI 강의</a><a href="#">동역 신청</a><a href="board.html">동역자 게시판</a><a class="acct" href="account.html">회원가입 · 로그인</a></nav>
+  </header>
+
+  <div class="top">
+    <em>PRAYER · 화요일 · 저녁 6시</em>
+    <h1>다음 세대 기도 모임</h1>
+    <p>다음 세대를 위해 함께 무릎 꿇는 기도의 자리입니다.</p>
+  </div>
+
+  <div class="purpose">
+    <div class="pbox">
+      <span class="lab">취지</span>
+      <h2>다음 세대가 주님 앞에 서도록, 우리가 먼저 무릎 꿇습니다.</h2>
+      <p>청소년과 청년들이 복음 안에서 흔들리지 않고 서려면, 그 뒤에 기도하는 사람들이 있어야 합니다. <b>다음 세대 기도 모임</b>은 아이들의 이름과 사정을 하나님 앞에 가지고 나아가, 함께 기도하고 함께 울고 함께 기뻐하는 자리입니다.</p>
+      <p>기도는 사람을 세우는 가장 오래된 사역입니다. 이 자리에서 드린 기도가 오늘의 청소년을 붙들고, 내일의 교회를 세운다고 믿습니다.</p>
+    </div>
+    <div class="pbox">
+      <span class="lab">기도 제목</span>
+      <h2>이런 것들을 함께 기도합니다</h2>
+      <ul>
+        <li>다음 세대가 말씀 안에서 자기 신앙을 세우도록</li>
+        <li>학교와 친구 관계 가운데 지치지 않도록</li>
+        <li>부모와 교회의 사역자가 낙심하지 않도록</li>
+        <li>다음 세대를 섬길 사역자가 세워지도록</li>
+        <li>아이들의 이름을 하나하나 불러 기도합니다</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="whenbox">
+    <b>매주 화요일 · 저녁 6시</b>
+    <span>글로벌비전교회 · 서울 광진구 구의강변로3가길 33, 상가 2층</span>
+  </div>
+
+  <div class="backline"><a href="gathering.html">← 정기 모임으로</a></div>
+
+  <div class="footline"><span>엔학고레 목회지원센터 · 정기 모임</span><span>다음 세대 기도 모임 · 매주 화요일 저녁 6시</span></div>
+</div>
+</body></html>
