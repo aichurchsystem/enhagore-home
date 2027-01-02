@@ -39,7 +39,8 @@
   function discValue() { var r = document.querySelector('input[name="disc"]:checked'); return r ? r.value : 'none'; }
   function chosenDiscount() {
     var m = state.member;
-    if (m && m.churchStatus === 'approved' && m.discountRate > 0) return { rate: m.discountRate, kind: m.churchKind, auto: true };
+    if (!m) return { rate: 0, kind: 'none', auto: false };  /* 비회원 — 할인 없음(정가) */
+    if (m.churchStatus === 'approved' && m.discountRate > 0) return { rate: m.discountRate, kind: m.churchKind, auto: true };
     var v = discValue(), dc = dcRates();
     if (v === 'church') return { rate: dc.church, kind: 'church', auto: false, pending: true };
     if (v === 'worker') return { rate: dc.worker, kind: 'worker', auto: false, pending: true };
@@ -85,7 +86,12 @@
     fillQtys();
   }
 
-  function toggleVerify() { $('#verifyBox').hidden = discValue() === 'none'; }
+  function toggleVerify() { $('#verifyBox').hidden = !state.member || discValue() === 'none'; }
+  function showGuestDisc(on) { var g = $('#discGuest'); if (g) g.hidden = !on; }
+  function resetGuestDisc() {
+    var noneR = document.querySelector('input[name="disc"][value="none"]');
+    if (noneR) noneR.checked = true;
+  }
 
   function paintSum() {
     var c = currentOpt(), box = $('#osum');
@@ -122,11 +128,19 @@
     var m = E.state.member;
     state.member = m;
     if (!m) {
+      /* 비회원 — 로그인 없이 바로 신청. 할인 등급은 보이지만 누르면 로그인 안내가 뜬다 */
       $('#orderLogin').hidden = false;
-      $('#orderForm').hidden = true;
+      $('#orderForm').hidden = false;
       $('#myBox').hidden = true;
+      $('#discAuto').hidden = true;
+      $('#discOpts').hidden = false;
+      $('#discNote').textContent = '한 가지만 적용됩니다 — 교회 등록 30% 또는 사역자 10%';
+      resetGuestDisc();
+      $('#verifyBox').hidden = true;
+      paintSum();
       return;
     }
+    showGuestDisc(false);
     $('#orderLogin').hidden = true;
     $('#orderForm').hidden = false;
     if (!$('#oName').value) $('#oName').value = m.name || '';
@@ -259,6 +273,7 @@
     var receive = $('#oReceive').value;
     var address = $('#oAddr').value.trim();
     if (!name) { msg('이름을 적어 주세요.'); $('#oName').focus(); return; }
+    if (!phone && !state.member) { msg('연락처를 적어 주세요.'); $('#oPhone').focus(); return; }
     if (receive === '택배' && !address) { msg('받으실 주소를 적어 주세요.'); $('#oAddr').focus(); return; }
     var payload = {
       kind: c.kind,
@@ -323,7 +338,16 @@
   if (bCover) bCover.addEventListener('change', paintSum);
   if (bInner) bInner.addEventListener('change', paintSum);
   var radios = document.querySelectorAll('input[name="disc"]');
-  for (var i = 0; i < radios.length; i++) radios[i].addEventListener('change', function () { toggleVerify(); paintSum(); });
+  for (var i = 0; i < radios.length; i++) radios[i].addEventListener('change', function () {
+    if (!state.member && this.value !== 'none') {
+      /* 비회원 — 선택되지 않고 일반으로 돌아가 로그인 안내를 보여 준다 */
+      resetGuestDisc();
+      showGuestDisc(true);
+      toggleVerify(); paintSum();
+      return;
+    }
+    toggleVerify(); paintSum();
+  });
   $('#oReceive').addEventListener('change', function () {
     $('#addrFld').hidden = this.value !== '택배';
   });

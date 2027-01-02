@@ -97,7 +97,7 @@
         '<td><b>' + kind + '</b> · ' + esc(tpl || '') + '<span class="sub">' + esc(o.optionLabel) + '</span>' +
           (o.verifyKind !== 'none' ? '<span class="sub">할인 확인 신청: ' + esc(kindLabel(o.verifyKind)) + '</span>' : '') + '</td>' +
         '<td class="amt">' + amount + '</td>' +
-        '<td><b>' + esc(o.name) + '</b>' + (o.church ? '<span class="sub">' + esc(o.church) + '</span>' : '') + '<span class="sub">' + esc(o.phone) + '</span></td>' +
+        '<td>' + (o.memberId ? '' : '<span class="badge b-guest" style="margin-right:5px">비회원</span>') + '<b>' + esc(o.name) + '</b>' + (o.church ? '<span class="sub">' + esc(o.church) + '</span>' : '') + '<span class="sub">' + esc(o.phone) + '</span></td>' +
         '<td>' + esc(o.receive) + (o.address ? '<span class="sub">' + esc(o.address) + '</span>' : '') + '</td>' +
         '<td>' + esc(o.note || '') + '</td>' +
         '<td>' + sel + '<input class="an" type="text" maxlength="500" value="' + esc(o.adminNote || '') + '" placeholder="관리 메모">' +
