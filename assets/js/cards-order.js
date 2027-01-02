@@ -14,6 +14,7 @@
   if (!cat || !E) return;
 
   var oKind = $('#oKind'), oTpl = $('#oTpl'), oPaper = $('#oPaper'), oQty = $('#oQty');
+  var bStage = $('#bStage'), bCover = $('#bCover'), bInner = $('#bInner'), btplFld = $('#btplFld');
 
   function esc(s) {
     return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
@@ -56,6 +57,22 @@
     oQty.innerHTML = h;
     paintSum();
   }
+  function pad2(n) { return (n < 10 ? '0' : '') + n; }
+  function fillBulletinTpl() {
+    if (!bCover || !bInner) return;
+    if (!bCover.options.length) {
+      var hc = '', hi = '';
+      for (var c = 1; c <= 40; c++) hc += '<option value="' + pad2(c) + '">표지 ' + pad2(c) + '번</option>';
+      for (var d = 1; d <= 30; d++) hi += '<option value="' + pad2(d) + '">내지 ' + pad2(d) + '번</option>';
+      bCover.innerHTML = hc; bInner.innerHTML = hi;
+      bCover.value = '07'; bInner.value = '01';
+    }
+  }
+  function bulletinLabel() {
+    if (!bCover || !bInner) return '';
+    var ct = bCover.options[bCover.selectedIndex], it = bInner.options[bInner.selectedIndex];
+    return (bStage ? bStage.value : '3단') + ' 주보 · ' + (ct ? ct.textContent : '표지 07번') + ' · ' + (it ? it.textContent : '내지 01번');
+  }
   function fillPapers() {
     var kind = oKind.value;
     var groups = groupList(kind);
@@ -63,6 +80,8 @@
     for (var i = 0; i < groups.length; i++) h += '<option value="' + esc(groups[i].key) + '">' + esc(groups[i].group) + '</option>';
     oPaper.innerHTML = h;
     $('#tplFld').hidden = kind !== 'card';
+    if (btplFld) btplFld.hidden = kind !== 'bulletin';
+    fillBulletinTpl();
     fillQtys();
   }
 
@@ -80,11 +99,13 @@
     if (c.kind === 'card') {
       var tsel = oTpl.options[oTpl.selectedIndex];
       tpl = tsel ? (' · ' + tsel.textContent) : '';
+    } else if (c.kind === 'bulletin') {
+      tpl = ' · ' + bulletinLabel();
     }
-    h += '<div class="srow"><span>상품</span><b>' + esc(c.group.group) + ' · ' + o.qty.toLocaleString('ko-KR') + (c.kind === 'bulletin' ? '부' : '장') + esc(tpl) + '</b></div>';
-    h += '<div class="srow"><span>정가</span><b>' + won(o.list) + '</b></div>';
+    h += '<div class="srow"><span>상품</span><b>' + esc(c.kind === 'bulletin' ? '주보 인쇄 (A4 양면 · 백색모조 80g)' : c.group.group) + ' · ' + o.qty.toLocaleString('ko-KR') + (c.kind === 'bulletin' ? '부' : '장') + esc(tpl) + '</b></div>';
+    h += '<div class="srow"><span>정가</span><b>' + (d.auto ? '<s>' + won(o.list) + '</s>' : won(o.list)) + '</b></div>';
     if (d.auto) {
-      h += '<div class="srow disc"><span>할인 — ' + (d.kind === 'church' ? '교회 등록 ' + dc.church + '%' : '사역자(교육자) ' + dc.worker + '%') + ' (자동 적용)</span><b>−' + won(o.list - applied) + '</b></div>';
+      h += '<div class="srow disc"><span>' + (d.kind === 'church' ? '교회 등록 ' + dc.church + '%' : '사역자(교육자) ' + dc.worker + '%') + ' → ' + won(applied) + ' (자동 적용)</span><b>−' + won(o.list - applied) + '</b></div>';
     } else if (d.pending) {
       var after = Math.round(o.list * (100 - d.rate) / 100);
       h += '<div class="srow pend"><span>확인 대기 — ' + (d.kind === 'church' ? '교회 등록 ' + dc.church + '%' : '사역자 ' + dc.worker + '%') + ' 승인 뒤 자동 적용</span><b>승인 후 ' + won(after) + '</b></div>';
@@ -145,7 +166,7 @@
       var h = '';
       for (var i = 0; i < list.length; i++) {
         var o = list[i];
-        var tpl = o.template ? (o.template === 'bulletin07' ? '표지 07번' : o.template) : '';
+        var tpl = (o.kind === 'bulletin') ? '' : (o.template ? (o.template === 'bulletin07' ? '표지 07번' : o.template) : '');
         h += '<div class="oitem"><div class="top"><span class="no">' + esc(o.orderNo) + '</span><span class="st">' + esc(o.statusLabel) + '</span><span class="amt">' + won(o.price + o.shipping) + '</span></div>' +
           '<div>' + esc(o.optionLabel) + (tpl ? ' · ' + esc(tpl) : '') + '</div>' +
           '<div>' + esc(o.receive) + (o.address ? ' · ' + esc(o.address) : '') + ' · ' + esc(dateText(o.createdAt)) +
@@ -215,6 +236,14 @@
   });
 
   /* ── 주문 신청 ────────────────────────────────────────── */
+  function composeNote(kind) {
+    var n = $('#oNote').value.trim();
+    if (kind === 'bulletin') {
+      var tag = '[주보 템플릿] ' + bulletinLabel();
+      return n ? tag + ' / ' + n : tag;
+    }
+    return n;
+  }
   function msg(t, ok) {
     var el = $('#oMsg');
     el.textContent = t || '';
@@ -237,7 +266,7 @@
       optionKey: oPaper.value,
       qty: c.opt.qty,
       name: name, church: $('#oChurch').value.trim(), phone: phone,
-      receive: receive, address: address, note: $('#oNote').value.trim(),
+      receive: receive, address: address, note: composeNote(c.kind),
       verifyKind: d.auto ? 'none' : (d.kind || 'none')
     };
     if (!d.auto && d.kind !== 'none') {
@@ -275,7 +304,7 @@
     var total = o.price + o.shipping;
     var h = '<h3>주문 신청이 접수되었습니다</h3>';
     h += '<div>주문번호 <span class="ono">' + esc(o.orderNo) + '</span> · ' + esc(o.statusLabel) + '</div>';
-    h += '<div>' + kindLabel + ' · ' + esc(o.optionLabel) + (o.template ? ' · ' + esc(o.template === 'bulletin07' ? '표지 07번' : o.template) : '') + '</div>';
+    h += '<div>' + kindLabel + ' · ' + esc(o.optionLabel) + (o.kind === 'bulletin' ? ' · ' + esc(bulletinLabel()) : (o.template ? ' · ' + esc(o.template) : '')) + '</div>';
     h += '<div>적용가 ' + won(o.listPrice) + (o.discountRate ? ' → ' + (o.discountKind === 'church' ? '교회 등록' : '사역자') + ' ' + o.discountRate + '% ' + won(o.price) : '') + ' · 배송비 ' + (o.shipping ? won(o.shipping) : '무료') + ' · <b>합계 ' + won(total) + '</b></div>';
     if (o.status === 'verify_pending') h += '<div>할인 확인 대기로 접수되었습니다 — 관리자가 증명서를 확인해 승인하면 그 금액에 할인이 자동 적용됩니다.</div>';
     if (o.kind === 'bulletin') h += '<div>주보는 5만 원 이상 무료배송이며, 리플렛은 무게에 따라 추가 배송비가 붙을 수 있어 확정 후 안내드립니다.</div>';
@@ -290,6 +319,9 @@
   oPaper.addEventListener('change', fillQtys);
   oQty.addEventListener('change', paintSum);
   oTpl.addEventListener('change', paintSum);
+  if (bStage) bStage.addEventListener('change', paintSum);
+  if (bCover) bCover.addEventListener('change', paintSum);
+  if (bInner) bInner.addEventListener('change', paintSum);
   var radios = document.querySelectorAll('input[name="disc"]');
   for (var i = 0; i < radios.length; i++) radios[i].addEventListener('change', function () { toggleVerify(); paintSum(); });
   $('#oReceive').addEventListener('change', function () {
@@ -311,5 +343,16 @@
 
   /* ── 시작 ─────────────────────────────────────────────── */
   fillPapers();
+  try {
+    var qp = new URLSearchParams(window.location.search);
+    if (qp.get('kind') === 'bulletin') {
+      oKind.value = 'bulletin';
+      fillPapers();
+      if (bStage && /^(3단|2단)$/.test(qp.get('stage') || '')) bStage.value = qp.get('stage');
+      if (bCover && /^\d{2}$/.test(qp.get('cover') || '')) bCover.value = qp.get('cover');
+      if (bInner && /^\d{2}$/.test(qp.get('inner') || '')) bInner.value = qp.get('inner');
+      paintSum();
+    }
+  } catch (e) {}
   E.ready(function () { paintMember(); });
 })();

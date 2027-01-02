@@ -7,62 +7,72 @@
 @font-face{font-family:P;src:url('assets/fonts/Pretendard.woff2') format('woff2');font-weight:100 900;}
 *{box-sizing:border-box;margin:0;padding:0;font-family:P,'Noto Sans KR',sans-serif;}
 html,body{background:#123258;}
+html{scroll-behavior:smooth;}
 body{color:#fff;position:relative;}
 .hero{position:relative;width:1440px;margin:0 auto;line-height:0;}
-.hero img{width:100%;height:auto;display:block;}
+.hero .stage{position:relative;width:100%;container-type:inline-size;}
+.hero .hbase{width:100%;height:auto;display:block;}
 .hot{position:absolute;display:block;}
 .hot:hover{background:rgba(255,255,255,.14);border-radius:999px;}
 
 .hero{overflow:hidden;}
-.hero img{transform-origin:50% 60%;animation:citydrift 26s ease-in-out infinite alternate;}
-@keyframes citydrift{0%{transform:scale(1.00) translate3d(0,0,0);}100%{transform:scale(1.035) translate3d(-6px,-4px,0);}}
-.news{position:relative;width:1440px;margin:0 auto;overflow:hidden;background:#1b4a7a url('assets/city-day.jpg') center 30%/cover no-repeat;animation:newspan 34s ease-in-out infinite alternate;background-blend-mode:multiply;padding:84px 56px 76px;}
+/* CHURCH 글자 안 도시만 천천히 흐름 — 정지 배경 + 글자 마스크 도시 레이어 */
+.hero .citymove{position:absolute;inset:0;z-index:1;pointer-events:none;overflow:hidden;
+  -webkit-mask:url('assets/church-city-mask.png') center/100% 100% no-repeat;
+  mask:url('assets/church-city-mask.png') center/100% 100% no-repeat;}
+.hero .citymove img{position:absolute;left:0;top:0;width:100%;height:100%;display:block;object-fit:fill;
+  transform:translate3d(10px,0,0);animation:cityflow 26s ease-in-out infinite alternate;will-change:transform;}
+@keyframes cityflow{0%{transform:translate3d(10px,0,0);}100%{transform:translate3d(-10px,0,0);}}
+@keyframes citydrift{0%{transform:translate3d(4px,0,0);}100%{transform:translate3d(-4px,0,0);}}
+.news{position:relative;width:1440px;margin:0 auto;overflow:hidden;background:#1b4a7a url('assets/city-day.jpg') center 30%/cover no-repeat;animation:newspan 34s ease-in-out infinite alternate;background-blend-mode:multiply;padding:44px 56px 38px;}
 .news:before{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(16,52,96,.62) 0%,rgba(14,44,88,.72) 45%,rgba(9,28,62,.9) 100%);}
 .news:after{content:'';position:absolute;left:0;right:0;top:0;height:70px;background:linear-gradient(180deg,rgba(56,96,132,.85),rgba(56,96,132,0));}
 .nwrap{position:relative;z-index:2;}
-@keyframes newsp{0%{background-position:50% 22%;}100%{background-position:50% 58%;}}
+@keyframes newspan{0%{background-position:50% 22%;}100%{background-position:50% 58%;}}
 .nhd{display:flex;align-items:center;gap:14px;}
 .nhd em{font-style:normal;font-size:11px;font-weight:800;letter-spacing:.16em;color:#dbe9ff;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.34);padding:6px 13px;border-radius:999px;}
-.nhd b{font-size:24px;font-weight:800;letter-spacing:-.03em;color:#fff;}
-.nhd span{font-size:15px;color:rgba(226,238,255,.8);font-weight:500;}
-.nhd a{margin-left:auto;font-size:14px;font-weight:800;color:#0f2a63;text-decoration:none;background:#fff;padding:8px 17px;border-radius:999px;box-shadow:0 8px 22px rgba(0,0,0,.22);}
+.nhd b{font-size:21px;font-weight:800;letter-spacing:-.03em;color:#fff;}
+.nhd span{font-size:13.5px;color:rgba(226,238,255,.8);font-weight:500;}
+.nhd a{margin-left:auto;font-size:12.5px;font-weight:800;color:#0f2a63;text-decoration:none;background:#fff;padding:6px 14px;border-radius:999px;box-shadow:0 6px 16px rgba(0,0,0,.22);}
 
-.hgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;margin-top:28px;}
-.yt{display:flex;align-items:center;gap:16px;margin-top:20px;text-decoration:none;color:#fff;padding:15px 26px;border-radius:999px;background:rgba(255,255,255,.14);border:1.5px solid rgba(255,255,255,.5);backdrop-filter:blur(20px) saturate(1.3);-webkit-backdrop-filter:blur(20px) saturate(1.3);box-shadow:0 16px 36px rgba(4,18,44,.34), inset 0 1px 0 rgba(255,255,255,.55);transition:transform .25s ease,background .25s ease;}
+.hgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:18px;}
+.yt{display:flex;align-items:center;gap:14px;margin-top:14px;text-decoration:none;color:#fff;padding:10px 20px;border-radius:999px;background:rgba(255,255,255,.14);border:1.5px solid rgba(255,255,255,.5);backdrop-filter:blur(20px) saturate(1.3);-webkit-backdrop-filter:blur(20px) saturate(1.3);box-shadow:0 16px 36px rgba(4,18,44,.34), inset 0 1px 0 rgba(255,255,255,.55);transition:transform .25s ease,background .25s ease;}
 .yt:hover{transform:translateY(-3px);background:rgba(255,255,255,.22);}
-.yt .pl{width:54px;height:38px;border-radius:10px;background:#ff2b2b;display:flex;align-items:center;justify-content:center;flex:none;box-shadow:0 6px 16px rgba(255,0,0,.35);}
+.yt .pl{width:44px;height:30px;border-radius:8px;background:#ff2b2b;display:flex;align-items:center;justify-content:center;flex:none;box-shadow:0 6px 16px rgba(255,0,0,.35);}
 .yt .pl:after{content:'';border-left:14px solid #fff;border-top:8px solid transparent;border-bottom:8px solid transparent;margin-left:4px;}
-.yt b{font-size:19.5px;font-weight:800;letter-spacing:-.02em;}
-.yt span{font-size:15.5px;color:rgba(226,238,255,.88);font-weight:600;}
-.yt i{margin-left:auto;font-style:normal;font-size:15.5px;font-weight:800;color:#dbe9ff;}
+.yt b{font-size:16.5px;font-weight:800;letter-spacing:-.02em;}
+.yt span{font-size:13px;color:rgba(226,238,255,.88);font-weight:600;}
+.yt i{margin-left:auto;font-style:normal;font-size:13px;font-weight:800;color:#dbe9ff;}
 .nc{position:relative;display:flex;flex-direction:column;border-radius:20px;overflow:hidden;text-decoration:none;color:#fff;background:rgba(255,255,255,.13);border:1.5px solid rgba(255,255,255,.5);backdrop-filter:blur(20px) saturate(1.3);-webkit-backdrop-filter:blur(20px) saturate(1.3);box-shadow:0 22px 48px rgba(4,18,44,.4), inset 0 1px 0 rgba(255,255,255,.55);transition:transform .25s ease, box-shadow .25s ease, background .25s ease;}
 .nc:hover{transform:translateY(-5px);background:rgba(255,255,255,.2);box-shadow:0 30px 60px rgba(4,18,44,.5), inset 0 1px 0 rgba(255,255,255,.7);}
-.nc .ph{position:relative;height:300px;overflow:hidden;flex:none;}
+.nc .ph{position:relative;height:118px;overflow:hidden;flex:none;}
 .nc .ph img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s ease;}
 .nc:hover .ph img{transform:scale(1.05);}
 .nc .ph:after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,30,70,0) 50%,rgba(8,24,58,.55));}
-.nc .tag{position:absolute;left:20px;top:18px;z-index:2;font-size:15px;font-weight:800;letter-spacing:-.01em;color:#12377e;background:#fff;padding:7px 18px;border-radius:999px;box-shadow:0 6px 16px rgba(4,18,44,.3);}
-.nc .tx{display:flex;flex-direction:column;flex:1;padding:26px 30px 24px;}
-.nc h3{font-size:27px;line-height:1.38;font-weight:800;letter-spacing:-.035em;color:#fff;text-shadow:0 2px 12px rgba(4,18,44,.35);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;}
-.nc .sum{margin-top:13px;font-size:17px;line-height:1.6;color:rgba(232,241,255,.86);font-weight:500;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;}
-.nc .foot{margin-top:auto;padding-top:18px;display:flex;align-items:center;justify-content:space-between;border-top:1px solid rgba(255,255,255,.22);}
-.nc .src{font-size:15.5px;color:rgba(226,238,255,.8);font-weight:600;}
+.nc .tag{position:absolute;left:11px;top:9px;z-index:2;font-size:11px;font-weight:800;letter-spacing:-.01em;color:#12377e;background:#fff;padding:3px 10px;border-radius:999px;box-shadow:0 4px 12px rgba(4,18,44,.3);}
+.nc .tx{display:flex;flex-direction:column;flex:1;padding:14px 15px 12px;}
+.nc h3{font-size:16px;line-height:1.38;font-weight:800;letter-spacing:-.035em;color:#fff;text-shadow:0 2px 12px rgba(4,18,44,.35);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;}
+.nc .sum{margin-top:6px;font-size:12.5px;line-height:1.5;color:rgba(232,241,255,.86);font-weight:500;display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden;}
+.nc .foot{margin-top:auto;padding-top:9px;display:flex;align-items:center;justify-content:space-between;gap:6px;border-top:1px solid rgba(255,255,255,.22);}
+.nc .src{font-size:11.5px;color:rgba(226,238,255,.8);font-weight:600;}
 .nc .src b{color:#fff;}
-.nc .go{font-size:15.5px;font-weight:800;color:#dbe9ff;}
+.nc .go{font-size:12px;font-weight:800;color:#dbe9ff;}
 .books{position:relative;width:1440px;margin:0 auto;padding:52px 0 58px;background:linear-gradient(180deg,#0c2a5e 0%,#0a204b 100%);overflow:hidden;}
 .books .bhd{display:flex;align-items:center;gap:14px;padding:0 56px;margin-bottom:26px;}
 .books .bhd em{font-style:normal;font-size:11px;font-weight:800;letter-spacing:.16em;color:#cfe0ff;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);padding:6px 13px;border-radius:999px;}
 .books .bhd b{font-size:24px;font-weight:800;letter-spacing:-.03em;color:#fff;}
 .books .bhd span{font-size:15px;color:rgba(226,238,255,.78);font-weight:500;}
-.brail{position:relative;display:flex;gap:34px;width:max-content;animation:bslide 42s linear infinite;}
+.brail{position:relative;display:flex;gap:0;width:max-content;animation:bslide 48s linear infinite;}
 .books:hover .brail{animation-play-state:paused;}
 @keyframes bslide{0%{transform:translateX(0);}100%{transform:translateX(-50%);}}
-.bk{flex:0 0 auto;width:230px;text-align:center;}
+.bk{flex:0 0 auto;width:230px;margin-right:34px;text-align:center;}
 .bk img{width:230px;height:328px;object-fit:cover;border-radius:6px;display:block;box-shadow:0 18px 34px rgba(0,0,0,.5),0 0 0 1px rgba(255,255,255,.12);}
 .bk span{display:block;margin-top:14px;font-size:15px;font-weight:600;color:#dbe8ff;letter-spacing:-.02em;}
+.bk .buy{display:inline-flex;align-items:center;justify-content:center;margin-top:10px;font-family:P;font-size:13.5px;font-weight:800;letter-spacing:-.02em;color:#12377e;background:linear-gradient(172deg,#fff3cf,#f4d486);text-decoration:none;padding:8px 18px;border-radius:999px;box-shadow:0 8px 18px rgba(0,0,0,.32);transition:transform .2s,filter .2s;}
+.bk .buy:hover{filter:brightness(1.06);transform:translateY(-2px);}
 
 .books.top{padding:30px 0 34px;background:linear-gradient(180deg,#0c2a5e 0%,#082049 100%);}
-.books.top .brail{gap:30px;}
+.books.top .brail{gap:0;}
 .books.top .bk{width:168px;}
 .books.top .bk img{width:168px;height:240px;border-radius:5px;box-shadow:0 14px 28px rgba(0,0,0,.5),0 0 0 1px rgba(255,255,255,.12);}
 .books.top .bk span{display:none;}
@@ -72,26 +82,29 @@ body{color:#fff;position:relative;}
 
 /* floating white tab header */
 .hd{position:absolute;top:0;left:0;right:0;z-index:6;line-height:1.2;height:0;}
-.hd .brand{position:absolute;left:54px;top:18px;display:flex;align-items:center;gap:10px;text-decoration:none;line-height:1;}
-.hd .brand img{height:44px;width:auto;display:block;}
-.hd .brand b{font-size:20px;font-weight:700;letter-spacing:-.04em;color:#12326e;padding-top:6px;}
-.hd nav{position:absolute;top:0;left:56%;transform:translateX(-50%);display:flex;align-items:center;gap:20px;height:82px;padding:0 46px;background:#fff;border-radius:0 0 46px 46px;box-shadow:0 18px 40px rgba(12,44,102,.18);white-space:nowrap;}
-.hd nav:before,.hd nav:after{content:'';position:absolute;top:0;width:46px;height:46px;pointer-events:none;}
-.hd nav:before{left:-46px;background:radial-gradient(circle at 0 100%,rgba(255,255,255,0) 45px,#fff 45.6px);}
-.hd nav:after{right:-46px;background:radial-gradient(circle at 100% 100%,rgba(255,255,255,0) 45px,#fff 45.6px);}
-.hd nav a{font-size:16.5px;font-weight:700;letter-spacing:-.035em;color:#16346c;color:#16346c;text-decoration:none;transition:color .2s;}
-.hd nav a:hover{color:#1557c4;}
-.hd nav a.on{background:#1557c4;color:#fff;padding:12px 26px;border-radius:999px;box-shadow:0 10px 22px rgba(21,87,196,.34);}
-.hd nav a.acct{font-size:15.5px;font-weight:600;color:#2c58a6;padding-left:22px;border-left:1.5px solid #dbe6f8;letter-spacing:-.02em;}
+.hd .brand{position:absolute;left:56px;top:12px;display:flex;align-items:center;gap:7px;text-decoration:none;line-height:1;}
+.hd .brand img{height:22px;width:auto;display:block;}
+.hd .brand b{font-size:10.5px;font-weight:700;letter-spacing:-.03em;color:#12326e;padding-top:1px;}
+.hd nav{position:absolute;top:0;left:56%;transform:translateX(-50%);display:flex;align-items:center;gap:4px;height:44px;padding:0 12px;white-space:nowrap;}
+.hd nav .pill{position:absolute;left:0;top:50%;height:32px;width:0;border-radius:999px;background:#fff;box-shadow:0 4px 14px rgba(12,44,102,.26),inset 0 1px 0 rgba(255,255,255,.9);opacity:0;pointer-events:none;z-index:0;transform:translate(0,-50%);transition:transform .32s cubic-bezier(.25,.8,.3,1),width .32s cubic-bezier(.25,.8,.3,1),opacity .18s ease;will-change:transform,width;}
+.hd nav .pill.on{opacity:1;}
+.hd nav:before,.hd nav:after{display:none;}
+.hd nav a{position:relative;z-index:1;display:inline-flex;align-items:center;height:32px;padding:0 14px;border-radius:999px;font-size:18px;font-weight:700;letter-spacing:-.04em;color:#17376e;text-decoration:none;text-shadow:0 1px 0 rgba(255,255,255,.35);transition:color .2s,font-weight .2s;}
+.hd nav a:hover,.hd nav a.hot{color:#0c2550;}
+.hd nav a.on{color:#0c2550;font-weight:800;}
+.hd nav a.acct{font-size:15px;font-weight:700;color:#2c58a6;padding-left:16px;margin-left:8px;border-left:0;letter-spacing:-.02em;}
 
-.hd.stuck nav{position:fixed;top:14px;left:50%;transform:translateX(-50%);z-index:60;height:70px;border-radius:999px;background:rgba(255,255,255,.58);backdrop-filter:blur(22px) saturate(1.7);-webkit-backdrop-filter:blur(22px) saturate(1.7);border:1.5px solid rgba(255,255,255,.65);box-shadow:0 18px 40px rgba(6,24,60,.3),inset 0 1px 0 rgba(255,255,255,.8);animation:hdrop .28s ease;}
+.hd.stuck nav{position:fixed;top:10px;left:50%;transform:translateX(-50%);z-index:60;height:48px;border-radius:999px;background:rgba(255,255,255,.86);backdrop-filter:blur(22px) saturate(1.6);-webkit-backdrop-filter:blur(22px) saturate(1.6);border:1.5px solid rgba(255,255,255,.9);box-shadow:0 16px 36px rgba(6,24,60,.32),inset 0 1px 0 rgba(255,255,255,.9);animation:hdrop .28s ease;}
+.hd.stuck nav .pill{background:#fff;box-shadow:0 6px 16px rgba(6,24,60,.28),inset 0 0 0 1.5px #1557c4;}
+.hd.stuck nav a{text-shadow:none;color:#17376e;}
+.hd.stuck nav a.on,.hd.stuck nav a.hot{color:#0c2550;}
 .hd.stuck nav:before,.hd.stuck nav:after{display:none;}
 .hd.stuck .brand{opacity:0;pointer-events:none;}
 .hd .brand{transition:opacity .2s ease;}
 @keyframes hdrop{0%{transform:translate(-50%,-100%);}100%{transform:translate(-50%,0);}}
 
 /* ── 회원·교회 등록 배너 (2026-12-31) — 은은한 빛 흐름으로 시선을 끄는 띠 ── */
-.dcbanner{position:relative;display:flex;align-items:center;justify-content:center;gap:20px;width:1440px;height:96px;margin:0 auto;overflow:hidden;text-decoration:none;
+.dcbanner{position:relative;display:flex;align-items:center;justify-content:center;gap:14px;width:1440px;height:58px;margin:0 auto;overflow:hidden;text-decoration:none;
   background:linear-gradient(100deg,#081f49 0%,#10408e 28%,#1a5fc4 50%,#10408e 72%,#081f49 100%);border-top:1.5px solid rgba(246,214,130,.75);border-bottom:1.5px solid rgba(246,214,130,.75);
   box-shadow:inset 0 0 40px rgba(120,180,255,.25);}
 .dcbanner:before{content:'';position:absolute;top:-20%;left:-45%;width:34%;height:140%;pointer-events:none;transform:skewX(-20deg);
@@ -100,11 +113,11 @@ body{color:#fff;position:relative;}
 @keyframes dcsweep{0%{left:-45%}60%{left:115%}100%{left:115%}}
 .dcbanner .sp{position:absolute;width:6px;height:6px;border-radius:50%;background:#fff3c9;box-shadow:0 0 14px 4px rgba(255,224,150,.95);animation:dctw 2.2s ease-in-out infinite;pointer-events:none;}
 @keyframes dctw{0%,100%{opacity:.15;transform:scale(.6)}50%{opacity:1;transform:scale(1.25)}}
-.dcbanner .pill{position:relative;z-index:2;display:inline-flex;align-items:center;gap:7px;font-size:12.5px;font-weight:800;letter-spacing:.14em;color:#12377e;background:linear-gradient(172deg,#fff3cf,#f4d486);padding:7px 14px;border-radius:999px;box-shadow:0 0 18px rgba(246,214,130,.55);}
-.dcbanner .txt{position:relative;z-index:2;font-size:29px;font-weight:800;letter-spacing:-.035em;color:#fff;text-shadow:0 2px 14px rgba(0,12,40,.65);}
+.dcbanner .pill{position:relative;z-index:2;display:inline-flex;align-items:center;gap:5px;font-size:10.5px;font-weight:800;letter-spacing:.13em;color:#12377e;background:linear-gradient(172deg,#fff3cf,#f4d486);padding:4px 11px;border-radius:999px;box-shadow:0 0 16px rgba(246,214,130,.55);}
+.dcbanner .txt{position:relative;z-index:2;font-size:19px;font-weight:800;letter-spacing:-.035em;color:#fff;text-shadow:0 2px 12px rgba(0,12,40,.65);}
 .dcbanner .txt b{color:#ffe08a;font-weight:800;text-shadow:0 0 18px rgba(255,224,138,.6);}
 .dcbanner .txt i{font-style:normal;opacity:.55;margin:0 8px;}
-.dcbanner .go{position:relative;z-index:2;display:inline-flex;align-items:center;gap:6px;font-size:15.5px;font-weight:800;color:#12377e;background:#fff;padding:11px 20px;border-radius:999px;box-shadow:0 10px 24px rgba(2,12,40,.4);transition:transform .2s,background .2s;}
+.dcbanner .go{position:relative;z-index:2;display:inline-flex;align-items:center;gap:5px;font-size:12.5px;font-weight:800;color:#12377e;background:#fff;padding:6px 14px;border-radius:999px;box-shadow:0 8px 20px rgba(2,12,40,.4);transition:transform .2s,background .2s;}
 .dcbanner:hover .go{transform:translateX(4px);background:#fff8e3;}
 .dcbanner:hover .txt{color:#fffbe8;}
 
@@ -117,6 +130,171 @@ body{color:#fff;position:relative;}
 .noticebar i{margin-left:auto;flex:none;font-style:normal;font-size:13.5px;font-weight:800;color:#f6e3b4;}
 .noticebar:hover b{color:#fffbe8;}
 .noticebar:hover span{color:#fff;}
+
+
+/* ── 히어로 통계 유리 카드 4개 (2027-01-02) — top-d10 차트를 HTML/SVG로 ── */
+.hero .stats{position:absolute;inset:0;z-index:3;pointer-events:none;}
+.hero .gcard{position:absolute;display:flex;flex-direction:column;align-items:center;justify-content:center;text-decoration:none;color:#fff;overflow:hidden;cursor:pointer;pointer-events:auto;
+  border-radius:1.6cqw;border:.13cqw solid rgba(255,255,255,.62);
+  background:linear-gradient(160deg,rgba(255,255,255,.17) 0%,rgba(255,255,255,.05) 45%,rgba(200,225,255,.11) 100%);
+  -webkit-backdrop-filter:blur(9px) saturate(1.35) brightness(1.04);backdrop-filter:blur(9px) saturate(1.35) brightness(1.04);
+  box-shadow:0 .5cqw 1.5cqw rgba(10,36,86,.32),inset 0 .1cqw 0 rgba(255,255,255,.6),inset 0 0 1.4cqw rgba(255,255,255,.2);
+  transition:transform .32s cubic-bezier(.2,.8,.3,1),box-shadow .32s ease,border-color .32s ease,background .32s ease,-webkit-backdrop-filter .32s ease,backdrop-filter .32s ease;}
+.hero .gcard::after{content:'';position:absolute;top:-25%;left:-80%;width:42%;height:160%;pointer-events:none;z-index:5;transform:skewX(-22deg);
+  background:linear-gradient(100deg,rgba(255,255,255,0) 0%,rgba(255,255,255,.22) 30%,rgba(255,255,255,.9) 50%,rgba(255,255,255,.22) 70%,rgba(255,255,255,0) 100%);opacity:0;}
+.hero .gcard:hover,.hero .gcard:focus-visible{transform:translateY(-.42cqw) scale(1.02);border-color:#fff;outline:none;
+  background:linear-gradient(160deg,rgba(255,255,255,.36) 0%,rgba(255,255,255,.15) 42%,rgba(215,235,255,.26) 100%);
+  -webkit-backdrop-filter:blur(9px) saturate(1.6) brightness(1.16);backdrop-filter:blur(9px) saturate(1.6) brightness(1.16);
+  box-shadow:0 1.2cqw 2.8cqw rgba(8,30,80,.48),0 0 0 .28cqw rgba(255,255,255,.34),inset 0 .12cqw 0 #fff,inset 0 0 2cqw rgba(255,255,255,.35);}
+.hero .gcard:hover::after,.hero .gcard:focus-visible::after,.hero .gcard.glint::after{animation:glint .72s cubic-bezier(.4,.1,.4,1) forwards;}
+@keyframes glint{0%{left:-80%;opacity:.95;}70%{opacity:.9;}100%{left:140%;opacity:0;}}
+.hero .gcard.g1{left:2.7995%;top:66.1133%;width:20.9635%;height:30.8594%;}
+.hero .gcard.g2{left:24.8698%;top:66.1133%;width:24.4141%;height:30.8594%;}
+.hero .gcard.g3{left:50.3906%;top:66.1133%;width:20.7682%;height:30.8594%;}
+.hero .gcard.g4{left:72.2656%;top:66.1133%;width:23.6328%;height:30.8594%;}
+.hero .gcard .gt{font-size:1.79cqw;font-weight:800;letter-spacing:-.04em;line-height:1;text-shadow:0 .15cqw .5cqw rgba(8,28,70,.55);white-space:nowrap;}
+.hero .gcard svg{position:absolute;inset:0;width:100%;height:100%;display:block;overflow:visible;}
+.hero .g1 .gt{position:absolute;top:9.2%;left:0;right:0;text-align:center;}
+.hero .g1 .dnum{position:absolute;left:50%;top:50%;transform:translate(-50%,-52%);display:flex;align-items:baseline;gap:.1cqw;line-height:1;text-shadow:0 .2cqw .7cqw rgba(8,28,70,.55);font-variant-numeric:tabular-nums;}
+.hero .g1 .dnum .cnt{font-size:3.55cqw;font-weight:800;letter-spacing:-.03em;}
+.hero .g1 .dnum i{font-style:normal;font-size:2.05cqw;font-weight:800;}
+.hero .g2 .gsub2{position:absolute;top:21.6%;left:0;right:0;text-align:center;font-size:1.02cqw;font-weight:700;letter-spacing:-.03em;color:rgba(226,240,255,.95);text-shadow:0 .12cqw .45cqw rgba(8,28,70,.55);white-space:nowrap;}
+.hero .g1 .gsub{position:absolute;bottom:7.8%;left:0;right:0;text-align:center;font-size:1.52cqw;font-weight:800;letter-spacing:-.03em;text-shadow:0 .15cqw .5cqw rgba(8,28,70,.55);white-space:nowrap;}
+.hero .g1 .donut-arc{stroke-dasharray:83 100;stroke-dashoffset:83;transition:stroke-dashoffset 1.7s cubic-bezier(.25,.8,.3,1);}
+.hero .g2 .gt{position:absolute;top:8%;left:0;right:0;text-align:center;}
+.hero .g2 .bars{position:absolute;left:5%;right:4%;top:32.5%;bottom:5.5%;display:flex;flex-direction:column;justify-content:space-between;}
+.hero .g2 .brow{display:flex;align-items:center;gap:.8cqw;height:2.35cqw;}
+.hero .g2 .bl{flex:none;width:10.8cqw;text-align:right;font-size:1.04cqw;font-weight:800;letter-spacing:-.04em;line-height:1;text-shadow:0 .12cqw .45cqw rgba(8,28,70,.55);white-space:nowrap;}
+.hero .g2 .bwrap{flex:1;display:flex;align-items:center;gap:.55cqw;min-width:0;}
+.hero .g2 .bar{display:block;height:1.95cqw;width:0;border-radius:.2cqw;background:linear-gradient(180deg,#3b86ff,#0b5bf2);border:.1cqw solid rgba(255,255,255,.6);box-shadow:0 .15cqw .5cqw rgba(8,40,120,.3);transition:width 1.05s cubic-bezier(.25,.8,.3,1);}
+.hero .g2 .bv{font-size:1.45cqw;font-weight:800;letter-spacing:-.02em;line-height:1;text-shadow:0 .12cqw .45cqw rgba(8,28,70,.55);font-variant-numeric:tabular-nums;white-space:nowrap;}
+.hero .g2 .brow:nth-child(2) .bar{transition-delay:.12s;}
+.hero .g2 .brow:nth-child(3) .bar{transition-delay:.24s;}
+.hero .g2 .brow:nth-child(4) .bar{transition-delay:.36s;}
+.hero .g3 .gt{position:absolute;top:9.2%;left:0;right:0;text-align:center;}
+.hero .g3 .bignum{position:absolute;left:50%;top:47%;transform:translate(-50%,-50%);display:flex;align-items:baseline;gap:.15cqw;line-height:1;font-variant-numeric:tabular-nums;text-shadow:0 .22cqw .8cqw rgba(8,28,70,.55);white-space:nowrap;}
+.hero .g3 .bignum .cnt{font-size:3.05cqw;font-weight:800;letter-spacing:-.035em;}
+.hero .g3 .bignum i{font-style:normal;font-size:1.45cqw;font-weight:800;}
+.hero .g3 .gsub{position:absolute;bottom:7.8%;left:0;right:0;text-align:center;font-size:1.5cqw;font-weight:800;letter-spacing:-.03em;text-shadow:0 .15cqw .5cqw rgba(8,28,70,.55);white-space:nowrap;}
+.hero .g4 .gt{position:absolute;top:9.2%;left:0;right:0;text-align:center;}
+.hero .g4 .line text{fill:#fff;font-family:P,'Noto Sans KR',sans-serif;font-weight:800;text-shadow:0 .12cqw .45cqw rgba(8,28,70,.55);}
+.hero .g4 .ylab{font-size:17px;}
+.hero .g4 .vlab{font-size:17.5px;opacity:0;transform:translateY(6px);transition:opacity .5s ease,transform .5s ease;}
+.hero .g4 .more{font-size:18.5px;}
+.hero .g4 .lpath{stroke-dasharray:100;stroke-dashoffset:100;transition:stroke-dashoffset 1.7s cubic-bezier(.3,.7,.3,1);}
+.hero .g4 .pt{fill:#fff;stroke:#1659f0;stroke-width:4;opacity:0;transform-box:fill-box;transform-origin:center;transform:scale(.4);transition:opacity .4s ease,transform .45s cubic-bezier(.3,1.4,.5,1);}
+.hero .g4 .p2{transition-delay:.55s;}
+.hero .g4 .p3{transition-delay:1.05s;}
+.hero .g4 .v2{transition-delay:.55s;}
+.hero .g4 .v3{transition-delay:1.05s;}
+.hero .stats.play .donut-arc{stroke-dashoffset:0;}
+.hero .stats.play .bar{width:calc(var(--w) * 1.24%);}
+.hero .stats.play .lpath{stroke-dashoffset:0;}
+.hero .stats.play .pt{opacity:1;transform:scale(1);}
+.hero .stats.play .vlab{opacity:1;transform:none;}
+
+/* ── 근거·출처 (맨 아래) ── */
+.sources{position:relative;width:1440px;margin:0 auto;padding:44px 56px 48px;background:linear-gradient(180deg,#0a2149 0%,#081a3b 100%);scroll-margin-top:0;}
+.sources .shd{display:flex;align-items:center;gap:14px;flex-wrap:wrap;}
+.sources .shd em{font-style:normal;font-size:11px;font-weight:800;letter-spacing:.16em;color:#cfe0ff;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);padding:6px 13px;border-radius:999px;}
+.sources .shd b{font-size:24px;font-weight:800;letter-spacing:-.03em;color:#fff;}
+.sources .shd span{font-size:14px;color:rgba(226,238,255,.75);font-weight:500;}
+.sources .slist{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:20px;}
+.sitem{position:relative;display:flex;flex-direction:column;gap:8px;padding:16px 16px 15px;border-radius:18px;background:rgba(255,255,255,.07);border:1.5px solid rgba(255,255,255,.22);scroll-margin-top:90px;transition:border-color .3s,background .3s,box-shadow .3s;}
+.sitem .sno{font-size:11.5px;font-weight:800;letter-spacing:.08em;color:#f6e3b4;}
+.sitem b{font-size:16px;font-weight:800;letter-spacing:-.03em;color:#fff;line-height:1.35;}
+.sitem p{font-size:12.5px;font-weight:600;color:rgba(226,238,255,.82);line-height:1.55;}
+.sitem .smeta{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:auto;padding-top:4px;}
+.sitem .pend{display:inline-flex;align-items:center;font-size:11px;font-weight:800;color:#0f2a63;background:#f4d486;padding:4px 10px;border-radius:999px;}
+.sitem .surl{font-size:11.5px;font-weight:600;color:rgba(219,233,255,.62);}
+.sitem .slink{display:inline-flex;align-items:center;font-size:11.5px;font-weight:800;color:#12377e;background:#f4d486;padding:4px 10px;border-radius:999px;text-decoration:none;}
+.sitem .slink:hover{filter:brightness(1.06);}
+.sitem .smeta{gap:6px;}
+.sitem.hit{border-color:#f6d682;background:rgba(244,212,134,.14);box-shadow:0 0 0 2px rgba(246,214,130,.4),0 16px 36px rgba(0,0,0,.35);animation:srcping 1.6s ease;}
+@keyframes srcping{0%{transform:translateY(8px);}40%{transform:translateY(0);}100%{transform:translateY(0);}}
+
+@media (prefers-reduced-motion: reduce){
+  .hd nav .pill{transition:none;}
+  .hero .citymove img{animation:none;transform:none;}
+  .hero .gcard,.hero .gcard::after,.hero .g2 .bar,.hero .g4 .lpath,.hero .g4 .pt,.hero .g4 .vlab,.hero .g1 .donut-arc{transition:none;animation:none;}
+  html{scroll-behavior:auto;}
+  .sitem.hit{animation:none;}
+  .hero img{animation:none;}
+  .news{animation:none;}
+  .brail{animation:none;}
+  .dcbanner:before,.dcbanner .sp{animation:none;}
+}
+/* 모바일 — 1440 확대/축소 대신 한 화면 폭으로 */
+@media (max-width:760px){
+  html{zoom:1 !important;}
+  body{width:100%;min-height:100vh;overflow-x:hidden;}
+  .dcbanner{width:100%;height:auto;min-height:46px;padding:7px 12px;gap:8px;flex-wrap:wrap;text-align:center;}
+  .dcbanner .pill{display:none;}
+  .dcbanner .txt{font-size:12.5px;line-height:1.4;}
+  .dcbanner .go{font-size:11px;padding:5px 11px;}
+  .hero{width:100%;line-height:1.2;display:flex;flex-direction:column;}
+  .hero .hd{order:-1;}
+  .hero .stage{order:0;}
+  .hero img{width:100%;height:auto;}
+  .hd{position:relative;height:auto;padding:12px 14px 0;background:#dce9fb;z-index:7;}
+  .hd .brand{position:static;gap:7px;}
+  .hd .brand img{height:26px;}
+  .hd .brand b{font-size:13px;padding-top:0;}
+  .hd nav{position:static;transform:none;margin-top:10px;height:auto;width:100%;padding:7px 8px;gap:2px;overflow-x:auto;justify-content:flex-start;border-radius:14px;background:rgba(255,255,255,.82);box-shadow:0 10px 24px rgba(6,24,60,.22);-webkit-overflow-scrolling:touch;scrollbar-width:none;}
+  .hd nav .pill{height:28px;}
+  .hd nav a{height:28px;padding:0 10px;text-shadow:none;}
+  .hd nav::-webkit-scrollbar{display:none;}
+  .hd nav:before,.hd nav:after{display:none;}
+  .hd nav a{font-size:14px;white-space:nowrap;}
+  .hd nav a.on{font-size:14px;}
+  .hd nav a.acct{font-size:12.5px;padding-left:12px;margin-left:4px;}
+  .hd.stuck nav{position:static;transform:none;width:100%;height:auto;border-radius:14px;background:rgba(255,255,255,.82);border:0;backdrop-filter:none;-webkit-backdrop-filter:none;box-shadow:0 10px 24px rgba(6,24,60,.22);animation:none;padding:7px 8px;overflow-x:auto;}
+  .hd.stuck .brand{opacity:1;pointer-events:auto;}
+  .noticebar{width:100%;height:auto;min-height:44px;padding:8px 14px;gap:6px 8px;flex-wrap:wrap;}
+  .noticebar b{font-size:13.5px;}
+  .noticebar span{white-space:normal;font-size:11.5px;width:100%;overflow:visible;line-height:1.45;}
+  .noticebar i{margin-left:0;font-size:11.5px;}
+  .news{width:100%;padding:26px 14px 24px;}
+  .nhd{gap:7px;flex-wrap:wrap;}
+  .nhd em{font-size:9.5px;padding:4px 9px;}
+  .nhd b{font-size:19px;}
+  .nhd span{width:100%;font-size:12px;}
+  .nhd a{margin-left:0;font-size:11.5px;padding:5px 11px;}
+  .hgrid{grid-template-columns:repeat(2,1fr);gap:10px;margin-top:14px;}
+  .nc{border-radius:14px;}
+  .nc .ph{height:96px;}
+  .nc .tag{left:8px;top:7px;font-size:9.5px;padding:3px 8px;}
+  .nc .tx{padding:10px 10px 9px;}
+  .nc h3{font-size:12.5px;line-height:1.35;}
+  .nc .sum{display:none;}
+  .nc .foot{padding-top:8px;margin-top:8px;}
+  .nc .src{font-size:9.5px;}
+  .nc .go{font-size:10px;}
+  .yt{margin-top:12px;padding:9px 14px;gap:10px;border-radius:18px;}
+  .yt .pl{width:38px;height:26px;}
+  .yt b{font-size:13px;}
+  .yt span{display:none;}
+  .yt i{font-size:11px;}
+  .books{width:100%;padding:26px 0 30px;}
+  .books .bhd{padding:0 14px;margin-bottom:16px;flex-wrap:wrap;gap:8px;}
+  .books .bhd em{font-size:9.5px;padding:4px 9px;}
+  .books .bhd b{font-size:19px;}
+  .books .bhd span{font-size:11.5px;}
+  .bk{width:132px;margin-right:20px;}
+  .bk img{width:132px;height:188px;}
+  .books.bot .bk{width:132px;}
+  .books.bot .bk img{width:132px;height:188px;}
+  .bk span{margin-top:9px;font-size:11.5px;}
+  .bk .buy{margin-top:7px;font-size:11px;padding:5px 11px;}
+  .sources{width:100%;padding:26px 14px 30px;}
+  .sources .shd{gap:7px;}
+  .sources .shd em{font-size:9.5px;padding:4px 9px;}
+  .sources .shd b{font-size:19px;}
+  .sources .shd span{width:100%;font-size:12px;}
+  .sources .slist{grid-template-columns:1fr;gap:10px;margin-top:14px;}
+  .sitem{padding:13px 13px 12px;border-radius:14px;}
+  .sitem b{font-size:14px;}
+}
 </style><script src="fit.js" defer></script>
 <script src="assets/js/member.js?v=20261231a" defer></script>
 </head>
@@ -135,10 +313,63 @@ body{color:#fff;position:relative;}
   <span class="go">교회·사역 등록 신청 →</span>
 </a>
 <div class="hero">
-  <img src="assets/top-d10.png" alt="목회지원센터 엔학고레">
+  <div class="stage">
+  <img class="hbase" src="assets/top-d10-base.png" alt="목회지원센터 엔학고레 — 목회자의 목마름을 채움으로, 교회를 세웁니다">
+  <div class="citymove" aria-hidden="true"><img src="assets/top-city-pad.jpg" alt=""></div>
+  <div class="stats" aria-label="한국 교회 통계 — 카드를 누르면 아래 근거·출처로 이동합니다">
+    <a class="gcard g1" href="#src-1" data-src="src-1" aria-label="청소년 종교 없음 83% — 근거와 출처 보기">
+      <div class="gt">청소년 종교 없음</div>
+      <svg viewBox="0 0 322 316" aria-hidden="true">
+        <defs><linearGradient id="dg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d4be2"/><stop offset="1" stop-color="#0b6cff"/></linearGradient></defs>
+        <circle cx="161" cy="158" r="88" fill="none" stroke="rgba(255,255,255,.4)" stroke-width="1.6"/>
+        <circle cx="161" cy="158" r="73" fill="none" stroke="#8fcbff" stroke-width="29"/>
+        <circle class="donut-arc" cx="161" cy="158" r="73" fill="none" stroke="url(#dg1)" stroke-width="29" pathLength="100" transform="rotate(-90 161 158)"/>
+        <circle cx="161" cy="158" r="58" fill="none" stroke="rgba(255,255,255,.55)" stroke-width="1.6"/>
+      </svg>
+      <div class="dnum"><span class="cnt" data-to="83">0</span><i>%</i></div>
+      <div class="gsub">13~18세 · 한국갤럽 2025년 조사</div>
+    </a>
+    <a class="gcard g2" href="#src-2" data-src="src-2" aria-label="성인 비종교인이 종교를 믿지 않는 이유 52·20·13·10% — 근거와 출처 보기">
+      <div class="gt">종교를 믿지 않는 이유</div>
+      <div class="gsub2">만 19세 이상 성인 비종교인 · 한국갤럽 2025</div>
+      <div class="bars">
+        <div class="brow"><span class="bl">관심 없어서</span><span class="bwrap"><i class="bar" style="--w:52"></i><b class="bv">52%</b></span></div>
+        <div class="brow"><span class="bl">정신·시간 여유 없음</span><span class="bwrap"><i class="bar" style="--w:20"></i><b class="bv">20%</b></span></div>
+        <div class="brow"><span class="bl">종교에 대한 불신·실망</span><span class="bwrap"><i class="bar" style="--w:13"></i><b class="bv">13%</b></span></div>
+        <div class="brow"><span class="bl">나 자신을 믿기 때문</span><span class="bwrap"><i class="bar" style="--w:10"></i><b class="bv">10%</b></span></div>
+      </div>
+    </a>
+    <a class="gcard g3" href="#src-3" data-src="src-3" aria-label="7개 교단 합계 교인 6,437,015명 · 교회 35,237곳 — 근거와 출처 보기">
+      <div class="gt">7개 교단 합계 교인</div>
+      <div class="bignum"><span class="cnt" data-to="6437015" data-comma="1">0</span><i>명</i></div>
+      <div class="gsub">교회 35,237곳 · 2025년 말 기준</div>
+    </a>
+    <a class="gcard g4" href="#src-4" data-src="src-4" aria-label="연도별 교회 수 결산연도 2023년 35,641 · 2024년 35,515 · 2025년 35,237 — 근거와 출처 보기">
+      <div class="gt">연도별 교회 수</div>
+      <svg class="line" viewBox="0 0 363 316" aria-hidden="true">
+        <defs><linearGradient id="lg4" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2f80ff"/><stop offset="1" stop-color="#0a54e6"/></linearGradient></defs>
+        <line x1="50" y1="120" x2="50" y2="225" stroke="rgba(255,255,255,.6)" stroke-width="1.5"/>
+        <line x1="190" y1="142.5" x2="190" y2="225" stroke="rgba(255,255,255,.6)" stroke-width="1.5"/>
+        <line x1="317" y1="172.5" x2="317" y2="225" stroke="rgba(255,255,255,.6)" stroke-width="1.5"/>
+        <line x1="20" y1="225" x2="343" y2="225" stroke="rgba(255,255,255,.8)" stroke-width="1.6"/>
+        <path class="lpath" d="M50 120 L190 142.5 L317 172.5" fill="none" stroke="url(#lg4)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" pathLength="100"/>
+        <circle class="pt p1" cx="50" cy="120" r="6.5"/>
+        <circle class="pt p2" cx="190" cy="142.5" r="6.5"/>
+        <circle class="pt p3" cx="317" cy="172.5" r="6.5"/>
+        <text class="vlab v1" x="50" y="101" text-anchor="middle">35,641</text>
+        <text class="vlab v2" x="190" y="125" text-anchor="middle">35,515</text>
+        <text class="vlab v3" x="341" y="156" text-anchor="end">35,237</text>
+        <text class="ylab" x="50" y="253" text-anchor="middle">2023</text>
+        <text class="ylab" x="190" y="253" text-anchor="middle">2024</text>
+        <text class="ylab" x="317" y="253" text-anchor="middle">2025</text>
+        <text class="more" x="341" y="292" text-anchor="end">세부 보기 →</text>
+      </svg>
+    </a>
+  </div>
+  </div>
   <header class="hd">
     <a class="brand" href="about.html"><img src="assets/enhagore-logo-navy.svg" alt="엔학고레"><b>목회지원센터</b></a>
-    <nav><a href="about.html">엔학고레 소개</a><a href="share.html">무료 지원</a><a href="ministry.html">목회 지원</a><a href="news.html">소식</a><a href="gathering.html">정기 모임</a><a href="lecture.html">AI 강의</a><a href="#">동역 신청</a><a href="board.html">동역자 게시판</a><a class="acct" href="account.html">회원가입 · 로그인</a></nav>
+    <nav><span class="pill" aria-hidden="true"></span><a href="about.html">엔학고레 소개</a><a href="share.html">무료 지원</a><a href="ministry.html">목회 지원</a><a href="news.html">소식</a><a href="gathering.html">정기 모임</a><a href="lecture.html">AI 강의</a><a href="#">동역 신청</a><a href="board.html">동역자 게시판</a><a class="acct" href="account.html">회원가입 · 로그인</a></nav>
   </header>
 </div>
 
@@ -179,10 +410,120 @@ body{color:#fff;position:relative;}
 
 <section class="books">
   <div class="bhd"><em>BOOKS</em><b>박재용 목사의 저서</b><span>엔학고레 목회지원센터와 함께한 책들</span></div>
-  <div class="brail"><div class="bk"><img src="assets/books/ai-preacher-앞표지.jpg?v=20261231" alt=""><span>AI 시대의 설교자</span></div><div class="bk"><img src="assets/books/wisdom-380-앞표지.jpg?v=20261231" alt=""><span>웨스트민스터 소요리문답</span></div><div class="bk"><img src="assets/books/big-picture-앞표지.jpg?v=20261231" alt=""><span>하나님의 빅 픽처</span></div><div class="bk"><img src="assets/books/window-of-god-앞표지.jpg?v=20261231" alt=""><span>하나님의 창</span></div><div class="bk"><img src="assets/books/boy-who-swallowed-light-앞표지.jpg?v=20261231" alt=""><span>빛을 삼킨 소년</span></div><div class="bk"><img src="assets/books/ugly-duckling-앞표지.jpg?v=20261231" alt=""><span>21세기 미운 오리 새끼</span></div><div class="bk"><img src="assets/books/youth-report-2027-앞표지.jpg?v=20261231" alt=""><span>2027 청소년 리포트</span></div><div class="bk"><img src="assets/books/youth-sexhealth-2027-앞표지.jpg?v=20261231" alt=""><span>청소년 성(性)건강 백서 2027</span></div><div class="bk"><img src="assets/books/youth-vape-2027-앞표지.jpg?v=20261231" alt=""><span>청소년 전자담배 2027</span></div><div class="bk"><img src="assets/books/ai-preacher-앞표지.jpg?v=20261231" alt=""><span>AI 시대의 설교자</span></div><div class="bk"><img src="assets/books/wisdom-380-앞표지.jpg?v=20261231" alt=""><span>웨스트민스터 소요리문답</span></div><div class="bk"><img src="assets/books/big-picture-앞표지.jpg?v=20261231" alt=""><span>하나님의 빅 픽처</span></div><div class="bk"><img src="assets/books/window-of-god-앞표지.jpg?v=20261231" alt=""><span>하나님의 창</span></div><div class="bk"><img src="assets/books/boy-who-swallowed-light-앞표지.jpg?v=20261231" alt=""><span>빛을 삼킨 소년</span></div><div class="bk"><img src="assets/books/ugly-duckling-앞표지.jpg?v=20261231" alt=""><span>21세기 미운 오리 새끼</span></div><div class="bk"><img src="assets/books/youth-report-2027-앞표지.jpg?v=20261231" alt=""><span>2027 청소년 리포트</span></div><div class="bk"><img src="assets/books/youth-sexhealth-2027-앞표지.jpg?v=20261231" alt=""><span>청소년 성(性)건강 백서 2027</span></div><div class="bk"><img src="assets/books/youth-vape-2027-앞표지.jpg?v=20261231" alt=""><span>청소년 전자담배 2027</span></div><div class="bk"><img src="assets/books/ai-preacher-앞표지.jpg?v=20261231" alt=""><span>AI 시대의 설교자</span></div><div class="bk"><img src="assets/books/wisdom-380-앞표지.jpg?v=20261231" alt=""><span>웨스트민스터 소요리문답</span></div><div class="bk"><img src="assets/books/big-picture-앞표지.jpg?v=20261231" alt=""><span>하나님의 빅 픽처</span></div><div class="bk"><img src="assets/books/window-of-god-앞표지.jpg?v=20261231" alt=""><span>하나님의 창</span></div><div class="bk"><img src="assets/books/boy-who-swallowed-light-앞표지.jpg?v=20261231" alt=""><span>빛을 삼킨 소년</span></div><div class="bk"><img src="assets/books/ugly-duckling-앞표지.jpg?v=20261231" alt=""><span>21세기 미운 오리 새끼</span></div><div class="bk"><img src="assets/books/youth-report-2027-앞표지.jpg?v=20261231" alt=""><span>2027 청소년 리포트</span></div><div class="bk"><img src="assets/books/youth-sexhealth-2027-앞표지.jpg?v=20261231" alt=""><span>청소년 성(性)건강 백서 2027</span></div><div class="bk"><img src="assets/books/youth-vape-2027-앞표지.jpg?v=20261231" alt=""><span>청소년 전자담배 2027</span></div><div class="bk"><img src="assets/books/ai-preacher-앞표지.jpg?v=20261231" alt=""><span>AI 시대의 설교자</span></div><div class="bk"><img src="assets/books/wisdom-380-앞표지.jpg?v=20261231" alt=""><span>웨스트민스터 소요리문답</span></div><div class="bk"><img src="assets/books/big-picture-앞표지.jpg?v=20261231" alt=""><span>하나님의 빅 픽처</span></div><div class="bk"><img src="assets/books/window-of-god-앞표지.jpg?v=20261231" alt=""><span>하나님의 창</span></div><div class="bk"><img src="assets/books/boy-who-swallowed-light-앞표지.jpg?v=20261231" alt=""><span>빛을 삼킨 소년</span></div><div class="bk"><img src="assets/books/ugly-duckling-앞표지.jpg?v=20261231" alt=""><span>21세기 미운 오리 새끼</span></div><div class="bk"><img src="assets/books/youth-report-2027-앞표지.jpg?v=20261231" alt=""><span>2027 청소년 리포트</span></div><div class="bk"><img src="assets/books/youth-sexhealth-2027-앞표지.jpg?v=20261231" alt=""><span>청소년 성(性)건강 백서 2027</span></div><div class="bk"><img src="assets/books/youth-vape-2027-앞표지.jpg?v=20261231" alt=""><span>청소년 전자담배 2027</span></div></div>
+  <div class="brail"><div class="bk" data-book="ai-preacher"><img src="assets/books/ai-preacher-앞표지.jpg?v=20261231" alt="AI 시대의 설교자"><span>AI 시대의 설교자</span><a class="buy" href="books.html?book=ai-preacher">구매 신청</a></div><div class="bk" data-book="wisdom-380"><img src="assets/books/wisdom-380-앞표지.jpg?v=20261231" alt="웨스트민스터 소요리문답"><span>웨스트민스터 소요리문답</span><a class="buy" href="books.html?book=wisdom-380">구매 신청</a></div><div class="bk" data-book="big-picture"><img src="assets/books/big-picture-앞표지.jpg?v=20261231" alt="하나님의 빅 픽처"><span>하나님의 빅 픽처</span><a class="buy" href="books.html?book=big-picture">구매 신청</a></div><div class="bk" data-book="window-of-god"><img src="assets/books/window-of-god-앞표지.jpg?v=20261231" alt="하나님의 창"><span>하나님의 창</span><a class="buy" href="books.html?book=window-of-god">구매 신청</a></div><div class="bk" data-book="boy-who-swallowed-light"><img src="assets/books/boy-who-swallowed-light-앞표지.jpg?v=20261231" alt="빛을 삼킨 소년"><span>빛을 삼킨 소년</span><a class="buy" href="books.html?book=boy-who-swallowed-light">구매 신청</a></div><div class="bk" data-book="ugly-duckling"><img src="assets/books/ugly-duckling-앞표지.jpg?v=20261231" alt="21세기 미운 오리 새끼"><span>21세기 미운 오리 새끼</span><a class="buy" href="books.html?book=ugly-duckling">구매 신청</a></div><div class="bk" data-book="youth-report-2027"><img src="assets/books/youth-report-2027-앞표지.jpg?v=20261231" alt="2027 청소년 리포트"><span>2027 청소년 리포트</span><a class="buy" href="books.html?book=youth-report-2027">구매 신청</a></div><div class="bk" data-book="youth-sexhealth-2027"><img src="assets/books/youth-sexhealth-2027-앞표지.jpg?v=20261231" alt="청소년 성(性)건강 백서 2027"><span>청소년 성(性)건강 백서 2027</span><a class="buy" href="books.html?book=youth-sexhealth-2027">구매 신청</a></div><div class="bk" data-book="youth-vape-2027"><img src="assets/books/youth-vape-2027-앞표지.jpg?v=20261231" alt="청소년 전자담배 2027"><span>청소년 전자담배 2027</span><a class="buy" href="books.html?book=youth-vape-2027">구매 신청</a></div><div class="bk" data-book="ai-preacher"><img src="assets/books/ai-preacher-앞표지.jpg?v=20261231" alt="AI 시대의 설교자"><span>AI 시대의 설교자</span><a class="buy" href="books.html?book=ai-preacher">구매 신청</a></div><div class="bk" data-book="wisdom-380"><img src="assets/books/wisdom-380-앞표지.jpg?v=20261231" alt="웨스트민스터 소요리문답"><span>웨스트민스터 소요리문답</span><a class="buy" href="books.html?book=wisdom-380">구매 신청</a></div><div class="bk" data-book="big-picture"><img src="assets/books/big-picture-앞표지.jpg?v=20261231" alt="하나님의 빅 픽처"><span>하나님의 빅 픽처</span><a class="buy" href="books.html?book=big-picture">구매 신청</a></div><div class="bk" data-book="window-of-god"><img src="assets/books/window-of-god-앞표지.jpg?v=20261231" alt="하나님의 창"><span>하나님의 창</span><a class="buy" href="books.html?book=window-of-god">구매 신청</a></div><div class="bk" data-book="boy-who-swallowed-light"><img src="assets/books/boy-who-swallowed-light-앞표지.jpg?v=20261231" alt="빛을 삼킨 소년"><span>빛을 삼킨 소년</span><a class="buy" href="books.html?book=boy-who-swallowed-light">구매 신청</a></div><div class="bk" data-book="ugly-duckling"><img src="assets/books/ugly-duckling-앞표지.jpg?v=20261231" alt="21세기 미운 오리 새끼"><span>21세기 미운 오리 새끼</span><a class="buy" href="books.html?book=ugly-duckling">구매 신청</a></div><div class="bk" data-book="youth-report-2027"><img src="assets/books/youth-report-2027-앞표지.jpg?v=20261231" alt="2027 청소년 리포트"><span>2027 청소년 리포트</span><a class="buy" href="books.html?book=youth-report-2027">구매 신청</a></div><div class="bk" data-book="youth-sexhealth-2027"><img src="assets/books/youth-sexhealth-2027-앞표지.jpg?v=20261231" alt="청소년 성(性)건강 백서 2027"><span>청소년 성(性)건강 백서 2027</span><a class="buy" href="books.html?book=youth-sexhealth-2027">구매 신청</a></div><div class="bk" data-book="youth-vape-2027"><img src="assets/books/youth-vape-2027-앞표지.jpg?v=20261231" alt="청소년 전자담배 2027"><span>청소년 전자담배 2027</span><a class="buy" href="books.html?book=youth-vape-2027">구매 신청</a></div><div class="bk" data-book="ai-preacher"><img src="assets/books/ai-preacher-앞표지.jpg?v=20261231" alt="AI 시대의 설교자"><span>AI 시대의 설교자</span><a class="buy" href="books.html?book=ai-preacher">구매 신청</a></div><div class="bk" data-book="wisdom-380"><img src="assets/books/wisdom-380-앞표지.jpg?v=20261231" alt="웨스트민스터 소요리문답"><span>웨스트민스터 소요리문답</span><a class="buy" href="books.html?book=wisdom-380">구매 신청</a></div><div class="bk" data-book="big-picture"><img src="assets/books/big-picture-앞표지.jpg?v=20261231" alt="하나님의 빅 픽처"><span>하나님의 빅 픽처</span><a class="buy" href="books.html?book=big-picture">구매 신청</a></div><div class="bk" data-book="window-of-god"><img src="assets/books/window-of-god-앞표지.jpg?v=20261231" alt="하나님의 창"><span>하나님의 창</span><a class="buy" href="books.html?book=window-of-god">구매 신청</a></div><div class="bk" data-book="boy-who-swallowed-light"><img src="assets/books/boy-who-swallowed-light-앞표지.jpg?v=20261231" alt="빛을 삼킨 소년"><span>빛을 삼킨 소년</span><a class="buy" href="books.html?book=boy-who-swallowed-light">구매 신청</a></div><div class="bk" data-book="ugly-duckling"><img src="assets/books/ugly-duckling-앞표지.jpg?v=20261231" alt="21세기 미운 오리 새끼"><span>21세기 미운 오리 새끼</span><a class="buy" href="books.html?book=ugly-duckling">구매 신청</a></div><div class="bk" data-book="youth-report-2027"><img src="assets/books/youth-report-2027-앞표지.jpg?v=20261231" alt="2027 청소년 리포트"><span>2027 청소년 리포트</span><a class="buy" href="books.html?book=youth-report-2027">구매 신청</a></div><div class="bk" data-book="youth-sexhealth-2027"><img src="assets/books/youth-sexhealth-2027-앞표지.jpg?v=20261231" alt="청소년 성(性)건강 백서 2027"><span>청소년 성(性)건강 백서 2027</span><a class="buy" href="books.html?book=youth-sexhealth-2027">구매 신청</a></div><div class="bk" data-book="youth-vape-2027"><img src="assets/books/youth-vape-2027-앞표지.jpg?v=20261231" alt="청소년 전자담배 2027"><span>청소년 전자담배 2027</span><a class="buy" href="books.html?book=youth-vape-2027">구매 신청</a></div><div class="bk" data-book="ai-preacher"><img src="assets/books/ai-preacher-앞표지.jpg?v=20261231" alt="AI 시대의 설교자"><span>AI 시대의 설교자</span><a class="buy" href="books.html?book=ai-preacher">구매 신청</a></div><div class="bk" data-book="wisdom-380"><img src="assets/books/wisdom-380-앞표지.jpg?v=20261231" alt="웨스트민스터 소요리문답"><span>웨스트민스터 소요리문답</span><a class="buy" href="books.html?book=wisdom-380">구매 신청</a></div><div class="bk" data-book="big-picture"><img src="assets/books/big-picture-앞표지.jpg?v=20261231" alt="하나님의 빅 픽처"><span>하나님의 빅 픽처</span><a class="buy" href="books.html?book=big-picture">구매 신청</a></div><div class="bk" data-book="window-of-god"><img src="assets/books/window-of-god-앞표지.jpg?v=20261231" alt="하나님의 창"><span>하나님의 창</span><a class="buy" href="books.html?book=window-of-god">구매 신청</a></div><div class="bk" data-book="boy-who-swallowed-light"><img src="assets/books/boy-who-swallowed-light-앞표지.jpg?v=20261231" alt="빛을 삼킨 소년"><span>빛을 삼킨 소년</span><a class="buy" href="books.html?book=boy-who-swallowed-light">구매 신청</a></div><div class="bk" data-book="ugly-duckling"><img src="assets/books/ugly-duckling-앞표지.jpg?v=20261231" alt="21세기 미운 오리 새끼"><span>21세기 미운 오리 새끼</span><a class="buy" href="books.html?book=ugly-duckling">구매 신청</a></div><div class="bk" data-book="youth-report-2027"><img src="assets/books/youth-report-2027-앞표지.jpg?v=20261231" alt="2027 청소년 리포트"><span>2027 청소년 리포트</span><a class="buy" href="books.html?book=youth-report-2027">구매 신청</a></div><div class="bk" data-book="youth-sexhealth-2027"><img src="assets/books/youth-sexhealth-2027-앞표지.jpg?v=20261231" alt="청소년 성(性)건강 백서 2027"><span>청소년 성(性)건강 백서 2027</span><a class="buy" href="books.html?book=youth-sexhealth-2027">구매 신청</a></div><div class="bk" data-book="youth-vape-2027"><img src="assets/books/youth-vape-2027-앞표지.jpg?v=20261231" alt="청소년 전자담배 2027"><span>청소년 전자담배 2027</span><a class="buy" href="books.html?book=youth-vape-2027">구매 신청</a></div></div>
+</section>
+
+<section class="sources" id="sources" aria-label="근거와 출처">
+  <div class="shd"><em>SOURCES</em><b>근거 · 출처</b><span>메인 화면의 통계 카드 네 가지에 대한 근거입니다. 카드를 누르면 해당 항목으로 이동합니다.</span></div>
+  <div class="slist">
+    <article class="sitem" id="src-1">
+      <span class="sno">01 · 청소년 종교 없음</span>
+      <b>청소년 종교 없음 83%</b>
+      <p>한국갤럽 「한국의 종교 1983-2025 (3) 10대(13~18세)의 종교」 · 2025년 3~11월 조사(2026. 5. 14. 공개) · 전국 13~18세 1,039명, ±1.1%p</p>
+      <div class="smeta"><a class="slink" href="https://www.gallup.co.kr/gallupdb/reportContent.asp?seqNo=1640" target="_blank" rel="noopener">한국갤럽 원문 보기 →</a></div>
+    </article>
+    <article class="sitem" id="src-2">
+      <span class="sno">02 · 종교를 믿지 않는 이유 (성인)</span>
+      <b>성인 비종교인 — 관심 없어서 52% · 정신적·시간적 여유 없음 20% · 종교에 대한 불신·실망 13% · 나 자신을 믿기 때문 10%</b>
+      <p>한국갤럽 「한국인의 종교 1983-2025 (1) 종교 현황」 · 2025년 조사(2026. 3. 26. 공개) · 만 19세 이상 비종교인 2,815명 대상 (청소년 응답이 아닙니다)</p>
+      <div class="smeta"><a class="slink" href="https://www.gallup.co.kr/gallupdb/reportContent.asp?seqNo=1628" target="_blank" rel="noopener">한국갤럽 원문 보기 →</a></div>
+    </article>
+    <article class="sitem" id="src-3">
+      <span class="sno">03 · 7개 교단 합계 교인</span>
+      <b>7개 교단 합계 교인 6,437,015명 · 교회 35,237곳</b>
+      <p>뉴스앤조이 데이터룸 「7개 교단 합계」 (2026. 11. 6. 기준) · 예장통합·예장합동·감리회·기성·고신·기장·합신 7개 교단 합계(백석·기하성·기침 등 제외) · 2025년 말 기준(2026년 총회 보고, 교단별 기준일 차이 있음)</p>
+      <div class="smeta"><a class="slink" href="https://data.newsnjoy.or.kr/factbook/stats/total/members" target="_blank" rel="noopener">데이터룸 교인 수 →</a><a class="slink" href="https://data.newsnjoy.or.kr/factbook/stats/total/churches" target="_blank" rel="noopener">교회 수 →</a></div>
+    </article>
+    <article class="sitem" id="src-4">
+      <span class="sno">04 · 연도별 교회 수</span>
+      <b>연도별 교회 수 35,641 → 35,515 → 35,237</b>
+      <p>뉴스앤조이 데이터룸 「7개 교단 합계 교회 수」 · 결산연도 2023 → 2024 → 2025 (총회 보고연도 2024·2025·2026 기준) · 2026. 11. 6. 기준</p>
+      <div class="smeta"><a class="slink" href="https://data.newsnjoy.or.kr/factbook/stats/total/churches" target="_blank" rel="noopener">데이터룸 교회 수 →</a></div>
+    </article>
+  </div>
 </section>
 
 <script>
-(function(){var hd=document.querySelector('.hd');function on(){hd.classList.toggle('stuck', window.scrollY>60);}window.addEventListener('scroll',on,{passive:true});on();})();
+(function(){
+  var hd=document.querySelector('.hd');
+  var nav=hd?hd.querySelector('nav'):null;
+  var pill=nav?nav.querySelector('.pill'):null;
+  var links=nav?Array.prototype.slice.call(nav.querySelectorAll('a')):null;
+  var active=null;
+  for(var i=0;i<links.length;i++){ if(links[i].classList.contains('on')) active=links[i]; }
+  function moveTo(a){
+    if(!pill||!a) return;
+    pill.style.width=a.offsetWidth+'px';
+    pill.style.transform='translate('+a.offsetLeft+'px,-50%)';
+    pill.classList.add('on');
+  }
+  function place(){
+    if(!nav||!pill) return;
+    if(active) moveTo(active); else pill.classList.remove('on');
+  }
+  if(nav&&pill){
+    for(var j=0;j<links.length;j++){
+      (function(a){
+        a.addEventListener('mouseenter',function(){ a.classList.add('hot'); moveTo(a); });
+        a.addEventListener('mouseleave',function(){ a.classList.remove('hot'); });
+        a.addEventListener('focus',function(){ a.classList.add('hot'); moveTo(a); });
+        a.addEventListener('blur',function(){ a.classList.remove('hot'); });
+      })(links[j]);
+    }
+    nav.addEventListener('mouseleave',function(){ place(); });
+    nav.addEventListener('focusout',function(e){ setTimeout(function(){ if(!nav.contains(document.activeElement)) place(); },0); });
+  }
+  function on(){ hd.classList.toggle('stuck', window.scrollY>60); place(); }
+  window.addEventListener('scroll',on,{passive:true});
+  window.addEventListener('resize',place);
+  if(document.fonts&&document.fonts.ready) document.fonts.ready.then(place);
+  window.addEventListener('load',place);
+  on();
+})();
+</script>
+<script>
+(function(){
+  var stats=document.querySelector('.stats');
+  if(!stats) return;
+  var cards=stats.querySelectorAll('.gcard');
+  var cnts=stats.querySelectorAll('.cnt');
+  var calm=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function fmt(n,comma){ var v=Math.round(n); return comma ? v.toLocaleString('ko-KR') : String(v); }
+  function runCounters(){
+    for(var i=0;i<cnts.length;i++){
+      (function(el){
+        var to=Number(el.getAttribute('data-to'))||0, comma=el.getAttribute('data-comma')==='1';
+        if(calm){ el.textContent=fmt(to,comma); return; }
+        var t0=null, dur=1700;
+        function tick(now){
+          if(t0===null) t0=now;
+          var p=Math.min(1,(now-t0)/dur), e=1-Math.pow(1-p,3);
+          el.textContent=fmt(to*e,comma);
+          if(p<1) requestAnimationFrame(tick);
+        }
+        requestAnimationFrame(tick);
+      })(cnts[i]);
+    }
+  }
+  function play(){ if(stats.classList.contains('play')) return; stats.classList.add('play'); runCounters(); }
+  if(calm){ play(); }
+  else if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(ents){
+      for(var i=0;i<ents.length;i++){ if(ents[i].isIntersecting){ play(); io.disconnect(); break; } }
+    },{threshold:.3});
+    io.observe(stats);
+  } else { play(); }
+
+  for(var j=0;j<cards.length;j++){
+    cards[j].addEventListener('click', function(){
+      var c=this;
+      c.classList.remove('glint'); void c.offsetWidth; c.classList.add('glint');
+      setTimeout(function(){ c.classList.remove('glint'); }, 820);
+      var id=c.getAttribute('data-src');
+      var t=id&&document.getElementById(id);
+      if(t){ setTimeout(function(){ t.classList.remove('hit'); void t.offsetWidth; t.classList.add('hit'); setTimeout(function(){ t.classList.remove('hit'); }, 2600); }, 350); }
+    });
+  }
+})();
 </script>
 </body></html>

@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>무료 배경 화면 — 엔학고레 목회지원센터</title>
+<meta name="description" content="말씀과 교회의 풍경을 담은 무료 배경 화면 18장. 핸드폰 11장 · 컴퓨터 7장, 값없이 내려받아 쓰세요.">
+<link rel="icon" href="assets/favicon.svg">
+<style>
+@font-face{font-family:P;src:url('assets/fonts/Pretendard.woff2') format('woff2');font-weight:100 900;}
+*{box-sizing:border-box;margin:0;padding:0;font-family:P,'Noto Sans KR',sans-serif;}
+html{background:#0c2a5e;overflow-x:hidden;}
+body{width:1440px;margin:0 auto;min-height:1080px;color:#fff;position:relative;overflow-x:hidden;overflow-x:clip;
+  background:#164a86 url('assets/city-day.jpg') center 38%/cover no-repeat;}
+body:before{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(24,78,146,.16) 0%,rgba(14,52,108,.30) 30%,rgba(12,44,96,.62) 48%,rgba(7,24,56,.90) 100%);}
+body:after{content:'';position:absolute;right:-60px;top:-80px;width:900px;height:700px;background:radial-gradient(closest-side,rgba(70,140,255,.34),rgba(70,140,255,0) 72%);pointer-events:none;}
+.bgc{position:absolute;left:0;top:0;width:1440px;z-index:0;-webkit-mask-image:linear-gradient(180deg,#000 55%,rgba(0,0,0,0) 96%);mask-image:linear-gradient(180deg,#000 55%,rgba(0,0,0,0) 96%);}
+.bgc img{width:100%;display:block;}
+.bgc:after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,38,86,.34) 0%,rgba(10,38,86,.55) 55%,rgba(9,32,72,.9) 100%);}
+.wrap{position:relative;z-index:2;min-height:1080px;display:flex;flex-direction:column;padding:0 56px 46px;}
+
+.hd{position:relative;height:0;z-index:40;}
+.hd .brand{position:absolute;left:0;top:20px;display:flex;align-items:center;gap:10px;text-decoration:none;}
+.hd .brand img{height:44px;width:auto;display:block;}
+.hd nav{position:absolute;top:14px;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:20px;height:70px;padding:0 26px 0 34px;border-radius:999px;white-space:nowrap;
+  background:rgba(255,255,255,.16);backdrop-filter:blur(22px) saturate(1.6);-webkit-backdrop-filter:blur(22px) saturate(1.6);
+  border:1.5px solid rgba(255,255,255,.5);box-shadow:0 18px 40px rgba(4,20,52,.38),inset 0 1px 0 rgba(255,255,255,.55);}
+.hd nav a{font-size:16.5px;font-weight:700;letter-spacing:-.035em;color:#eaf2ff;text-decoration:none;transition:color .2s,background .2s;}
+.hd nav a:hover{color:#fff;}
+.hd nav a.on{background:#fff;color:#12377e;padding:11px 24px;border-radius:999px;box-shadow:0 10px 22px rgba(4,20,54,.34);}
+.hd nav a.acct{font-size:15px;font-weight:600;color:#cfe0ff;padding-left:22px;border-left:1.5px solid rgba(255,255,255,.35);}
+
+.top{margin-top:116px;text-align:center;}
+.top em{display:inline-block;font-style:normal;font-size:12.5px;font-weight:800;letter-spacing:.18em;color:#f6e3b4;background:rgba(244,212,134,.12);border:1px solid rgba(244,212,134,.45);padding:6px 15px;border-radius:999px;}
+.top h1{font-size:60px;font-weight:800;letter-spacing:-.05em;line-height:1.08;margin-top:14px;text-shadow:0 10px 34px rgba(3,18,48,.55);}
+.top p{font-size:17px;color:rgba(224,236,255,.9);font-weight:500;margin-top:12px;line-height:1.6;}
+.top p b{color:#f6e3b4;font-weight:800;}
+.backlink{display:inline-flex;align-items:center;gap:6px;margin-top:14px;font-size:13.5px;font-weight:700;color:#dbe9ff;text-decoration:none;background:rgba(255,255,255,.10);border:1.5px solid rgba(255,255,255,.32);padding:7px 14px;border-radius:999px;transition:background .2s,color .2s,border-color .2s;}
+.backlink:hover{background:#fff;color:#12377e;border-color:#fff;}
+
+.tools{position:sticky;top:12px;z-index:30;margin-top:26px;padding:14px 18px 13px;border-radius:24px;
+  background:rgba(11,34,78,.78);backdrop-filter:blur(22px) saturate(1.35);-webkit-backdrop-filter:blur(22px) saturate(1.35);
+  border:1.5px solid rgba(255,255,255,.34);box-shadow:0 22px 50px rgba(3,16,42,.45),inset 0 1px 0 rgba(255,255,255,.35);}
+.trow{display:flex;align-items:center;gap:14px;flex-wrap:wrap;}
+.count{font-size:14.5px;font-weight:700;color:rgba(219,233,255,.82);white-space:nowrap;}
+.count b{font-size:22px;font-weight:800;color:#f6e3b4;margin:0 2px;font-variant-numeric:tabular-nums;}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px;}
+.chip{appearance:none;cursor:pointer;display:inline-flex;align-items:center;gap:7px;font-family:P;font-size:15px;font-weight:800;letter-spacing:-.02em;
+  color:#dbe9ff;background:rgba(255,255,255,.10);border:1.5px solid rgba(255,255,255,.30);padding:8px 16px;border-radius:999px;transition:all .2s ease;}
+.chip i.cd{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--c);}
+.chip b{font-weight:800;opacity:.62;font-size:13px;margin-left:1px;font-variant-numeric:tabular-nums;}
+.chip:hover{background:rgba(255,255,255,.2);}
+.chip.on{background:#fff;color:#12377e;border-color:#fff;box-shadow:0 8px 22px rgba(4,18,44,.35);}
+.chip.on b{opacity:.7;}
+
+.zipbar{display:flex;align-items:center;gap:10px;margin-top:14px;flex-wrap:wrap;}
+.zl{display:inline-flex;align-items:center;gap:8px;font-size:13.5px;font-weight:800;color:rgba(219,233,255,.84);letter-spacing:-.01em;margin-right:4px;}
+.zl svg{width:19px;height:19px;stroke:#f4d486;stroke-width:2.1;fill:none;stroke-linecap:round;stroke-linejoin:round;}
+.zip{display:inline-flex;align-items:center;gap:7px;text-decoration:none;font-size:13.5px;font-weight:800;letter-spacing:-.02em;color:#f6e3b4;
+  background:rgba(246,214,130,.10);border:1.5px solid rgba(246,214,130,.42);padding:8px 14px;border-radius:999px;transition:all .2s ease;}
+.zip b{font-weight:800;color:#fff;font-variant-numeric:tabular-nums;}
+.zip i{font-style:normal;font-size:10px;font-weight:800;letter-spacing:.08em;color:#f4d486;background:rgba(244,212,134,.14);border-radius:6px;padding:2px 6px;}
+.zip:hover{background:#f4d486;color:#132a56;border-color:#f4d486;}
+.zip:hover b,.zip:hover i{color:#132a56;}
+.zip:hover i{background:rgba(19,42,86,.12);}
+
+.sec{margin-top:30px;}
+.sec[hidden]{display:none !important;}
+.sechead{display:flex;align-items:center;gap:12px;flex-wrap:wrap;}
+.sechead em{font-style:normal;font-size:11.5px;font-weight:800;letter-spacing:.16em;color:#f6e3b4;background:rgba(244,212,134,.12);border:1px solid rgba(244,212,134,.45);padding:5px 12px;border-radius:999px;}
+.sechead h2{font-size:27px;font-weight:800;letter-spacing:-.045em;text-shadow:0 6px 20px rgba(3,18,48,.5);}
+.sechead span{font-size:13.5px;font-weight:600;color:rgba(219,233,255,.75);}
+.gal{display:grid;gap:14px;margin-top:14px;}
+.gal.phone{grid-template-columns:repeat(5,1fr);}
+.gal.comp{grid-template-columns:repeat(3,1fr);}
+.tpl{display:flex;flex-direction:column;border-radius:18px;overflow:hidden;
+  background:rgba(255,255,255,.105);border:1.5px solid rgba(255,255,255,.28);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  box-shadow:0 14px 30px rgba(4,18,44,.26),inset 0 1px 0 rgba(255,255,255,.28);
+  transition:background .2s ease,transform .2s ease,border-color .2s ease,box-shadow .2s ease;}
+.tpl:hover{background:rgba(255,255,255,.17);transform:translateY(-3px);border-color:rgba(244,212,134,.7);box-shadow:0 22px 44px rgba(3,16,42,.45),inset 0 1px 0 rgba(255,255,255,.35);}
+.tpl .shot{position:relative;display:block;background:rgba(8,24,56,.4);overflow:hidden;flex:none;}
+.tpl .shot img{display:block;width:100%;height:auto;}
+.zoom{position:absolute;right:8px;bottom:8px;display:inline-flex;align-items:center;font-size:11px;font-weight:800;letter-spacing:-.01em;
+  color:#eaf2ff;background:rgba(6,20,48,.66);border:1px solid rgba(255,255,255,.4);padding:4px 9px;border-radius:999px;
+  backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);opacity:0;transition:opacity .2s ease;}
+.tpl:hover .zoom,.shot:focus-visible .zoom{opacity:1;}
+.tpl .body{display:flex;align-items:center;justify-content:space-between;gap:6px;padding:9px 10px 10px;}
+.tpl .code{font-size:12px;font-weight:800;letter-spacing:-.01em;color:#f6e3b4;line-height:1.35;}
+.tpl .dl{flex:none;display:inline-flex;align-items:center;text-decoration:none;font-size:11.5px;font-weight:800;color:#eaf2ff;background:rgba(255,255,255,.10);border:1.5px solid rgba(255,255,255,.38);padding:5px 10px;border-radius:999px;transition:all .2s ease;}
+.tpl:hover .dl{background:#f6d682;color:#11316c;border-color:#f6d682;}
+.note{margin-top:14px;font-size:12.5px;color:rgba(213,228,255,.72);font-weight:500;line-height:1.6;}
+
+.footline{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-top:26px;padding-top:20px;border-top:1px solid rgba(255,255,255,.18);font-size:12.5px;color:rgba(213,228,255,.68);}
+.footline a{color:#f6e3b4;font-weight:700;text-decoration:none;}
+.footline a:hover{color:#fff;}
+
+@media (max-width:760px){
+  html{zoom:1 !important;}
+  body{width:100%;min-height:100vh;background:#164a86 linear-gradient(180deg,#164a86 0%,#0f3874 40%,#0a2454 78%,#071a3c 100%);overflow-x:hidden;}
+  body:before{display:none;}
+  .bgc{display:none;}
+  .wrap{padding:0 16px 28px;min-height:100vh;}
+  .hd{height:auto;width:100%;min-width:0;}
+  .hd .brand{position:static;padding-top:16px;}
+  .hd .brand img{height:34px;}
+  .hd nav{position:static;transform:none;margin-top:12px;height:auto;width:100%;max-width:100%;min-width:0;padding:8px 10px;gap:2px 14px;overflow-x:auto;border-radius:18px;justify-content:flex-start;-webkit-overflow-scrolling:touch;scrollbar-width:none;}
+  .hd nav::-webkit-scrollbar{display:none;}
+  .hd nav a{font-size:13.5px;padding:6px 2px;white-space:nowrap;}
+  .hd nav a.on{padding:8px 13px;font-size:13.5px;}
+  .hd nav a.acct{padding-left:13px;border-left-width:1px;font-size:12.5px;}
+  .top{margin-top:22px;}
+  .top em{font-size:10.5px;padding:5px 11px;}
+  .top h1{font-size:36px;margin-top:10px;}
+  .top p{font-size:13.5px;line-height:1.55;padding:0 2px;margin-top:9px;}
+  .backlink{font-size:12px;padding:6px 12px;margin-top:12px;}
+  .tools{position:static;margin-top:16px;padding:13px 12px 12px;border-radius:20px;}
+  .count{font-size:12.5px;}
+  .count b{font-size:18px;}
+  .chips{gap:6px;}
+  .chip{font-size:12.5px;padding:7px 12px;gap:5px;}
+  .chip b{font-size:11px;}
+  .zipbar{gap:6px;margin-top:12px;}
+  .zl{width:100%;font-size:12px;}
+  .zip{font-size:12px;padding:7px 10px;gap:5px;}
+  .zip i{font-size:9px;padding:2px 4px;}
+  .sec{margin-top:22px;}
+  .sechead h2{font-size:21px;}
+  .sechead span{font-size:11.5px;}
+  .gal.phone{grid-template-columns:repeat(2,1fr);gap:10px;}
+  .gal.comp{grid-template-columns:1fr;gap:10px;}
+  .tpl{border-radius:14px;}
+  .zoom{opacity:1;font-size:10px;padding:3px 7px;}
+  .tpl .body{padding:8px 8px 9px;}
+  .tpl .code{font-size:11px;}
+  .tpl .dl{font-size:10.5px;padding:4px 8px;}
+  .note{font-size:11.5px;}
+  .footline{flex-direction:column;align-items:flex-start;gap:5px;font-size:11.5px;margin-top:20px;padding-top:14px;}
+}
+</style><script src="fit.js" defer></script>
+<script src="assets/js/member.js?v=20261231a" defer></script>
+</head>
+<body>
+<div class="bgc"><img src="assets/hero-church.png" alt=""></div>
+<div class="wrap">
+  <header class="hd">
+    <a class="brand" href="index.html"><img src="assets/enhagore-logo-white.svg" alt="엔학고레 목회지원센터"></a>
+    <nav><a href="about.html">엔학고레 소개</a><a class="on" href="share.html">무료 지원</a><a href="ministry.html">목회 지원</a><a href="news.html">소식</a><a href="gathering.html">정기 모임</a><a href="lecture.html">AI 강의</a><a href="#">동역 신청</a><a href="board.html">동역자 게시판</a><a class="acct" href="account.html">회원가입 · 로그인</a></nav>
+  </header>
+
+  <div class="top">
+    <em>FREE WALLPAPER · 무료 배경 화면</em>
+    <h1>배경 화면</h1>
+    <p>말씀과 교회의 풍경을 담은 배경 화면 <b>18장</b> — 핸드폰 11장 · 컴퓨터 7장.<br>값없이 내려받아 핸드폰 잠금 화면과 컴퓨터 바탕 화면에 쓰세요.</p>
+    <a class="backlink" href="share.html">← 무료 지원으로</a>
+  </div>
+
+  <section class="tools" aria-label="배경 화면 골라 보기">
+    <div class="trow"><div class="count">보이는 배경 <b id="hit">18</b>장</div></div>
+    <div class="chips" id="chips">
+      <button type="button" class="chip on" data-d="all"><i class="cd" style="--c:#ffffff"></i>전체<b>18</b></button>
+      <button type="button" class="chip" data-d="phone"><i class="cd" style="--c:#F4D486"></i>핸드폰<b>11</b></button>
+      <button type="button" class="chip" data-d="comp"><i class="cd" style="--c:#7FE0C4"></i>컴퓨터<b>7</b></button>
+    </div>
+  </section>
+
+  <div class="zipbar">
+    <span class="zl"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v10m0 0l-3.6-3.6M12 13l3.6-3.6M4 17v2.5A1.5 1.5 0 0 1 5.5 21h13a1.5 1.5 0 0 0 1.5-1.5V17"/></svg>한꺼번에 내려받기</span>
+    <a class="zip" href="downloads/wall/zip/%EB%B0%B0%EA%B2%BD%ED%99%94%EB%A9%B4-%EC%A0%84%EC%B2%B4-18%EC%9E%A5.zip" download><span>배경 화면 전체</span><b>18장</b><i>ZIP</i></a>
+  </div>
+
+  <section class="sec" data-d="phone">
+    <div class="sechead"><em>PHONE</em><h2>핸드폰 배경</h2><span>세로 11장 · 756×1344 ~ 1086×1448px JPG</span></div>
+    <div class="gal phone">
+    <article class="tpl"><a class="shot" href="downloads/wall/orig/month-1.jpg" target="_blank" rel="noopener" aria-label="노을 십자가 원본 크게 보기"><img src="downloads/wall/thumb/month-1.webp" width="500" height="889" loading="lazy" decoding="async" alt="노을 십자가 배경 화면"><span class="zoom">크게 보기</span></a><div class="body"><span class="code">이달의 말씀 배경 1 · 노을 십자가</span><a class="dl" href="downloads/wall/orig/month-1.jpg" download="month-1.jpg">JPG</a></div></article>
+    <article class="tpl"><a class="shot" href="downloads/wall/orig/month-2.jpg" target="_blank" rel="noopener" aria-label="눈 내린 교회 원본 크게 보기"><img src="downloads/wall/thumb/month-2.webp" width="500" height="889" loading="lazy" decoding="async" alt="눈 내린 교회 배경 화면"><span class="zoom">크게 보기</span></a><div class="body"><span class="code">이달의 말씀 배경 2 · 눈 내린 교회</span><a class="dl" href="downloads/wall/orig/month-2.jpg" download="month-2.jpg">JPG</a></div></article>
+    <article class="tpl"><a class="shot" href="downloads/wall/orig/month-3.jpg" target="_blank" rel="noopener" aria-label="빛 드는 숲길 원본 크게 보기"><img src="downloads/wall/thumb/month-3.webp" width="500" height="889" loading="lazy" decoding="async" alt="빛 드는 숲길 배경 화면"><span class="zoom">크게 보기</span></a><div class="body"><span class="code">이달의 말씀 배경 3 · 빛 드는 숲길</span><a class="dl" href="downloads/wall/orig/month-3.jpg" download="month-3.jpg">JPG</a></div></article>
+    <article class="tpl"><a class="shot" href="downloads/wall/orig/month-4.jpg" target="_blank" rel="noopener" aria-label="빈 무덤의 아침 원본 크게 보기"><img src="downloads/wall/thumb/month-4.webp" width="500" height="889" loading="lazy" decoding="async" alt="빈 무덤의 아침 배경 화면"><span class="zoom">크게 보기</span></a><div class="body"><span class="code">이달의 말씀 배경 4 · 빈 무덤의 아침</span><a class="dl" href="downloads/wall/orig/month-4.jpg" download="month-4.jpg">JPG</a></div></article>
+    <article class="tpl"><a class="shot" href="downloads/wall/orig/g1.jpg" target="_blank" rel="noopener" aria-label="먹구름 위 십자가 (흑백) 원본 크게 보기"><img src="downloads/wall/thumb/g1.webp" width="500" height="667" loading="lazy" decoding="async" alt="먹구름 위 십자가 (흑백) 배경 화면"><span class="zoom">크게 보기</span></a><div class="body"><span class="code">먹구름 위 십자가 (흑백)</span><a class="dl" href="downloads/wall/orig/g1.jpg" download="g1.jpg">JPG</a></div></article>
+    <article class="tpl"><a class="shot" href="downloads/wall/orig/g2.jpg" target="_blank" rel="noopener" aria-label="도시 속 종탑 (흑백) 원본 크게 보기"><img src="downloads/wall/thumb/g2.webp" width="500" height="667" loading="lazy" decoding="async" alt="도시 속 종탑 (흑백) 배경 화면"><span class="zoom">크게 보기</span></a><div class="body"><span class="code">도시 속 종탑 (흑백)</span><a class="dl" href="downloads/wall/orig/g2.jpg" download="g2.jpg">JPG</a></div></article>
+    <article class="tpl"><a class="shot" href="downloads/wall/orig/g3.jpg" target="_blank" rel="noopener" aria-label="빛 내리는 성당 (흑백) 원본 크게 보기"><img src="downloads/wall/thumb/g3.webp" width="500" height="667" loading="lazy" decoding="async" alt="빛 내리는 성당 (흑백) 배경 화면"><span class="zoom">크게 보기</span></a><div class="body"><span class="code">빛 내리는 성당 (흑백)</span><a class="dl" href="downloads/wall/orig/g3.jpg" download="g3.jpg">JPG</a></div></article>
+    <article class="tpl"><a class="shot" href="downloads/wall/orig/p1.jpg" target="_blank" rel="noopener" aria-label="먹구름 위의 십자가 원본 크게 보기"><img src="downloads/wall/thumb/p1.webp" width="500" height="888" loading="lazy" decoding="async" alt="먹구름 위의 십자가 배경 화면"><span class="zoom">크게 보기</span></a><div class="body"><span class="code">먹구름 위의 십자가</span><a class="dl" href="downloads/wall/orig/p1.jpg" download="p1.jpg">JPG</a></div></article>
+    <article class="tpl"><a class="shot" href="downloads/wall/orig/p2.jpg" target="_blank" rel="noopener" aria-label="도시의 첨탑 (흑백) 원본 크게 보기"><img src="downloads/wall/thumb/p2.webp" width="500" height="889" loading="lazy" decoding="async" alt="도시의 첨탑 (흑백) 배경 화면"><span class="zoom">크게 보기</span></a><div class="body"><span class="code">도시의 첨탑 (흑백)</span><a class="dl" href="downloads/wall/orig/p2.jpg" download="p2.jpg">JPG</a></div></article>
+    <article class="tpl"><a class="shot" href="downloads/wall/orig/p3.jpg" target="_blank" rel="noopener" aria-label="성당의 빛줄기 (흑백) 원본 크게 보기"><img src="downloads/wall/thumb/p3.webp" width="500" height="889" loading="lazy" decoding="async" alt="성당의 빛줄기 (흑백) 배경 화면"><span class="zoom">크게 보기</span></a><div class="body"><span class="code">성당의 빛줄기 (흑백)</span><a class="dl" href="downloads/wall/orig/p3.jpg" download="p3.jpg">JPG</a></div></article>
+    <article class="tpl"><a class="shot" href="downloads/wall/orig/w1.jpg" target="_blank" rel="noopener" aria-label="수채 십자가 — 흰 바탕 원본 크게 보기"><img src="downloads/wall/thumb/w1.webp" width="500" height="889" loading="lazy" decoding="async" alt="수채 십자가 — 흰 바탕 배경 화면"><span class="zoom">크게 보기</span></a><div class="body"><span class="code">수채 십자가 — 흰 바탕</span><a class="dl" href="downloads/wall/orig/w1.jpg" download="w1.jpg">JPG</a></div></article>
+    </div>
+  </section>
+
+  <section class="sec" data-d="comp">
+    <div class="sechead"><em>COMPUTER</em><h2>컴퓨터 배경</h2><span>가로 7장 · 1344×756px JPG</span></div>
+    <div class="gal comp">
+    <article class="tpl"><a class="shot" href="downloads/wall/orig/c1.jpg" target="_blank" rel="noopener" aria-label="빈 무덤의 아침 (수채화) 원본 크게 보기"><img src="downloads/wall/thumb/c1.webp" width="500" height="281" loading="lazy" decoding="async" alt="빈 무덤의 아침 (수채화) 배경 화면"><span class="zoom">크게 보기</span></a><div class="body"><span class="code">빈 무덤의 아침 (수채화)</span><a class="dl" href="downloads/wall/orig/c1.jpg" download="c1.jpg">JPG</a></div></article>
+    <article class="tpl"><a class="shot" href="downloads/wall/orig/c2.jpg" target="_blank" rel="noopener" aria-label="황금 들판 (수채화) 원본 크게 보기"><img src="downloads/wall/thumb/c2.webp" width="500" height="281" loading="lazy" decoding="async" alt="황금 들판 (수채화) 배경 화면"><span class="zoom">크게 보기</span></a><div class="body"><span class="code">황금 들판 (수채화)</span><a class="dl" href="downloads/wall/orig/c2.jpg" download="c2.jpg">JPG</a></div></article>
+    <article class="tpl"><a class="shot" href="downloads/wall/orig/f04.jpg" target="_blank" rel="noopener" aria-label="예배 준비 — 성화 카드 원본 크게 보기"><img src="downloads/wall/thumb/f04.webp" width="500" height="281" loading="lazy" decoding="async" alt="예배 준비 — 성화 카드 배경 화면"><span class="zoom">크게 보기</span></a><div class="body"><span class="code">예배 준비 — 성화 카드</span><a class="dl" href="downloads/wall/orig/f04.jpg" download="f04.jpg">JPG</a></div></article>
+    <article class="tpl"><a class="shot" href="downloads/wall/orig/f05.jpg" target="_blank" rel="noopener" aria-label="말씀 앞에 — 태블릿 원본 크게 보기"><img src="downloads/wall/thumb/f05.webp" width="500" height="281" loading="lazy" decoding="async" alt="말씀 앞에 — 태블릿 배경 화면"><span class="zoom">크게 보기</span></a><div class="body"><span class="code">말씀 앞에 — 태블릿</span><a class="dl" href="downloads/wall/orig/f05.jpg" download="f05.jpg">JPG</a></div></article>
+    <article class="tpl"><a class="shot" href="downloads/wall/orig/l1.jpg" target="_blank" rel="noopener" aria-label="광야의 십자가 (흑백) 원본 크게 보기"><img src="downloads/wall/thumb/l1.webp" width="500" height="281" loading="lazy" decoding="async" alt="광야의 십자가 (흑백) 배경 화면"><span class="zoom">크게 보기</span></a><div class="body"><span class="code">광야의 십자가 (흑백)</span><a class="dl" href="downloads/wall/orig/l1.jpg" download="l1.jpg">JPG</a></div></article>
+    <article class="tpl"><a class="shot" href="downloads/wall/orig/l2.jpg" target="_blank" rel="noopener" aria-label="길 위의 교회 (흑백) 원본 크게 보기"><img src="downloads/wall/thumb/l2.webp" width="500" height="281" loading="lazy" decoding="async" alt="길 위의 교회 (흑백) 배경 화면"><span class="zoom">크게 보기</span></a><div class="body"><span class="code">길 위의 교회 (흑백)</span><a class="dl" href="downloads/wall/orig/l2.jpg" download="l2.jpg">JPG</a></div></article>
+    <article class="tpl"><a class="shot" href="downloads/wall/orig/l3.jpg" target="_blank" rel="noopener" aria-label="빛 내리는 바다 (흑백) 원본 크게 보기"><img src="downloads/wall/thumb/l3.webp" width="500" height="281" loading="lazy" decoding="async" alt="빛 내리는 바다 (흑백) 배경 화면"><span class="zoom">크게 보기</span></a><div class="body"><span class="code">빛 내리는 바다 (흑백)</span><a class="dl" href="downloads/wall/orig/l3.jpg" download="l3.jpg">JPG</a></div></article>
+    </div>
+  </section>
+
+  <section class="sec" id="samples">
+    <div class="sechead"><em>SAMPLE</em><h2>적용 예시</h2><span>핸드폰 잠금 화면·노트북 바탕 화면에 얹은 시안 7장</span></div>
+    <div class="gal comp">
+    <article class="tpl"><a class="shot" href="downloads/wall/sample/%ED%95%B8%EB%93%9C%ED%8F%B0-%EC%8B%9C%EC%95%88-01.jpg" target="_blank" rel="noopener" aria-label="핸드폰 잠금화면 시안 05 크게 보기"><img src="downloads/wall/sample/%ED%95%B8%EB%93%9C%ED%8F%B0-%EC%8B%9C%EC%95%88-01.jpg" width="1080" height="1920" loading="lazy" decoding="async" alt="핸드폰 잠금화면 시안 05"><span class="zoom">크게 보기</span></a><div class="body"><span class="code">핸드폰 잠금화면 시안 05</span></div></article>
+    <article class="tpl"><a class="shot" href="downloads/wall/sample/%EC%8B%9C%EC%95%88-01.jpg" target="_blank" rel="noopener" aria-label="핸드폰 시안 01 · 시편 37:5 크게 보기"><img src="downloads/wall/sample/%EC%8B%9C%EC%95%88-01.jpg" width="1080" height="1920" loading="lazy" decoding="async" alt="핸드폰 시안 01 · 시편 37:5"><span class="zoom">크게 보기</span></a><div class="body"><span class="code">핸드폰 시안 01 · 시편 37:5</span></div></article>
+    <article class="tpl"><a class="shot" href="downloads/wall/sample/%EC%8B%9C%EC%95%88-02.jpg" target="_blank" rel="noopener" aria-label="핸드폰 시안 02 · 이사야 41:10 크게 보기"><img src="downloads/wall/sample/%EC%8B%9C%EC%95%88-02.jpg" width="1080" height="1920" loading="lazy" decoding="async" alt="핸드폰 시안 02 · 이사야 41:10"><span class="zoom">크게 보기</span></a><div class="body"><span class="code">핸드폰 시안 02 · 이사야 41:10</span></div></article>
+    <article class="tpl"><a class="shot" href="downloads/wall/sample/%EC%8B%9C%EC%95%88-03.jpg" target="_blank" rel="noopener" aria-label="핸드폰 시안 03 · 시편 23:1 크게 보기"><img src="downloads/wall/sample/%EC%8B%9C%EC%95%88-03.jpg" width="1080" height="1920" loading="lazy" decoding="async" alt="핸드폰 시안 03 · 시편 23:1"><span class="zoom">크게 보기</span></a><div class="body"><span class="code">핸드폰 시안 03 · 시편 23:1</span></div></article>
+    <article class="tpl"><a class="shot" href="downloads/wall/sample/%EC%8B%9C%EC%95%88-04.jpg" target="_blank" rel="noopener" aria-label="핸드폰 시안 04 · 시편 23:1 크게 보기"><img src="downloads/wall/sample/%EC%8B%9C%EC%95%88-04.jpg" width="1080" height="1920" loading="lazy" decoding="async" alt="핸드폰 시안 04 · 시편 23:1"><span class="zoom">크게 보기</span></a><div class="body"><span class="code">핸드폰 시안 04 · 시편 23:1</span></div></article>
+    <article class="tpl"><a class="shot" href="downloads/wall/sample/%EB%85%B8%ED%8A%B8%EB%B6%81-%EC%8B%9C%EC%95%88-01.jpg" target="_blank" rel="noopener" aria-label="노트북 시안 01 · GOD'S PLAN 크게 보기"><img src="downloads/wall/sample/%EB%85%B8%ED%8A%B8%EB%B6%81-%EC%8B%9C%EC%95%88-01.jpg" width="1920" height="1080" loading="lazy" decoding="async" alt="노트북 시안 01 · GOD'S PLAN"><span class="zoom">크게 보기</span></a><div class="body"><span class="code">노트북 시안 01 · GOD'S PLAN</span></div></article>
+    <article class="tpl"><a class="shot" href="downloads/wall/sample/%EB%85%B8%ED%8A%B8%EB%B6%81-%EC%8B%9C%EC%95%88-02.jpg" target="_blank" rel="noopener" aria-label="노트북 시안 02 · FEAR NOT 크게 보기"><img src="downloads/wall/sample/%EB%85%B8%ED%8A%B8%EB%B6%81-%EC%8B%9C%EC%95%88-02.jpg" width="1920" height="1080" loading="lazy" decoding="async" alt="노트북 시안 02 · FEAR NOT"><span class="zoom">크게 보기</span></a><div class="body"><span class="code">노트북 시안 02 · FEAR NOT</span></div></article>
+    </div>
+    <p class="note">지금 올린 배경은 18장과 적용 예시 7장입니다. 새 배경을 만드는 대로 이 페이지에 더합니다.</p>
+  </section>
+
+  <div class="footline"><span>엔학고레 목회지원센터 · 무료 지원 · 배경 화면</span><span><a href="share.html">← 무료 지원으로 돌아가기</a></span></div>
+</div>
+<script>
+(function(){
+  var secs = Array.prototype.slice.call(document.querySelectorAll('.sec[data-d]'));
+  var hit = document.getElementById('hit');
+  var btns = document.querySelectorAll('#chips .chip');
+  function apply(d){
+    var n = 0;
+    for (var i=0;i<secs.length;i++){
+      var s = secs[i];
+      var ok = (d==='all' || s.dataset.d===d);
+      s.hidden = !ok;
+      if (ok) n += s.querySelectorAll('.tpl').length;
+    }
+    hit.textContent = n;
+  }
+  for (var i=0;i<btns.length;i++){
+    btns[i].addEventListener('click', function(){
+      for (var j=0;j<btns.length;j++) btns[j].classList.remove('on');
+      this.classList.add('on');
+      apply(this.dataset.d);
+    });
+  }
+  apply('all');
+})();
+</script>
+</body></html>
