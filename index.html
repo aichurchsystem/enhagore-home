@@ -20,9 +20,17 @@ body{color:#fff;position:relative;}
 .hero .citymove{position:absolute;inset:0;z-index:1;pointer-events:none;overflow:hidden;
   -webkit-mask:url('assets/church-city-mask.png?v=20270102j') center/100% 100% no-repeat;
   mask:url('assets/church-city-mask.png?v=20270102j') center/100% 100% no-repeat;}
-.hero .citymove img{position:absolute;left:-10%;top:0;width:120%;height:100%;display:block;object-fit:fill;
+.hero .citymove img{position:absolute;left:-10%;top:0;width:120%;height:100%;display:block;object-fit:fill;filter:brightness(1.08) saturate(1.04);
   transform:translate3d(-7%,0,0);animation:cityflow 12s ease-in-out infinite alternate;will-change:transform;}
 @keyframes cityflow{0%{transform:translate3d(-7%,0,0);}100%{transform:translate3d(7%,0,0);}}
+/* 클리어 글래스 — 글자 유리면에 반사광이 흐르고 테두리에 빛이 걸림 */
+.hero .glasssheen{position:absolute;inset:0;z-index:1;pointer-events:none;
+  -webkit-mask:url('assets/church-city-mask.png?v=20270102j') center/100% 100% no-repeat;
+  mask:url('assets/church-city-mask.png?v=20270102j') center/100% 100% no-repeat;
+  background:linear-gradient(118deg,rgba(255,255,255,0) 30%,rgba(255,255,255,.30) 42%,rgba(255,255,255,.06) 48%,rgba(255,255,255,0) 56%,rgba(255,255,255,.14) 61%,rgba(255,255,255,0) 66%);
+  background-size:300% 300%;background-position:120% 0;mix-blend-mode:screen;animation:glassSweep 7.5s ease-in-out infinite;}
+@keyframes glassSweep{0%{background-position:130% 0;}55%,100%{background-position:-30% 0;}}
+.hero .glassedge{position:absolute;inset:0;z-index:1;width:100%;height:100%;display:block;pointer-events:none;opacity:.9;mix-blend-mode:screen;}
 .hero .slogan{position:absolute;left:3.52cqw;top:36.55cqw;z-index:2;font-size:3.38cqw;font-weight:800;letter-spacing:-.02em;line-height:1;white-space:nowrap;pointer-events:none;
   background:linear-gradient(100deg,#05163c 0%,#0b2458 32%,#6fb6ff 50%,#0b2458 68%,#05163c 100%);
   background-size:260% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;
@@ -223,6 +231,7 @@ body{color:#fff;position:relative;}
 @media (prefers-reduced-motion: reduce){
   .hd nav .pill{transition:none;}
   .hero .citymove img{animation:none;transform:none;}
+  .hero .glasssheen{animation:none;background-position:44% 0;}
   .hero .slogan{animation:none;background-position:50% 0;}
   .hero .slogan{animation:none;background-position:50% 0;}
   .hero .gcard,.hero .gcard::after,.hero .g2 .bar,.hero .g4 .lpath,.hero .g4 .pt,.hero .g4 .vlab,.hero .g1 .donut-arc{transition:none;animation:none;}
@@ -325,6 +334,8 @@ body{color:#fff;position:relative;}
   <div class="stage">
   <img class="hbase" src="assets/lotte-hero-base.jpg?v=20270102j" alt="목회지원센터 엔학고레 — 목회자의 목마름을 채움으로, 교회를 세웁니다">
   <div class="citymove" aria-hidden="true"><img src="assets/lotte-city-wide.jpg?v=20270102j" alt=""></div>
+  <div class="glasssheen" aria-hidden="true"></div>
+  <img class="glassedge" src="assets/church-glass-edge.png?v=20270102j" alt="" aria-hidden="true">
   <div class="slogan" aria-hidden="true">목회자의 목마름을 채움으로, 교회를 세웁니다</div>
   <div class="stats" aria-label="한국 교회 통계 — 카드를 누르면 아래 근거·출처로 이동합니다">
     <a class="gcard g1" href="#src-1" data-src="src-1" aria-label="청소년 종교 없음 83% — 근거와 출처 보기">
